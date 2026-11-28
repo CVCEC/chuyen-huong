@@ -43,6 +43,25 @@ Vào trang Branches của từng kho, bấm biểu tượng thùng rác:
 - cong-truong-tieng-viet: 8 nhánh claude/* · khobautiengviet: 3 · mau-chung: 3 · nguphap: 2 · truyencotich: 2 · vuihoctiengviet: 1 · hatca: 1.
 Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 
+### 2f. Kế hoạch mới (28-11-2026), chờ chị duyệt
+**U. Giao diện (giữ nguyên màu):** gom nút về bộ mẫu chung. Hiện chỉ 4/11 kho dùng `.ttv-nut`, 7 kho tự viết `.btn`.
+- U1: Bộ mẫu thêm `.ttv-nut-nhe`, `.ttv-nut-nho`, `.ttv-nut-bieu-tuong`, `.ttv-o-chon`, `.ttv-tab-buoc`, `.ttv-nut-en`; nút VI/EN từ 38 lên 44px; link "Bỏ qua tới nội dung"; reduced-motion toàn cục; ba hiệu ứng nhẹ (`ttv-hien`, `ttv-sai`, `ttv-dung`); bộ biểu tượng SVG thay emoji.
+- U2: các góc cổng, nguphap, hatca, cuocsong.
+- U3: khobau và truyencotich (bỏ nút EN trùng, bỏ pháo giấy).
+- U4: vuihoc và venhaem.
+- U5: khampha-vietnam (chip bước có chữ, bỏ hiệu ứng nhấp nháy liên tục).
+- U6: truong-tieng-viet.
+- U7: trienlam (làm phẳng máy cassette, giảm 179 animation chạy cùng lúc).
+**D. Đánh giá học tập:** đã có câu "Mình làm được…" (theo TT17/CEFR), nhưng chưa có tài liệu nêu cơ sở nghiên cứu.
+- D1: tự đánh giá 3 mức (15+).
+- D2: tiến độ theo 4 kỹ năng.
+- D3: "Trâu Con nhắc ôn" (lặp lại ngắt quãng).
+- D4: ngưỡng thành thạo 80% (bỏ cách nâng điểm ở hatca, nguphap).
+- D5: phản hồi theo loại lỗi.
+- D6: thống kê thanh hay nhầm (chỉ lưu trên máy).
+- D7: viết `docs/co-so-danh-gia.md`; bổ sung Chính sách bảo mật (Web Speech, `chiTiet`).
+**B. Dashboard CVCEC:** trang `vietclass.cvcec.org/quan-tri/`. Chỉ tài khoản trong `admins/{uid}` mở được (rules bản 3 đã cho quản trị viên đọc). Chỉ hiện số tổng hợp và mã ẩn danh, không hiện họ tên hay email. Cần sửa CLAUDE.md để ghi ngoại lệ này.
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
