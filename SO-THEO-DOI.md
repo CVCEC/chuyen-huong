@@ -62,6 +62,12 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - D7: viết `docs/co-so-danh-gia.md`; bổ sung Chính sách bảo mật (Web Speech, `chiTiet`).
 **B. Dashboard CVCEC:** trang `vietclass.cvcec.org/quan-tri/`. Chỉ tài khoản trong `admins/{uid}` mở được (rules bản 3 đã cho quản trị viên đọc). Chỉ hiện số tổng hợp và mã ẩn danh, không hiện họ tên hay email. Cần sửa CLAUDE.md để ghi ngoại lệ này.
 
+### 2g. Đang làm (28-11-2026, tối)
+- D7a ✍️ Bản nháp Chính sách bảo mật: nhánh `claude/bao-mat-giong-noi` (cong-truong-tieng-viet). Chờ chị duyệt nội dung và trả lời 2 câu hỏi (nâng phiên bản? tắt micro cho hồ sơ dưới 13 tuổi?).
+- U1 ✍️ Hệ nút chung: nhánh `claude/he-nut-chung` (mau-chung). Có khu trưng bày trên trang bộ mẫu. Chờ chị nói "Gộp U1".
+- B ⏸ Dashboard: chưa làm. Claude không vào được Firebase Console nên không xem được mục `admins`. Đề xuất: trang dashboard tự báo "chưa có quyền" kèm UID để chị dán vào `admins`.
+- Nhánh còn lại: khobau `claude/vigilant-cannon-5tzeem` (thêm lại cờ) có thể xoá vì chị đã chọn bỏ cờ; hatca `claude/huy-giong-ai-dan-ca` giữ lại để dùng khi có bản thu.
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
