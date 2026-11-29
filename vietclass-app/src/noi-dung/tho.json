@@ -1,0 +1,3435 @@
+{
+ "lensau": [
+  {
+   "ma": "lensau-01",
+   "bo": "lensau",
+   "so": 1,
+   "tieuDe": "Học chữ nước ta",
+   "tieuDeEn": "This verse is about learning to read and write Vietnamese, and how to be a good student.",
+   "chuDe": "Học tập",
+   "cau": [
+    {
+     "chu": "Sách quốc ngữ,",
+     "bd": 0.1,
+     "kt": 1.4
+    },
+    {
+     "chu": "Chữ nước ta.",
+     "bd": 1.58,
+     "kt": 2.75
+    },
+    {
+     "chu": "Con cái nhà,",
+     "bd": 3.26,
+     "kt": 4.38
+    },
+    {
+     "chu": "Đều phải học.",
+     "bd": 4.66,
+     "kt": 5.7
+    },
+    {
+     "chu": "Miệng thì đọc,",
+     "bd": 6.66,
+     "kt": 7.52
+    },
+    {
+     "chu": "Tai thì nghe.",
+     "bd": 8.03,
+     "kt": 9.07
+    },
+    {
+     "chu": "Chớ ngủ nhè,",
+     "bd": 9.47,
+     "kt": 10.63
+    },
+    {
+     "chu": "Chớ láu táu.",
+     "bd": 10.91,
+     "kt": 12.1
+    },
+    {
+     "chu": "Con lên sáu,",
+     "bd": 13.02,
+     "kt": 14.12
+    },
+    {
+     "chu": "Đang vỡ lòng,",
+     "bd": 14.4,
+     "kt": 15.55
+    },
+    {
+     "chu": "Học cho thông,",
+     "bd": 15.77,
+     "kt": 16.76
+    },
+    {
+     "chu": "Thầy khỏi mắng.",
+     "bd": 17.04,
+     "kt": 18.2
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho01-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho01-giang.mp3",
+   "giangGiay": 246,
+   "dichXuoi": [
+    {
+     "vi": "Chữ quốc ngữ là chữ viết của người Việt mình. Là con cháu người Việt, dù sống ở đâu, chúng mình đều cần học chữ ấy.",
+     "en": "Quốc ngữ is how we write Vietnamese. Every child of a Vietnamese family, wherever they live, should learn it."
+    },
+    {
+     "vi": "Khi học, miệng đọc to, rõ ràng; tai lắng nghe thầy cô và các bạn. Buổi sáng dậy đúng giờ, không khóc nhè. Làm bài thì bình tĩnh, không vội vàng, hấp tấp.",
+     "en": "When you study, read out loud clearly and listen carefully to your teacher and friends. Get up on time without crying, and don't rush through your work."
+    },
+    {
+     "vi": "Sáu tuổi là lúc bắt đầu học chữ, người xưa gọi là học vỡ lòng. Học đến đâu hiểu đến đó thì thầy cô vui lòng, không phải mắng.",
+     "en": "Age six is when you start learning to read and write – your very first lessons. If you understand each lesson well, your teacher will be happy and won't need to scold you."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "quốc ngữ",
+     "nghia": "chữ viết tiếng Việt mà chúng mình đang học",
+     "en": "the Vietnamese writing system"
+    },
+    {
+     "tu": "vỡ lòng",
+     "nghia": "những bài học đầu tiên khi mới đi học",
+     "en": "your very first lessons"
+    },
+    {
+     "tu": "ngủ nhè",
+     "nghia": "ngủ dậy còn khóc, mè nheo",
+     "en": "waking up crying and fussing"
+    },
+    {
+     "tu": "láu táu",
+     "nghia": "vội vàng, hấp tấp, làm ẩu",
+     "en": "rushing and being careless"
+    },
+    {
+     "tu": "học cho thông",
+     "nghia": "học đến đâu hiểu đến đó",
+     "en": "understanding each lesson well"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "“Chữ nước ta” trong bài thơ là chữ gì?",
+     "chon": [
+      "Chữ Hán",
+      "Chữ Quốc ngữ",
+      "Chữ tiếng Anh"
+     ],
+     "dung": 1,
+     "giai": "Chữ Quốc ngữ là chữ viết tiếng Việt mà chúng mình đang học."
+    },
+    {
+     "hoi": "Theo bài thơ, khi học thì miệng và tai làm gì?",
+     "chon": [
+      "Nói chuyện riêng, không nghe",
+      "Ăn kẹo, nghe nhạc",
+      "Miệng đọc to, tai lắng nghe"
+     ],
+     "dung": 2,
+     "giai": "“Miệng thì đọc, tai thì nghe”: đọc to rõ ràng và lắng nghe thầy cô, bạn bè."
+    },
+    {
+     "hoi": "“Láu táu” nghĩa là gì?",
+     "chon": [
+      "Vội vàng, hấp tấp",
+      "Ngủ quên",
+      "Học chăm chỉ"
+     ],
+     "dung": 0,
+     "giai": "Láu táu là vội vàng, hấp tấp. Làm bài láu táu thì dễ sai."
+    },
+    {
+     "hoi": "Sáng nay, một bạn nhỏ còn buồn ngủ, chưa muốn dậy đi học. Theo bài thơ, bạn ấy nên làm gì?",
+     "chon": [
+      "Khóc nhè, đòi ngủ tiếp",
+      "Dậy đúng giờ, vui vẻ đi học",
+      "Mè nheo để được nghỉ học"
+     ],
+     "dung": 1,
+     "giai": "“Chớ ngủ nhè”: dậy đúng giờ, không khóc nhè, vui vẻ đến lớp."
+    },
+    {
+     "hoi": "“Học cho thông” nghĩa là gì?",
+     "chon": [
+      "Học thật nhanh cho xong",
+      "Học thuộc mà không hiểu",
+      "Học đến đâu hiểu đến đó"
+     ],
+     "dung": 2,
+     "giai": "Học cho thông là hiểu rõ bài, đọc thông viết thạo."
+    }
+   ],
+   "vietMam": {
+    "cau": "Em học chữ [quốc ngữ]. Khi học, miệng em [đọc] to, tai em [nghe] thầy cô. Buổi sáng, em không ngủ [nhè]. Làm bài, em không [láu táu].",
+    "them": [
+     "chơi"
+    ]
+   },
+   "baiHoc": [
+    "Yêu chữ nước mình, chăm chỉ học.",
+    "Miệng đọc to, tai lắng nghe.",
+    "Không ngủ nhè, không láu táu."
+   ],
+   "baiHocEn": "Love your Vietnamese letters and study hard. Read aloud and listen well. Don't wake up crying, and don't rush.",
+   "viecTot": "Mỗi sáng, em tự dậy đúng giờ, không khóc nhè, và đọc to cho bố mẹ nghe một câu tiếng Việt.",
+   "keBoMe": [
+    "Làm động tác “miệng đọc, tai nghe” cho bố mẹ xem.",
+    "Kể cho bố mẹ: sáng nay em dậy thế nào? Khi làm bài, em có láu táu không?",
+    "Vì sao em học tiếng Việt? Hỏi bố mẹ: ngày xưa bố mẹ học chữ thế nào?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” (1919) · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-02",
+   "bo": "lensau",
+   "so": 2,
+   "tieuDe": "Vì sao con người cần phải học?",
+   "tieuDeEn": "These verses explain why we need to learn: we are born knowing very little, and learning helps us grow into good people.",
+   "chuDe": "Học tập",
+   "cau": [
+    {
+     "chu": "Trong trời đất,",
+     "bd": 0.12,
+     "kt": 0.82
+    },
+    {
+     "chu": "Nhất là người.",
+     "bd": 1.46,
+     "kt": 2.43
+    },
+    {
+     "chu": "Ở trên đời,",
+     "bd": 2.88,
+     "kt": 3.78
+    },
+    {
+     "chu": "Hơn giống vật.",
+     "bd": 4.18,
+     "kt": 4.96
+    },
+    {
+     "chu": "Con bé thật,",
+     "bd": 5.93,
+     "kt": 6.65
+    },
+    {
+     "chu": "Chưa biết gì.",
+     "bd": 7.24,
+     "kt": 8.07
+    },
+    {
+     "chu": "Còn ngu si,",
+     "bd": 8.5,
+     "kt": 9.52
+    },
+    {
+     "chu": "Phải dạy bảo.",
+     "bd": 9.89,
+     "kt": 10.77
+    },
+    {
+     "chu": "Cho biết đạo,",
+     "bd": 11.74,
+     "kt": 12.7
+    },
+    {
+     "chu": "Mới nên thân.",
+     "bd": 12.92,
+     "kt": 13.81
+    },
+    {
+     "chu": "Sau lớn dần,",
+     "bd": 14.29,
+     "kt": 15.5
+    },
+    {
+     "chu": "Con sẽ khá.",
+     "bd": 15.73,
+     "kt": 16.77
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho02-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho02-giang.mp3",
+   "giangGiay": 300,
+   "dichXuoi": [
+    {
+     "vi": "Trong trời đất rộng lớn, con người là quý nhất. Con người hơn các loài vật vì biết suy nghĩ, biết yêu thương và có chữ viết.",
+     "en": "In the whole wide world, people are the most precious. We are different from animals because we can think, love each other and write."
+    },
+    {
+     "vi": "Lúc còn bé, chúng mình chưa biết gì, giống như một tờ giấy trắng. Vì thế chúng mình cần cha mẹ, thầy cô dạy bảo.",
+     "en": "When we are little, we don't know much yet – like a blank sheet of paper. That is why we need our parents and teachers to teach us."
+    },
+    {
+     "vi": "Được dạy bảo, chúng mình biết đạo làm người: hiếu thảo, lễ phép, biết nhường nhịn. Như thế mới thành người tốt. Lớn dần lên, chúng mình sẽ ngày càng giỏi.",
+     "en": "Being taught, we learn how to be good people: loving our parents, being polite and sharing. As we grow up, we get better and better."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "trời đất",
+     "nghia": "cả thế giới quanh ta: bầu trời, mặt đất, cây cỏ, muông thú",
+     "en": "the whole world around us"
+    },
+    {
+     "tu": "giống vật",
+     "nghia": "các loài vật, con vật",
+     "en": "animals"
+    },
+    {
+     "tu": "ngu si",
+     "nghia": "(từ xưa) còn non nớt, chưa hiểu biết",
+     "en": "(old word) young and not knowing much yet"
+    },
+    {
+     "tu": "dạy bảo",
+     "nghia": "chỉ cho biết điều hay, lẽ phải",
+     "en": "to teach and guide"
+    },
+    {
+     "tu": "biết đạo",
+     "nghia": "biết đạo làm người: hiếu thảo, lễ phép, tử tế",
+     "en": "knowing how to be a good person"
+    },
+    {
+     "tu": "nên thân",
+     "nghia": "trở thành người tốt, được mọi người quý mến",
+     "en": "to grow into a good person"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Theo bài thơ, trong trời đất, ai là quý nhất?",
+     "chon": [
+      "Con mèo",
+      "Con người",
+      "Cái cây"
+     ],
+     "dung": 1,
+     "giai": "“Trong trời đất, nhất là người”: con người là quý nhất."
+    },
+    {
+     "hoi": "Con người hơn loài vật ở điểm nào?",
+     "chon": [
+      "Ăn được nhiều hơn",
+      "Ngủ được lâu hơn",
+      "Biết đọc, biết viết, biết yêu thương"
+     ],
+     "dung": 2,
+     "giai": "Con người biết suy nghĩ, có chữ viết và biết yêu thương nhau."
+    },
+    {
+     "hoi": "Vì sao các bạn nhỏ cần được dạy bảo?",
+     "chon": [
+      "Vì còn bé, chưa biết gì",
+      "Vì muốn được ăn kẹo",
+      "Vì thích xem ti vi"
+     ],
+     "dung": 0,
+     "giai": "“Con bé thật, chưa biết gì”: còn nhỏ nên cần cha mẹ, thầy cô dạy bảo."
+    },
+    {
+     "hoi": "Ai dạy bảo các bạn nhỏ hằng ngày?",
+     "chon": [
+      "Cái điện thoại",
+      "Cha mẹ ở nhà, thầy cô ở trường",
+      "Không ai cả"
+     ],
+     "dung": 1,
+     "giai": "Cha mẹ dạy bảo ở nhà, thầy cô dạy bảo ở trường."
+    },
+    {
+     "hoi": "Bạn nhỏ nào đang “biết đạo” làm người?",
+     "chon": [
+      "Giành đồ chơi của em",
+      "Nói trống không với bà",
+      "Lễ phép chào ông bà"
+     ],
+     "dung": 2,
+     "giai": "Biết đạo là biết lễ phép, hiếu thảo và nhường nhịn em nhỏ."
+    }
+   ],
+   "vietMam": {
+    "cau": "Trong trời đất, con [người] là quý nhất. Khi còn bé, em cần cha mẹ và thầy cô [dạy] bảo. Em học để biết [đạo] làm người. Lớn dần lên, em sẽ [khá].",
+    "them": [
+     "chơi",
+     "ngủ"
+    ]
+   },
+   "baiHoc": [
+    "Con người là quý nhất trong trời đất.",
+    "Còn bé thì cần được dạy bảo.",
+    "Học để biết đạo làm người, lớn lên sẽ khá."
+   ],
+   "baiHocEn": "People are the most precious in the world. Little ones need to be taught. We learn to become good people, and we get better as we grow.",
+   "viecTot": "Hôm nay, em hỏi bố mẹ một điều em chưa biết, lắng nghe thật kỹ rồi nói lời cảm ơn.",
+   "keBoMe": [
+    "Theo lời nhà thơ Tản Đà, trong trời đất rộng lớn, sinh vật nào là quý giá nhất và con người chúng ta “hơn giống vật” ở những điểm nào nhỉ? Các con thử suy nghĩ xem nào!",
+    "Khi còn nhỏ ở tuổi lên sáu, tại sao các con lại cần phải được cha mẹ ở nhà và thầy cô ở trường “dạy bảo” hằng ngày?",
+    "Nhà thơ nhắn nhủ các con phải học được điều gì để “mới nên thân” và tác giả đã động viên các con điều gì ở câu thơ cuối cùng?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-03",
+   "bo": "lensau",
+   "so": 3,
+   "tieuDe": "Công ơn sinh thành và dưỡng dục của cha mẹ",
+   "tieuDeEn": "These verses are about our parents: they gave birth to us, carried us, loved us, and work hard every day to keep us warm and fed.",
+   "chuDe": "Cha mẹ và chữ Hiếu",
+   "cau": [
+    {
+     "chu": "Ai đẻ ta?",
+     "bd": 0.12,
+     "kt": 1.07
+    },
+    {
+     "chu": "Cha cùng mẹ.",
+     "bd": 1.56,
+     "kt": 2.46
+    },
+    {
+     "chu": "Bồng lại bế,",
+     "bd": 3.06,
+     "kt": 4.09
+    },
+    {
+     "chu": "Thương và yêu.",
+     "bd": 4.46,
+     "kt": 5.59
+    },
+    {
+     "chu": "Ơn nhường bao,",
+     "bd": 6.56,
+     "kt": 7.75
+    },
+    {
+     "chu": "Con phải ngẫm:",
+     "bd": 8.13,
+     "kt": 9.02
+    },
+    {
+     "chu": "Áo mặc ấm,",
+     "bd": 9.73,
+     "kt": 10.69
+    },
+    {
+     "chu": "Mẹ may cho.",
+     "bd": 11.0,
+     "kt": 12.13
+    },
+    {
+     "chu": "Cơm ăn no,",
+     "bd": 12.63,
+     "kt": 13.67
+    },
+    {
+     "chu": "Cha kiếm hộ.",
+     "bd": 14.03,
+     "kt": 15.12
+    },
+    {
+     "chu": "Cha mẹ đó,",
+     "bd": 16.09,
+     "kt": 17.02
+    },
+    {
+     "chu": "Là hai thân.",
+     "bd": 17.47,
+     "kt": 18.69
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho03-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho03-giang.mp3",
+   "giangGiay": 253,
+   "dichXuoi": [
+    {
+     "vi": "Ai đã sinh ra chúng mình? Đó là cha và mẹ. Từ khi chúng mình còn là em bé, cha mẹ đã bồng bế, ru ngủ và thương yêu chúng mình hết lòng.",
+     "en": "Who gave birth to us? Our father and mother. Since we were babies, they have carried us, rocked us to sleep and loved us with all their hearts."
+    },
+    {
+     "vi": "Công ơn ấy lớn biết bao, chúng mình phải nghĩ cho thật kỹ: chiếc áo ấm chúng mình mặc là mẹ chăm lo, bát cơm no chúng mình ăn là cha vất vả làm ra.",
+     "en": "Their kindness is so great – think about it carefully. The warm clothes we wear come from Mum's care, and the food that fills us comes from Dad's hard work."
+    },
+    {
+     "vi": "Cha mẹ là “hai thân”: hai người thân thiết, ruột thịt và quan trọng nhất của mỗi chúng mình.",
+     "en": "Our parents are our “hai thân” – the two closest, dearest people in our lives."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "bồng bế",
+     "nghia": "ẵm, bế em bé trên tay",
+     "en": "to carry a baby in your arms"
+    },
+    {
+     "tu": "ơn",
+     "nghia": "điều tốt người khác đã làm cho mình, mình phải nhớ và biết ơn",
+     "en": "a kindness someone has done for you"
+    },
+    {
+     "tu": "ngẫm",
+     "nghia": "suy nghĩ thật kỹ, thật sâu",
+     "en": "to think about something deeply"
+    },
+    {
+     "tu": "kiếm",
+     "nghia": "làm việc để có (tiền, gạo, đồ ăn)",
+     "en": "to work to earn (money, food)"
+    },
+    {
+     "tu": "hai thân",
+     "nghia": "cha và mẹ, hai người thân nhất",
+     "en": "father and mother, our two dearest people"
+    },
+    {
+     "tu": "sinh thành, dưỡng dục",
+     "nghia": "sinh ra và nuôi nấng, dạy dỗ",
+     "en": "giving birth to and raising a child"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "“Ai đẻ ta?” – Ai đã sinh ra chúng mình?",
+     "chon": [
+      "Cha và mẹ",
+      "Bạn cùng lớp",
+      "Cô bán hàng"
+     ],
+     "dung": 0,
+     "giai": "“Ai đẻ ta? Cha cùng mẹ.” Cha mẹ đã sinh ra chúng mình."
+    },
+    {
+     "hoi": "Khi chúng mình còn bé, cha mẹ đã làm gì?",
+     "chon": [
+      "Để em bé ngủ một mình cả ngày",
+      "Bồng bế, thương yêu",
+      "Chỉ xem ti vi"
+     ],
+     "dung": 1,
+     "giai": "“Bồng lại bế, thương và yêu”: cha mẹ ẵm bồng, chăm sóc chúng mình."
+    },
+    {
+     "hoi": "Theo bài thơ, chiếc áo ấm chúng mình mặc là do ai lo?",
+     "chon": [
+      "Mẹ",
+      "Con mèo",
+      "Tự nhiên mà có"
+     ],
+     "dung": 0,
+     "giai": "“Áo mặc ấm, mẹ may cho.”"
+    },
+    {
+     "hoi": "Bát cơm no chúng mình ăn là do ai vất vả làm ra?",
+     "chon": [
+      "Bạn cùng bàn",
+      "Cái ti vi",
+      "Cha"
+     ],
+     "dung": 2,
+     "giai": "“Cơm ăn no, cha kiếm hộ.” Cha làm việc vất vả để nuôi cả nhà."
+    },
+    {
+     "hoi": "“Hai thân” là ai?",
+     "chon": [
+      "Hai người bạn thân",
+      "Cha và mẹ",
+      "Ông và bà hàng xóm"
+     ],
+     "dung": 1,
+     "giai": "Người Việt gọi cha mẹ là “hai thân” – hai người thân nhất."
+    }
+   ],
+   "vietMam": {
+    "cau": "Cha [mẹ] đã sinh ra em. Khi em còn bé, cha mẹ [bồng] bế em. Áo mặc ấm, mẹ [may] cho. Cơm ăn no, [cha] kiếm hộ.",
+    "them": [
+     "bạn",
+     "chơi"
+    ]
+   },
+   "baiHoc": [
+    "Cha mẹ sinh ra và yêu thương chúng mình.",
+    "Áo ấm, cơm no đều từ công sức của cha mẹ.",
+    "Biết ơn cha mẹ – “hai thân” của mình."
+   ],
+   "baiHocEn": "Our parents gave birth to us and love us. Our warm clothes and our food come from their hard work. Be thankful to them – they are our dearest people.",
+   "viecTot": "Hôm nay, sau bữa cơm, em nói “Con cảm ơn bố mẹ” và giúp dọn bát đũa.",
+   "keBoMe": [
+    "Khi các con còn nhỏ dại, cha mẹ đã thể hiện tình yêu thương và sự chăm sóc dành cho các con qua những hành động ấm áp nào được nhắc đến trong bốn câu thơ đầu?",
+    "Nhà thơ Tản Đà đã nhắc nhở các con “phải ngẫm” về những công ơn rất thiết thực, cụ thể hằng ngày nào của cha và của mẹ?",
+    "Cụm từ “hai thân” ở cuối khổ thơ dùng để chỉ những ai và nhắc nhở các con điều gì?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-04",
+   "bo": "lensau",
+   "so": 4,
+   "tieuDe": "Đạo làm con và chữ Hiếu vỡ lòng",
+   "tieuDeEn": "These verses teach “chữ Hiếu” – loving and respecting our parents – the first lesson a child should learn.",
+   "chuDe": "Cha mẹ và chữ Hiếu",
+   "cau": [
+    {
+     "chu": "Hai thân là,",
+     "bd": 0.12,
+     "kt": 1.09
+    },
+    {
+     "chu": "Là thân nhất,",
+     "bd": 1.38,
+     "kt": 2.43
+    },
+    {
+     "chu": "Trong trời đất,",
+     "bd": 3.03,
+     "kt": 3.98
+    },
+    {
+     "chu": "Không ai hơn.",
+     "bd": 4.31,
+     "kt": 5.34
+    },
+    {
+     "chu": "Con biết ơn,",
+     "bd": 6.31,
+     "kt": 7.27
+    },
+    {
+     "chu": "Nên phải hiếu.",
+     "bd": 7.61,
+     "kt": 8.75
+    },
+    {
+     "chu": "Nghĩa chữ hiếu,",
+     "bd": 9.22,
+     "kt": 10.43
+    },
+    {
+     "chu": "Đạo làm con,",
+     "bd": 10.71,
+     "kt": 11.93
+    },
+    {
+     "chu": "Con còn non,",
+     "bd": 12.9,
+     "kt": 14.02
+    },
+    {
+     "chu": "Nên học trước.",
+     "bd": 14.45,
+     "kt": 15.32
+    },
+    {
+     "chu": "Đi một bước,",
+     "bd": 15.84,
+     "kt": 16.68
+    },
+    {
+     "chu": "Nhớ hai thân.",
+     "bd": 17.18,
+     "kt": 18.33
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho04-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho04-giang.mp3",
+   "giangGiay": 218,
+   "dichXuoi": [
+    {
+     "vi": "Cha mẹ là hai người thân nhất của chúng mình. Trong cả trời đất, không ai thương chúng mình hơn cha mẹ.",
+     "en": "Our parents are our two closest people. In the whole world, nobody loves us more than they do."
+    },
+    {
+     "vi": "Biết ơn cha mẹ thì phải hiếu thảo. Hiếu thảo là đạo làm con: vâng lời, lễ phép, chăm học và giúp đỡ cha mẹ.",
+     "en": "If we are thankful to our parents, we must be good to them. That is how a child should live: listen, be polite, study hard and help at home."
+    },
+    {
+     "vi": "Chúng mình còn nhỏ nên phải học chữ Hiếu trước tiên. Đi đâu, làm gì cũng nhớ đến cha mẹ, để cha mẹ không phải lo lắng.",
+     "en": "We are still young, so we learn this first. Wherever we go and whatever we do, we remember our parents and try not to worry them."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "thân nhất",
+     "nghia": "gần gũi, ruột thịt nhất",
+     "en": "closest, dearest"
+    },
+    {
+     "tu": "hiếu",
+     "nghia": "yêu thương, kính trọng, vâng lời cha mẹ",
+     "en": "loving and respecting your parents"
+    },
+    {
+     "tu": "đạo làm con",
+     "nghia": "những điều một người con phải làm với cha mẹ",
+     "en": "how a child should treat their parents"
+    },
+    {
+     "tu": "còn non",
+     "nghia": "còn nhỏ, chưa biết nhiều",
+     "en": "still young, not knowing much"
+    },
+    {
+     "tu": "đấng sinh thành",
+     "nghia": "cách nói kính trọng để chỉ cha mẹ",
+     "en": "a respectful way to say “parents”"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Theo bài thơ, ai là người thân nhất của chúng mình?",
+     "chon": [
+      "Cha mẹ",
+      "Con chó nhà hàng xóm",
+      "Bạn mới quen"
+     ],
+     "dung": 0,
+     "giai": "“Hai thân là, là thân nhất”: cha mẹ là người thân nhất."
+    },
+    {
+     "hoi": "Biết ơn cha mẹ thì chúng mình phải làm gì?",
+     "chon": [
+      "Đòi mua đồ chơi",
+      "Hiếu thảo với cha mẹ",
+      "Không nói chuyện với cha mẹ"
+     ],
+     "dung": 1,
+     "giai": "“Con biết ơn, nên phải hiếu”: biết ơn thì phải hiếu thảo."
+    },
+    {
+     "hoi": "Bạn nhỏ nào đang làm đúng “đạo làm con”?",
+     "chon": [
+      "Vứt đồ chơi bừa bãi",
+      "Cãi lại mẹ",
+      "Giúp mẹ dọn bát đũa"
+     ],
+     "dung": 2,
+     "giai": "Hiếu thảo là vâng lời, lễ phép và đỡ đần cha mẹ những việc nhỏ."
+    },
+    {
+     "hoi": "“Con còn non” nghĩa là gì?",
+     "chon": [
+      "Còn nhỏ, chưa biết nhiều",
+      "Rất cao lớn",
+      "Thích ăn rau non"
+     ],
+     "dung": 0,
+     "giai": "“Còn non” là còn nhỏ dại, nên phải học chữ Hiếu trước."
+    },
+    {
+     "hoi": "“Đi một bước, nhớ hai thân” – khi đi chơi, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Đi đâu cũng không báo cha mẹ",
+      "Xin phép, chào cha mẹ trước khi đi",
+      "Về nhà thật muộn"
+     ],
+     "dung": 1,
+     "giai": "Đi đâu cũng nhớ cha mẹ: xin phép, chào hỏi, đừng để cha mẹ lo."
+    }
+   ],
+   "vietMam": {
+    "cau": "Cha mẹ là người [thân] nhất. Em biết ơn nên phải [hiếu] thảo. Hiếu là đạo làm [con]. Đi một bước, em nhớ [hai] thân.",
+    "them": [
+     "bạn",
+     "chạy"
+    ]
+   },
+   "baiHoc": [
+    "Cha mẹ là người thân nhất, không ai hơn.",
+    "Biết ơn thì phải hiếu thảo – đó là đạo làm con.",
+    "Đi đâu, làm gì cũng nhớ đến cha mẹ."
+   ],
+   "baiHocEn": "Our parents are our dearest people. Being thankful means being good to them – that is how a child should live. Wherever we go, we remember our parents.",
+   "viecTot": "Mỗi lần ra khỏi nhà và khi về, em chào bố mẹ thật lễ phép.",
+   "keBoMe": [
+    "Nhà thơ Tản Đà đã khẳng định ai là người “thân nhất” và “không ai hơn” trong trời đất đối với mỗi chúng ta?",
+    "Theo lời dạy trong bài thơ, “nghĩa chữ hiếu” là gì và tại sao lứa tuổi của các con “nên học trước” bài học này?",
+    "Câu thơ cuối cùng “Đi một bước, nhớ hai thân” muốn nhắc nhở các con điều gì trong cuộc sống hằng ngày?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-05",
+   "bo": "lensau",
+   "so": 5,
+   "tieuDe": "Phép cư xử ngoan ngoãn ở nhà và ở trường",
+   "tieuDeEn": "These verses teach how to behave well: don't whine or be spoiled at home, and be good at school so your parents are happy.",
+   "chuDe": "Cha mẹ và chữ Hiếu",
+   "cau": [
+    {
+     "chu": "Con còn nhỏ,",
+     "bd": 0.12,
+     "kt": 1.03
+    },
+    {
+     "chu": "Có mẹ cha,",
+     "bd": 1.63,
+     "kt": 2.71
+    },
+    {
+     "chu": "Lúc vào ra,",
+     "bd": 2.98,
+     "kt": 4.26
+    },
+    {
+     "chu": "Được vui vẻ.",
+     "bd": 4.75,
+     "kt": 5.68
+    },
+    {
+     "chu": "Con còn bé,",
+     "bd": 6.65,
+     "kt": 7.7
+    },
+    {
+     "chu": "Mẹ hay chiều,",
+     "bd": 8.77,
+     "kt": 9.51
+    },
+    {
+     "chu": "Thấy mẹ yêu,",
+     "bd": 9.88,
+     "kt": 10.75
+    },
+    {
+     "chu": "Chớ làm nũng.",
+     "bd": 11.29,
+     "kt": 12.34
+    },
+    {
+     "chu": "Đã đi học,",
+     "bd": 13.31,
+     "kt": 14.01
+    },
+    {
+     "chu": "Phải cho ngoan,",
+     "bd": 14.51,
+     "kt": 15.53
+    },
+    {
+     "chu": "Hay quấy càn,",
+     "bd": 15.88,
+     "kt": 17.22
+    },
+    {
+     "chu": "Là chẳng hiếu.",
+     "bd": 17.36,
+     "kt": 18.41
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho05-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho05-giang.mp3",
+   "giangGiay": 223,
+   "dichXuoi": [
+    {
+     "vi": "Chúng mình còn nhỏ, có cha mẹ chăm lo, nên ở nhà hay đi đâu cũng được vui vẻ.",
+     "en": "We are still little and our parents take care of us, so we can be happy at home and wherever we go."
+    },
+    {
+     "vi": "Vì chúng mình còn bé nên mẹ hay chiều. Thấy mẹ thương mình, chúng mình đừng làm nũng, mè nheo hay đòi hỏi.",
+     "en": "Because we are small, Mum often spoils us. Knowing she loves us, we shouldn't whine, sulk or demand things."
+    },
+    {
+     "vi": "Đã đi học thì phải ngoan: nghe lời thầy cô, chăm học, hoà thuận với bạn. Nghịch ngợm, quấy phá làm cha mẹ buồn là không hiếu thảo.",
+     "en": "Now that we go to school, we must behave: listen to the teacher, study and get along with friends. Making trouble upsets our parents, and that is not being a good child."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "vào ra",
+     "nghia": "lúc ở nhà, lúc đi đâu đó – mọi lúc trong ngày",
+     "en": "coming and going – all through the day"
+    },
+    {
+     "tu": "chiều",
+     "nghia": "chiều chuộng, làm theo ý con",
+     "en": "to spoil, to give a child what they want"
+    },
+    {
+     "tu": "làm nũng",
+     "nghia": "mè nheo, hờn dỗi để được chiều",
+     "en": "to whine or sulk to get your way"
+    },
+    {
+     "tu": "quấy càn",
+     "nghia": "nghịch ngợm, phá phách, làm phiền người khác",
+     "en": "to misbehave and make trouble"
+    },
+    {
+     "tu": "chẳng hiếu",
+     "nghia": "không hiếu thảo, làm cha mẹ buồn lòng",
+     "en": "not being a good child to your parents"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Vì sao lúc còn nhỏ, chúng mình “được vui vẻ”?",
+     "chon": [
+      "Vì có cha mẹ yêu thương, chăm lo",
+      "Vì có nhiều kẹo",
+      "Vì không phải đi học"
+     ],
+     "dung": 0,
+     "giai": "“Con còn nhỏ, có mẹ cha”: có cha mẹ chăm lo nên con được vui vẻ."
+    },
+    {
+     "hoi": "“Làm nũng” là như thế nào?",
+     "chon": [
+      "Tự đi giày, mặc áo",
+      "Mè nheo, khóc đòi mua đồ chơi",
+      "Giúp mẹ tưới cây"
+     ],
+     "dung": 1,
+     "giai": "Làm nũng là mè nheo, hờn dỗi, đòi mẹ chiều theo ý mình."
+    },
+    {
+     "hoi": "Thấy mẹ thương mình, chúng mình nên làm gì?",
+     "chon": [
+      "Bắt mẹ dọn đồ chơi hộ",
+      "Hờn dỗi khi không được mua đồ",
+      "Tự làm việc của mình, không mè nheo"
+     ],
+     "dung": 2,
+     "giai": "“Thấy mẹ yêu, chớ làm nũng”: thương mẹ thì tự làm việc của mình."
+    },
+    {
+     "hoi": "Ở trường, bạn nhỏ nào đang ngoan?",
+     "chon": [
+      "Giơ tay phát biểu, nghe cô giảng",
+      "Nói chuyện riêng trong giờ học",
+      "Trêu bạn cho bạn khóc"
+     ],
+     "dung": 0,
+     "giai": "“Đã đi học, phải cho ngoan”: trật tự, chăm chú, hoà thuận với bạn."
+    },
+    {
+     "hoi": "Vì sao “quấy càn” ở trường là “chẳng hiếu”?",
+     "chon": [
+      "Vì làm cha mẹ buồn và lo lắng",
+      "Vì làm bạn vui",
+      "Vì được thêm điểm"
+     ],
+     "dung": 0,
+     "giai": "Con quấy phá thì thầy cô phiền lòng, cha mẹ buồn và lo – như thế là chưa hiếu thảo."
+    }
+   ],
+   "vietMam": {
+    "cau": "Em còn nhỏ, có mẹ [cha] chăm lo. Thấy mẹ yêu, em không làm [nũng]. Đã đi học, em phải [ngoan]. Em không quấy [càn].",
+    "them": [
+     "ngủ",
+     "khóc"
+    ]
+   },
+   "baiHoc": [
+    "Có cha mẹ chăm lo là niềm vui lớn.",
+    "Mẹ thương mình thì chớ làm nũng.",
+    "Đi học phải ngoan, không quấy càn."
+   ],
+   "baiHocEn": "Having parents who care for us is a great joy. Mum loves us, so we shouldn't whine. At school, behave well and don't make trouble.",
+   "viecTot": "Tuần này, em tự mặc quần áo, tự đi giày và cất đồ chơi gọn gàng, không cần mẹ nhắc.",
+   "keBoMe": [
+    "Tại sao nhà thơ Tản Đà lại nói khi các con còn nhỏ và có mẹ cha thì luôn “được vui vẻ”?",
+    "Khi được mẹ yêu thương và chiều chuộng, nhà thơ nhắc nhở các con “chớ làm” điều gì, và làm nũng có nghĩa là gì?",
+    "Theo bài thơ, một người học trò nếu “hay quấy càn” ở trường thì vì sao lại bị coi là “chẳng hiếu”?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-06",
+   "bo": "lensau",
+   "so": 6,
+   "tieuDe": "Biết thương nỗi lo của mẹ và giữ gìn sức khỏe",
+   "tieuDeEn": "These verses show how Mum worries about what we eat and cares for us when we are sick – so we should eat sensibly and stay healthy.",
+   "chuDe": "Cha mẹ và chữ Hiếu",
+   "cau": [
+    {
+     "chu": "Con còn bé,",
+     "bd": 0.12,
+     "kt": 1.1
+    },
+    {
+     "chu": "Mẹ hay lo,",
+     "bd": 1.51,
+     "kt": 2.43
+    },
+    {
+     "chu": "Ăn muốn cho,",
+     "bd": 3.15,
+     "kt": 4.05
+    },
+    {
+     "chu": "Lại sợ độc.",
+     "bd": 4.44,
+     "kt": 5.43
+    },
+    {
+     "chu": "Con ốm nhọc,",
+     "bd": 6.4,
+     "kt": 7.13
+    },
+    {
+     "chu": "Mẹ lo thương,",
+     "bd": 7.56,
+     "kt": 8.66
+    },
+    {
+     "chu": "Tìm thuốc thang,",
+     "bd": 9.05,
+     "kt": 10.06
+    },
+    {
+     "chu": "Che nắng gió.",
+     "bd": 10.47,
+     "kt": 11.44
+    },
+    {
+     "chu": "Con nghĩ đó,",
+     "bd": 12.41,
+     "kt": 13.42
+    },
+    {
+     "chu": "Sao cho ngoan,",
+     "bd": 13.6,
+     "kt": 14.69
+    },
+    {
+     "chu": "Hay ăn càn,",
+     "bd": 16.17,
+     "kt": 16.77
+    },
+    {
+     "chu": "Là chẳng hiếu.",
+     "bd": 17.24,
+     "kt": 18.04
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho06-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho06-giang.mp3",
+   "giangGiay": 198,
+   "dichXuoi": [
+    {
+     "vi": "Chúng mình còn bé nên mẹ hay lo. Mẹ muốn cho mình ăn ngon, nhưng lại sợ đồ ăn không sạch làm mình đau bụng.",
+     "en": "Because we are little, Mum worries a lot. She wants to give us tasty food, but she is afraid unclean food will make us sick."
+    },
+    {
+     "vi": "Khi chúng mình ốm mệt, mẹ thương lắm. Mẹ đi tìm thuốc, đắp chăn, che nắng che gió cho mình mau khỏi.",
+     "en": "When we are ill, Mum is full of worry and love. She finds medicine and keeps us warm and sheltered so we get better soon."
+    },
+    {
+     "vi": "Nghĩ đến tình thương ấy, chúng mình phải ngoan: ăn uống sạch sẽ, đúng giờ, nghe lời mẹ. Ăn uống bừa bãi để bị ốm, làm mẹ lo, là không hiếu thảo.",
+     "en": "Thinking of that love, we should be good: eat clean food at the right times and listen to Mum. Eating carelessly and getting sick makes Mum worry – that is not being a good child."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "độc",
+     "nghia": "có hại cho sức khoẻ, ăn vào dễ bị ốm",
+     "en": "harmful, bad for your health"
+    },
+    {
+     "tu": "ốm nhọc",
+     "nghia": "bị ốm, mệt mỏi",
+     "en": "sick and tired"
+    },
+    {
+     "tu": "thuốc thang",
+     "nghia": "thuốc để chữa bệnh",
+     "en": "medicine"
+    },
+    {
+     "tu": "che nắng gió",
+     "nghia": "giữ cho con không bị nắng, bị gió lạnh",
+     "en": "to shelter from sun and wind"
+    },
+    {
+     "tu": "ăn càn",
+     "nghia": "ăn uống bừa bãi, không sạch, không đúng giờ",
+     "en": "eating carelessly"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Vì sao mẹ “ăn muốn cho, lại sợ độc”?",
+     "chon": [
+      "Vì mẹ không thích con ăn",
+      "Vì mẹ muốn con ăn ngon nhưng sợ đồ ăn bẩn làm con ốm",
+      "Vì mẹ muốn ăn một mình"
+     ],
+     "dung": 1,
+     "giai": "Mẹ muốn con ăn ngon, nhưng lo đồ ăn không sạch làm con đau bụng."
+    },
+    {
+     "hoi": "Khi con ốm, mẹ làm gì?",
+     "chon": [
+      "Tìm thuốc, chăm sóc con",
+      "Đi chơi xa",
+      "Không để ý đến con"
+     ],
+     "dung": 0,
+     "giai": "“Tìm thuốc thang, che nắng gió”: mẹ chăm con từng chút."
+    },
+    {
+     "hoi": "Bữa ăn nào giúp chúng mình khoẻ mạnh?",
+     "chon": [
+      "Ăn thật nhiều kẹo",
+      "Đồ ăn không rõ sạch hay bẩn",
+      "Cơm nhà sạch sẽ, đúng giờ"
+     ],
+     "dung": 2,
+     "giai": "Ăn cơm nhà, sạch sẽ, đúng giờ thì khoẻ, mẹ yên lòng."
+    },
+    {
+     "hoi": "“Ăn càn” nghĩa là gì?",
+     "chon": [
+      "Ăn uống bừa bãi, không nghe lời mẹ",
+      "Ăn chậm, nhai kỹ",
+      "Rửa tay trước khi ăn"
+     ],
+     "dung": 0,
+     "giai": "Ăn càn là ăn bừa bãi, ăn đồ không sạch, ăn quá nhiều đồ ngọt."
+    },
+    {
+     "hoi": "Trước khi ăn, bạn nhỏ hiếu thảo nên làm gì?",
+     "chon": [
+      "Đòi ăn kẹo trước bữa cơm",
+      "Rửa tay sạch sẽ",
+      "Vừa ăn vừa xem ti vi"
+     ],
+     "dung": 1,
+     "giai": "Rửa tay, ăn sạch uống sạch là tự giữ sức khoẻ để mẹ không phải lo."
+    }
+   ],
+   "vietMam": {
+    "cau": "Em còn bé nên mẹ hay [lo]. Khi em ốm, mẹ tìm [thuốc] cho em. Em không ăn [càn]. Em rửa [tay] trước khi ăn.",
+    "them": [
+     "chạy",
+     "kẹo"
+    ]
+   },
+   "baiHoc": [
+    "Mẹ luôn lo cho từng bữa ăn của con.",
+    "Khi con ốm, mẹ vất vả chăm sóc.",
+    "Ăn uống sạch sẽ, giữ sức khoẻ là hiếu thảo."
+   ],
+   "baiHocEn": "Mum worries about every meal we eat and works hard when we are sick. Eating clean food and staying healthy is a way to love her back.",
+   "viecTot": "Tuần này, em rửa tay trước mỗi bữa ăn và không đòi ăn kẹo trước bữa cơm.",
+   "keBoMe": [
+    "Khi con muốn ăn, tâm trạng của người mẹ được nhà thơ miêu tả như thế nào qua cụm từ “Ăn muốn cho, Lại sợ độc”?",
+    "Những lúc con bị “ốm nhọc”, người mẹ đã vất vả chăm sóc con như thế nào?",
+    "Vì sao nhà thơ Tản Đà lại khẳng định hành vi “hay ăn càn” (ăn uống bừa bãi) lại bị coi là “chẳng hiếu”?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-07",
+   "bo": "lensau",
+   "so": 7,
+   "tieuDe": "Tình anh em ruột thịt “như tay chân”",
+   "tieuDeEn": "These verses are about brothers and sisters: we are as close as hands and feet, so we love each other, don't get jealous, and treat older siblings kindly and politely.",
+   "chuDe": "Anh em, họ hàng, lễ phép",
+   "cau": [
+    {
+     "chu": "Anh em ruột,",
+     "bd": 0.12,
+     "kt": 1.11
+    },
+    {
+     "chu": "Một mẹ cha,",
+     "bd": 1.44,
+     "kt": 2.52
+    },
+    {
+     "chu": "Mẹ đẻ ra,",
+     "bd": 2.95,
+     "kt": 3.95
+    },
+    {
+     "chu": "Trước sau đó.",
+     "bd": 4.42,
+     "kt": 5.48
+    },
+    {
+     "chu": "Cùng máu mủ,",
+     "bd": 6.45,
+     "kt": 7.35
+    },
+    {
+     "chu": "Như tay chân,",
+     "bd": 7.66,
+     "kt": 8.84
+    },
+    {
+     "chu": "Nên yêu thân,",
+     "bd": 9.01,
+     "kt": 10.02
+    },
+    {
+     "chu": "Chớ ganh tị.",
+     "bd": 10.36,
+     "kt": 11.25
+    },
+    {
+     "chu": "Em coi chị,",
+     "bd": 12.22,
+     "kt": 13.08
+    },
+    {
+     "chu": "Cũng như anh,",
+     "bd": 13.53,
+     "kt": 14.46
+    },
+    {
+     "chu": "Trước là tình,",
+     "bd": 14.91,
+     "kt": 15.74
+    },
+    {
+     "chu": "Sau có lễ.",
+     "bd": 16.18,
+     "kt": 17.1
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho07-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho07-giang.mp3",
+   "giangGiay": 186,
+   "dichXuoi": [
+    {
+     "vi": "Anh chị em ruột là những người cùng một cha một mẹ sinh ra, người ra đời trước, người ra đời sau.",
+     "en": "Brothers and sisters have the same mother and father; some were born earlier, some later."
+    },
+    {
+     "vi": "Anh em cùng một dòng máu, gắn bó như tay với chân. Vì thế phải thương yêu nhau, đừng ganh tị.",
+     "en": "Siblings share the same blood and are as close as hands and feet. So love each other and don't be jealous."
+    },
+    {
+     "vi": "Em đối với chị cũng như với anh: trước hết là thương yêu, sau đó là lễ phép.",
+     "en": "Treat your older sister just like your older brother: first with love, then with good manners."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "anh em ruột",
+     "nghia": "anh chị em cùng cha mẹ sinh ra",
+     "en": "brothers and sisters with the same parents"
+    },
+    {
+     "tu": "máu mủ",
+     "nghia": "cùng một dòng máu, ruột thịt",
+     "en": "related by blood"
+    },
+    {
+     "tu": "như tay chân",
+     "nghia": "gắn bó, giúp đỡ nhau như tay và chân trên một cơ thể",
+     "en": "as close as hands and feet"
+    },
+    {
+     "tu": "ganh tị",
+     "nghia": "tị nạnh, khó chịu vì nghĩ người khác được hơn mình",
+     "en": "to be jealous"
+    },
+    {
+     "tu": "lễ",
+     "nghia": "phép lịch sự: biết thưa gửi, kính trên nhường dưới",
+     "en": "good manners and respect"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "“Anh em ruột” là những ai?",
+     "chon": [
+      "Các bạn cùng lớp",
+      "Anh chị em cùng cha mẹ sinh ra",
+      "Những người hàng xóm"
+     ],
+     "dung": 1,
+     "giai": "“Anh em ruột, một mẹ cha”: cùng một cha mẹ sinh ra."
+    },
+    {
+     "hoi": "Nhà thơ so sánh anh em giống như cái gì?",
+     "chon": [
+      "Như tay với chân",
+      "Như mèo với chó",
+      "Như mưa với nắng"
+     ],
+     "dung": 0,
+     "giai": "“Cùng máu mủ, như tay chân”: gắn bó, luôn giúp đỡ nhau."
+    },
+    {
+     "hoi": "Bạn nhỏ nào đang “ganh tị”?",
+     "chon": [
+      "Chia bánh cho em",
+      "Cùng anh xếp sách",
+      "Hờn dỗi vì em có đồ chơi mới"
+     ],
+     "dung": 2,
+     "giai": "Ganh tị là tị nạnh, hờn dỗi vì nghĩ người khác được hơn mình."
+    },
+    {
+     "hoi": "“Trước là tình” – với anh chị, em nên làm gì?",
+     "chon": [
+      "Thương yêu, chia sẻ với anh chị",
+      "Giành đồ chơi của chị",
+      "Không chơi với anh"
+     ],
+     "dung": 0,
+     "giai": "Tình là thương yêu, quan tâm, chia sẻ với anh chị em."
+    },
+    {
+     "hoi": "“Sau có lễ” – khi nói với anh chị, em nên nói thế nào?",
+     "chon": [
+      "“Không! Kệ em!”",
+      "“Dạ, em cảm ơn anh ạ!”",
+      "Không trả lời"
+     ],
+     "dung": 1,
+     "giai": "Lễ là biết dạ thưa, nói lễ phép, không cãi lại anh chị."
+    }
+   ],
+   "vietMam": {
+    "cau": "Anh em [ruột] cùng một mẹ cha. Anh em gắn bó như tay [chân]. Em không [ganh] tị. Với anh chị, trước là tình, sau có [lễ].",
+    "them": [
+     "chơi",
+     "bạn"
+    ]
+   },
+   "baiHoc": [
+    "Anh em ruột gắn bó như tay với chân.",
+    "Thương yêu nhau, chớ ganh tị.",
+    "Với anh chị: trước là tình, sau có lễ."
+   ],
+   "baiHocEn": "Brothers and sisters are as close as hands and feet. Love each other and don't be jealous. With older siblings, show love first, then good manners.",
+   "viecTot": "Hôm nay, em chia đồ ăn hoặc đồ chơi cho anh chị em (hoặc bạn) và nói lời cảm ơn khi được giúp.",
+   "keBoMe": [
+    "Nhà thơ Tản Đà đã dùng hình ảnh so sánh nào để nói về sự gắn bó giữa những người anh em ruột thịt trong gia đình?",
+    "Tác giả răn dạy anh em trong nhà phải đối xử với nhau như thế nào và “chớ” làm điều gì?",
+    "Hai chữ “tình” và “lễ” ở cuối khổ thơ nhắc nhở các em nhỏ phải cư xử với anh chị của mình như thế nào?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-08",
+   "bo": "lensau",
+   "so": 8,
+   "tieuDe": "Phép tắc ứng xử với họ hàng bề trên",
+   "tieuDeEn": "These verses are about our wider family – uncles and aunts on both sides – and how to greet and respect older people and be kind to younger ones.",
+   "chuDe": "Anh em, họ hàng, lễ phép",
+   "cau": [
+    {
+     "chu": "Bác cùng chú,",
+     "bd": 0.12,
+     "kt": 1.2
+    },
+    {
+     "chu": "Cô cùng dì.",
+     "bd": 1.57,
+     "kt": 2.6
+    },
+    {
+     "chu": "Đều họ hàng,",
+     "bd": 3.1,
+     "kt": 4.23
+    },
+    {
+     "chu": "Là ruột thịt.",
+     "bd": 4.54,
+     "kt": 5.42
+    },
+    {
+     "chu": "Người bề trên,",
+     "bd": 6.39,
+     "kt": 7.38
+    },
+    {
+     "chu": "Phải kính trọng.",
+     "bd": 7.71,
+     "kt": 8.61
+    },
+    {
+     "chu": "Kính người già,",
+     "bd": 9.21,
+     "kt": 10.27
+    },
+    {
+     "chu": "Nhường người nhỏ.",
+     "bd": 10.58,
+     "kt": 11.72
+    },
+    {
+     "chu": "Gặp người lớn,",
+     "bd": 12.69,
+     "kt": 13.6
+    },
+    {
+     "chu": "Phải chào thưa.",
+     "bd": 13.95,
+     "kt": 14.96
+    },
+    {
+     "chu": "Biết dạ thưa,",
+     "bd": 15.27,
+     "kt": 16.21
+    },
+    {
+     "chu": "Biết kính nhường.",
+     "bd": 17.72,
+     "kt": 18.78
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho08-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho08-giang.mp3",
+   "giangGiay": 184,
+   "dichXuoi": [
+    {
+     "vi": "Bác, chú, cô, dì đều là họ hàng ruột thịt của chúng mình, cùng chung ông bà tổ tiên.",
+     "en": "Our uncles and aunts are all our relatives, sharing the same grandparents and ancestors."
+    },
+    {
+     "vi": "Với người lớn tuổi phải kính trọng. Kính người già, và biết nhường nhịn các em nhỏ.",
+     "en": "We must respect people older than us. Respect the elderly, and be kind and give way to younger children."
+    },
+    {
+     "vi": "Gặp người lớn thì khoanh tay chào hỏi. Nói năng biết dạ, biết thưa, biết kính trên nhường dưới.",
+     "en": "When we meet adults, we fold our arms and greet them. We answer politely with “dạ” and “thưa”, respect those older and give way to those younger."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "họ hàng",
+     "nghia": "những người thân trong gia đình lớn: bên nội và bên ngoại",
+     "en": "relatives on both sides of the family"
+    },
+    {
+     "tu": "bác, chú, cô",
+     "nghia": "anh chị em của bố (bác là anh chị của bố, chú là em trai bố, cô là chị em gái của bố)",
+     "en": "your father's brothers and sisters"
+    },
+    {
+     "tu": "bác, cậu, dì",
+     "nghia": "anh chị em của mẹ (cậu là anh em trai của mẹ, dì là chị em gái của mẹ)",
+     "en": "your mother's brothers and sisters"
+    },
+    {
+     "tu": "bề trên",
+     "nghia": "người lớn tuổi hơn, vai trên trong gia đình",
+     "en": "people older or senior to you"
+    },
+    {
+     "tu": "dạ thưa",
+     "nghia": "lời lễ phép khi trả lời, nói chuyện với người lớn",
+     "en": "polite words used when speaking to adults"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Bác, chú, cô, dì là ai của chúng mình?",
+     "chon": [
+      "Người lạ",
+      "Họ hàng ruột thịt",
+      "Bạn của các bạn nhỏ"
+     ],
+     "dung": 1,
+     "giai": "“Đều họ hàng, là ruột thịt.”"
+    },
+    {
+     "hoi": "Với người lớn tuổi, chúng mình cần làm gì?",
+     "chon": [
+      "Kính trọng, lễ phép",
+      "Nói leo, ngắt lời",
+      "Làm như không thấy"
+     ],
+     "dung": 0,
+     "giai": "“Người bề trên, phải kính trọng.”"
+    },
+    {
+     "hoi": "“Nhường người nhỏ” – khi chơi với em họ, em nên làm gì?",
+     "chon": [
+      "Giành hết đồ chơi",
+      "Không cho em chơi cùng",
+      "Nhường em, chơi cùng em"
+     ],
+     "dung": 2,
+     "giai": "Biết nhường nhịn, làm gương cho các em nhỏ."
+    },
+    {
+     "hoi": "Gặp bác đến nhà chơi, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Chạy đi chỗ khác",
+      "Khoanh tay chào: “Con chào bác ạ!”",
+      "Vẫn ngồi xem ti vi"
+     ],
+     "dung": 1,
+     "giai": "“Gặp người lớn, phải chào thưa.”"
+    },
+    {
+     "hoi": "Khi người lớn gọi, bạn nhỏ trả lời thế nào cho lễ phép?",
+     "chon": [
+      "“Dạ, con đây ạ!”",
+      "“Gì thế?”",
+      "Im lặng không trả lời"
+     ],
+     "dung": 0,
+     "giai": "“Biết dạ thưa”: trả lời người lớn phải có “dạ”, “ạ”."
+    }
+   ],
+   "vietMam": {
+    "cau": "Bác, chú, cô, dì đều là [họ] hàng. Người bề trên, em phải kính [trọng]. Gặp người lớn, em phải [chào] thưa. Em biết [nhường] các em nhỏ.",
+    "them": [
+     "chạy",
+     "giành"
+    ]
+   },
+   "baiHoc": [
+    "Bác, chú, cô, dì đều là họ hàng ruột thịt.",
+    "Kính người lớn, nhường người nhỏ.",
+    "Gặp người lớn phải chào, biết dạ thưa."
+   ],
+   "baiHocEn": "Our uncles and aunts are family. Respect older people and give way to younger ones. Greet adults and answer them politely.",
+   "viecTot": "Tuần này, em gọi điện hoặc gặp một người họ hàng và chào hỏi thật lễ phép: “Con chào … ạ!”",
+   "keBoMe": [
+    "Trong khổ thơ này, nhà thơ Tản Đà đã nhắc đến những người thân nào trong họ hàng nội ngoại của các con?",
+    "Đối với người bề trên và người nhỏ tuổi trong gia tộc, bài thơ khuyên các con phải có thái độ ứng xử như thế nào?",
+    "Khi gặp người lớn tuổi hoặc họ hàng, hành động và lời nói cụ thể nào mà các con cần phải thực hiện?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-09",
+   "bo": "lensau",
+   "so": 9,
+   "tieuDe": "Bản đồ gia đình thu nhỏ nội – ngoại",
+   "tieuDeEn": "These verses explain our two family sides: “họ nội” (Dad's side) and “họ ngoại” (Mum's side), so we know what to call each relative.",
+   "chuDe": "Anh em, họ hàng, lễ phép",
+   "cau": [
+    {
+     "chu": "Người trong họ,",
+     "bd": 0.12,
+     "kt": 1.08
+    },
+    {
+     "chu": "Tổ sinh ra,",
+     "bd": 1.33,
+     "kt": 2.55
+    },
+    {
+     "chu": "Ông đến cha,",
+     "bd": 2.76,
+     "kt": 3.82
+    },
+    {
+     "chu": "Bác cùng chú.",
+     "bd": 4.11,
+     "kt": 5.15
+    },
+    {
+     "chu": "Họ nội đó,",
+     "bd": 5.55,
+     "kt": 6.48
+    },
+    {
+     "chu": "Là tông chi,",
+     "bd": 6.73,
+     "kt": 7.72
+    },
+    {
+     "chu": "Cậu và dì,",
+     "bd": 8.69,
+     "kt": 9.57
+    },
+    {
+     "chu": "Về họ mẹ.",
+     "bd": 9.88,
+     "kt": 10.74
+    },
+    {
+     "chu": "Con còn bé,",
+     "bd": 11.71,
+     "kt": 12.6
+    },
+    {
+     "chu": "Nên dạy qua,",
+     "bd": 12.94,
+     "kt": 13.89
+    },
+    {
+     "chu": "Còn họ xa,",
+     "bd": 14.38,
+     "kt": 15.32
+    },
+    {
+     "chu": "Sau mới biết.",
+     "bd": 15.58,
+     "kt": 16.49
+    }
+   ],
+   "soCauMoiKho": 6,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho09-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho09-giang.mp3",
+   "giangGiay": 181,
+   "dichXuoi": [
+    {
+     "vi": "Mọi người trong họ đều do tổ tiên sinh ra: từ cụ, đến ông, đến cha, rồi bác và chú. Đó là họ nội, còn gọi là “tông chi”.",
+     "en": "Everyone in our family line comes from our ancestors: great-grandparents, grandparents, our father, then his brothers. That is Dad's side, “họ nội”."
+    },
+    {
+     "vi": "Cậu và dì là anh chị em của mẹ, thuộc về họ ngoại.",
+     "en": "Mum's brothers (“cậu”) and sisters (“dì”) belong to Mum's side, “họ ngoại”."
+    },
+    {
+     "vi": "Chúng mình còn bé nên chỉ cần học những người thân gần trước. Họ hàng xa hơn, lớn lên rồi sẽ biết.",
+     "en": "We are still little, so we learn about our close relatives first. We'll learn about distant relatives when we're older."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "tổ (tổ tiên)",
+     "nghia": "những người đời trước đầu tiên của dòng họ",
+     "en": "ancestors"
+    },
+    {
+     "tu": "họ nội",
+     "nghia": "họ hàng bên bố",
+     "en": "your father's side of the family"
+    },
+    {
+     "tu": "tông chi",
+     "nghia": "(từ xưa) dòng họ bên nội, gốc rễ và các nhánh của họ",
+     "en": "(old word) the father's family line"
+    },
+    {
+     "tu": "họ ngoại",
+     "nghia": "họ hàng bên mẹ",
+     "en": "your mother's side of the family"
+    },
+    {
+     "tu": "cậu, dì",
+     "nghia": "cậu là anh em trai của mẹ, dì là chị em gái của mẹ",
+     "en": "your mother's brother (cậu) and sister (dì)"
+    },
+    {
+     "tu": "họ xa",
+     "nghia": "họ hàng xa, ít gặp",
+     "en": "distant relatives"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Mọi người trong họ đều bắt nguồn từ ai?",
+     "chon": [
+      "Từ tổ tiên, ông bà đời trước",
+      "Từ hàng xóm",
+      "Từ bạn bè"
+     ],
+     "dung": 0,
+     "giai": "“Người trong họ, tổ sinh ra”: đều từ tổ tiên mà ra."
+    },
+    {
+     "hoi": "Họ nội là họ hàng bên nào?",
+     "chon": [
+      "Bên mẹ",
+      "Bên bố",
+      "Bên cô giáo"
+     ],
+     "dung": 1,
+     "giai": "Họ nội là bên bố: ông nội, bà nội, bác, chú, cô."
+    },
+    {
+     "hoi": "Em trai của mẹ, chúng mình gọi là gì?",
+     "chon": [
+      "Chú",
+      "Bác",
+      "Cậu"
+     ],
+     "dung": 2,
+     "giai": "Anh em trai của mẹ là “cậu”; chị em gái của mẹ là “dì”."
+    },
+    {
+     "hoi": "Em gái của mẹ, chúng mình gọi là gì?",
+     "chon": [
+      "Dì",
+      "Cô",
+      "Mợ"
+     ],
+     "dung": 0,
+     "giai": "“Cậu và dì, về họ mẹ.” Em gái của mẹ là dì."
+    },
+    {
+     "hoi": "Vì sao họ hàng xa thì “sau mới biết”?",
+     "chon": [
+      "Vì họ xa không quan trọng",
+      "Vì không cần chào họ xa",
+      "Vì con còn bé, học từ từ từng bước"
+     ],
+     "dung": 2,
+     "giai": "Con còn bé nên học những người thân gần trước, lớn lên sẽ biết thêm."
+    }
+   ],
+   "vietMam": {
+    "cau": "Người trong họ đều do [tổ] tiên sinh ra. Ông, cha, bác, chú là họ [nội]. Cậu và [dì] là họ mẹ. Họ xa, lớn lên em sẽ [biết].",
+    "them": [
+     "bạn",
+     "quên"
+    ]
+   },
+   "baiHoc": [
+    "Mọi người trong họ đều từ tổ tiên mà ra.",
+    "Họ nội là bên bố, họ ngoại là bên mẹ.",
+    "Học xưng hô đúng với người thân gần trước."
+   ],
+   "baiHocEn": "Everyone in our family comes from our ancestors. Dad's side is “họ nội”, Mum's side is “họ ngoại”. Learn the right names for close relatives first.",
+   "viecTot": "Tuần này, em cùng bố mẹ vẽ một “cây gia đình” có ông bà nội, ông bà ngoại và các bác, chú, cô, cậu, dì.",
+   "keBoMe": [
+    "Theo lời thơ, dòng chảy các thế hệ bên họ nội (được gọi là “tông chi”) bắt nguồn từ ai và gồm những người nào?",
+    "Nhà thơ Tản Đà dạy các con gọi “Cậu” và “Dì” là những người thuộc về bên họ nào?",
+    "Tại sao đối với những người “họ xa”, nhà thơ lại bảo “sau mới biết” mà không bắt các con phải học thuộc ngay bây giờ?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-10",
+   "bo": "lensau",
+   "so": 10,
+   "tieuDe": "Phép lịch sự khi nhà có khách",
+   "tieuDeEn": "These verses teach good manners at home: respect all older relatives, behave when guests visit, accept gifts politely, and never be rude to family.",
+   "chuDe": "Anh em, họ hàng, lễ phép",
+   "cau": [
+    {
+     "chu": "Người trong họ,",
+     "bd": 0.12,
+     "kt": 0.87
+    },
+    {
+     "chu": "Có bề trên,",
+     "bd": 1.36,
+     "kt": 2.29
+    },
+    {
+     "chu": "Lạ hay quen,",
+     "bd": 2.61,
+     "kt": 3.7
+    },
+    {
+     "chu": "Đều phải kính.",
+     "bd": 4.1,
+     "kt": 4.97
+    },
+    {
+     "chu": "Có khách đến,",
+     "bd": 5.94,
+     "kt": 6.84
+    },
+    {
+     "chu": "Không được đùa,",
+     "bd": 7.2,
+     "kt": 8.05
+    },
+    {
+     "chu": "Ai cho quà,",
+     "bd": 8.39,
+     "kt": 9.31
+    },
+    {
+     "chu": "Đừng lấy vội.",
+     "bd": 9.7,
+     "kt": 10.74
+    },
+    {
+     "chu": "Ông bà gọi,",
+     "bd": 11.71,
+     "kt": 12.56
+    },
+    {
+     "chu": "Phải dạ thưa.",
+     "bd": 13.01,
+     "kt": 13.99
+    },
+    {
+     "chu": "Phàm người nhà,",
+     "bd": 14.43,
+     "kt": 15.46
+    },
+    {
+     "chu": "Không được hỗn.",
+     "bd": 15.81,
+     "kt": 16.71
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho10-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho10-giang.mp3",
+   "giangGiay": 170,
+   "dichXuoi": [
+    {
+     "vi": "Trong họ có nhiều người lớn tuổi hơn mình. Dù quen hay chưa quen, chúng mình đều phải kính trọng.",
+     "en": "There are many older people in our family. Whether we know them well or not, we must respect them all."
+    },
+    {
+     "vi": "Nhà có khách thì không chạy nhảy, đùa nghịch. Ai cho quà thì đừng vội giật lấy, hãy nhận bằng hai tay và cảm ơn.",
+     "en": "When guests visit, don't run around or play noisily. When someone gives you a present, don't grab it – take it with both hands and say thank you."
+    },
+    {
+     "vi": "Ông bà gọi thì phải “dạ” thật lễ phép. Với mọi người trong nhà, không được hỗn láo.",
+     "en": "When grandparents call, answer politely with “dạ”. Never be rude to anyone in your family."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "lạ hay quen",
+     "nghia": "người mình chưa gặp nhiều hay người mình đã biết rõ",
+     "en": "strangers or people you know"
+    },
+    {
+     "tu": "đùa",
+     "nghia": "chạy nhảy, nghịch ngợm, làm ồn",
+     "en": "to play around noisily"
+    },
+    {
+     "tu": "lấy vội",
+     "nghia": "vội vàng giật lấy, không chờ, không cảm ơn",
+     "en": "to grab quickly"
+    },
+    {
+     "tu": "phàm",
+     "nghia": "(từ xưa) tất cả, mọi",
+     "en": "(old word) all, every"
+    },
+    {
+     "tu": "hỗn",
+     "nghia": "vô lễ, nói năng không kính trọng người lớn",
+     "en": "rude, disrespectful"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Gặp một người bề trên trong họ mà mình chưa quen, chúng mình nên làm gì?",
+     "chon": [
+      "Vẫn chào hỏi lễ phép",
+      "Không chào vì chưa quen",
+      "Trốn sau lưng mẹ"
+     ],
+     "dung": 0,
+     "giai": "“Lạ hay quen, đều phải kính.”"
+    },
+    {
+     "hoi": "Khi nhà có khách, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Chạy nhảy, la hét",
+      "Ngồi ngoan, không làm ồn",
+      "Ngắt lời người lớn"
+     ],
+     "dung": 1,
+     "giai": "“Có khách đến, không được đùa”: giữ trật tự, không làm ồn."
+    },
+    {
+     "hoi": "Khi được cho quà, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Giật lấy ngay",
+      "Không cảm ơn",
+      "Nhận bằng hai tay và cảm ơn"
+     ],
+     "dung": 2,
+     "giai": "“Ai cho quà, đừng lấy vội”: nhận hai tay, nói lời cảm ơn."
+    },
+    {
+     "hoi": "Ông bà gọi, bạn nhỏ trả lời thế nào?",
+     "chon": [
+      "“Dạ, con đây ạ!”",
+      "“Gì đấy?”",
+      "Làm như không nghe thấy"
+     ],
+     "dung": 0,
+     "giai": "“Ông bà gọi, phải dạ thưa.”"
+    },
+    {
+     "hoi": "“Không được hỗn” nghĩa là gì?",
+     "chon": [
+      "Được cãi lại người lớn",
+      "Không được vô lễ với người trong nhà",
+      "Không được ăn cơm"
+     ],
+     "dung": 1,
+     "giai": "Hỗn là vô lễ. Với mọi người trong nhà, phải lễ phép, kính trọng."
+    }
+   ],
+   "vietMam": {
+    "cau": "Người bề trên, lạ hay [quen], em đều phải kính. Có khách đến, em không [đùa]. Ai cho quà, em không lấy [vội]. Ông bà gọi, em phải [dạ] thưa.",
+    "them": [
+     "hét",
+     "chạy"
+    ]
+   },
+   "baiHoc": [
+    "Lạ hay quen, người lớn đều phải kính.",
+    "Có khách thì không đùa; được quà thì không lấy vội.",
+    "Ông bà gọi phải dạ thưa; không hỗn với người nhà."
+   ],
+   "baiHocEn": "Respect all older people, known or not. Behave when guests visit and accept gifts politely. Answer grandparents with “dạ”, and never be rude at home.",
+   "viecTot": "Tuần này, mỗi khi được cho quà hay được giúp, em nhận bằng hai tay và nói “Con cảm ơn ạ”.",
+   "keBoMe": [
+    "Khi gặp những người bề trên trong dòng họ mà các con cảm thấy còn “lạ” lẫm chưa quen, các con cần có thái độ như thế nào?",
+    "Bài thơ dạy các con phải ứng xử thế nào khi “có khách đến” nhà và khi được “ai cho quà”?",
+    "Hai câu thơ cuối “Phàm người nhà, Không được hỗn” muốn răn dạy các con quy tắc sống cốt lõi nào trong gia đình?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-11",
+   "bo": "lensau",
+   "so": 11,
+   "tieuDe": "Bí kíp tập trung và chăm chỉ học tập",
+   "tieuDeEn": "These verses give tips for studying well: study hard even though play is fun, focus while reading, don't give up, learn with friends and respect your teacher.",
+   "chuDe": "Học tập",
+   "cau": [
+    {
+     "chu": "Con bé dại,",
+     "bd": 0.12,
+     "kt": 0.96
+    },
+    {
+     "chu": "Mải vui chơi.",
+     "bd": 1.43,
+     "kt": 2.37
+    },
+    {
+     "chu": "Muốn ra người,",
+     "bd": 2.78,
+     "kt": 3.78
+    },
+    {
+     "chu": "Phải chăm học.",
+     "bd": 4.55,
+     "kt": 5.49
+    },
+    {
+     "chu": "Miệng đang đọc,",
+     "bd": 6.46,
+     "kt": 7.66
+    },
+    {
+     "chu": "Đừng trông ngang.",
+     "bd": 7.92,
+     "kt": 9.01
+    },
+    {
+     "chu": "Học dở dang,",
+     "bd": 9.33,
+     "kt": 10.36
+    },
+    {
+     "chu": "Đừng có chán.",
+     "bd": 10.67,
+     "kt": 11.69
+    },
+    {
+     "chu": "Học có bạn,",
+     "bd": 12.66,
+     "kt": 13.37
+    },
+    {
+     "chu": "Con dễ hay.",
+     "bd": 13.91,
+     "kt": 14.9
+    },
+    {
+     "chu": "Mến trọng thầy,",
+     "bd": 15.36,
+     "kt": 16.49
+    },
+    {
+     "chu": "Học chóng biết.",
+     "bd": 16.86,
+     "kt": 17.79
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho11-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho11-giang.mp3",
+   "giangGiay": 196,
+   "dichXuoi": [
+    {
+     "vi": "Trẻ nhỏ thì hay ham chơi. Nhưng muốn lớn lên thành người giỏi giang, có ích thì phải chăm học.",
+     "en": "Little children love to play. But to grow up into capable, useful people, we must study hard."
+    },
+    {
+     "vi": "Khi đọc bài thì nhìn vào sách, đừng liếc ngang liếc dọc. Bài học còn dở dang thì đừng chán nản mà bỏ cuộc.",
+     "en": "When you read, keep your eyes on the book and don't look around. If a lesson isn't finished yet, don't get bored and give up."
+    },
+    {
+     "vi": "Học cùng bạn bè thì dễ hiểu, dễ học điều hay. Yêu mến, kính trọng thầy cô thì học mau biết.",
+     "en": "Learning with friends makes it easier to understand and to learn good things from each other. Loving and respecting your teacher helps you learn faster."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "bé dại",
+     "nghia": "còn nhỏ, chưa hiểu biết nhiều",
+     "en": "young and not yet wise"
+    },
+    {
+     "tu": "ra người",
+     "nghia": "lớn lên thành người giỏi giang, có ích",
+     "en": "to grow into a capable, useful person"
+    },
+    {
+     "tu": "trông ngang",
+     "nghia": "nhìn ngang nhìn dọc, không tập trung",
+     "en": "to look around instead of focusing"
+    },
+    {
+     "tu": "dở dang",
+     "nghia": "đang làm, chưa xong",
+     "en": "unfinished"
+    },
+    {
+     "tu": "chóng biết",
+     "nghia": "mau hiểu, mau giỏi",
+     "en": "to learn quickly"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "“Muốn ra người, phải” làm gì?",
+     "chon": [
+      "Chơi cả ngày",
+      "Chăm học",
+      "Ngủ thật nhiều"
+     ],
+     "dung": 1,
+     "giai": "“Muốn ra người, phải chăm học.”"
+    },
+    {
+     "hoi": "Khi đang đọc bài, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Nhìn vào sách, tập trung",
+      "Ngó ra cửa sổ, xem ti vi",
+      "Nói chuyện với bạn"
+     ],
+     "dung": 0,
+     "giai": "“Miệng đang đọc, đừng trông ngang”: mắt nhìn sách, đầu óc tập trung."
+    },
+    {
+     "hoi": "Gặp bài khó, chưa làm xong, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Vứt bút, bỏ đi chơi",
+      "Khóc rồi thôi không học",
+      "Kiên trì làm tiếp"
+     ],
+     "dung": 2,
+     "giai": "“Học dở dang, đừng có chán”: kiên nhẫn, làm tiếp đến khi xong."
+    },
+    {
+     "hoi": "Vì sao “học có bạn” thì dễ hay?",
+     "chon": [
+      "Vì bạn làm bài hộ mình",
+      "Vì cùng giúp nhau, học điều hay của bạn",
+      "Vì có người nói chuyện riêng"
+     ],
+     "dung": 1,
+     "giai": "Học cùng bạn: thảo luận, giúp đỡ nhau, học cái hay của bạn."
+    },
+    {
+     "hoi": "Làm sao để “học chóng biết”?",
+     "chon": [
+      "Yêu mến, kính trọng thầy cô, chăm chú nghe giảng",
+      "Ngủ gật trong lớp",
+      "Chỉ chơi điện thoại"
+     ],
+     "dung": 0,
+     "giai": "“Mến trọng thầy, học chóng biết.”"
+    }
+   ],
+   "vietMam": {
+    "cau": "Em còn bé nên hay mải [chơi]. Muốn ra người, em phải chăm [học]. Đang đọc, em không trông [ngang]. Học dở dang, em không [chán].",
+    "them": [
+     "ngủ",
+     "khóc"
+    ]
+   },
+   "baiHoc": [
+    "Muốn thành người giỏi thì phải chăm học.",
+    "Đọc bài phải tập trung; học dở dang đừng chán.",
+    "Học cùng bạn, kính trọng thầy thì mau tiến bộ."
+   ],
+   "baiHocEn": "To grow into a capable person, study hard. Focus when you read, and don't give up halfway. Learn with friends and respect your teacher, and you'll improve quickly.",
+   "viecTot": "Mỗi ngày tuần này, em đọc sách 10 phút thật tập trung: tắt ti vi, cất điện thoại, chỉ nhìn vào trang sách.",
+   "keBoMe": [
+    "Để khắc phục bản tính “mải vui chơi” của tuổi thơ và hướng tới mục tiêu “muốn ra người”, bài thơ khuyên các con phải làm gì?",
+    "Khi ngồi học bài, các câu thơ nhắc nhở các con không nên làm điều gì và cần giữ đức tính gì?",
+    "Theo bốn câu thơ cuối, làm thế nào để việc học của các con trở nên dễ dàng, thú vị và “chóng biết” hơn?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-12",
+   "bo": "lensau",
+   "so": 12,
+   "tieuDe": "Bài học thiết thực về “phép vệ sinh”",
+   "tieuDeEn": "These verses teach hygiene: don't eat unripe fruit or drink unboiled water, change your clothes, wash your face – and be extra careful in summer.",
+   "chuDe": "Giữ gìn sức khỏe",
+   "cau": [
+    {
+     "chu": "Dạy con biết,",
+     "bd": 0.12,
+     "kt": 1.03
+    },
+    {
+     "chu": "Phép vệ sinh:",
+     "bd": 1.53,
+     "kt": 2.55
+    },
+    {
+     "chu": "Ăn quả xanh,",
+     "bd": 2.96,
+     "kt": 3.93
+    },
+    {
+     "chu": "Khó tiêu hoá.",
+     "bd": 4.31,
+     "kt": 5.48
+    },
+    {
+     "chu": "Uống nước lã,",
+     "bd": 5.95,
+     "kt": 6.93
+    },
+    {
+     "chu": "Có nhiều sâu.",
+     "bd": 7.31,
+     "kt": 8.35
+    },
+    {
+     "chu": "Áo mặc lâu,",
+     "bd": 9.32,
+     "kt": 10.27
+    },
+    {
+     "chu": "Sinh ghẻ lở.",
+     "bd": 10.64,
+     "kt": 11.53
+    },
+    {
+     "chu": "Mặt không rửa,",
+     "bd": 12.15,
+     "kt": 13.08
+    },
+    {
+     "chu": "Sinh u mê.",
+     "bd": 13.48,
+     "kt": 14.39
+    },
+    {
+     "chu": "Đang mùa hè,",
+     "bd": 15.36,
+     "kt": 16.22
+    },
+    {
+     "chu": "Càng phải giữ.",
+     "bd": 16.77,
+     "kt": 17.64
+    }
+   ],
+   "soCauMoiKho": 6,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho12-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho12-giang.mp3",
+   "giangGiay": 199,
+   "dichXuoi": [
+    {
+     "vi": "Phải biết giữ vệ sinh. Ăn quả còn xanh thì khó tiêu, dễ đau bụng. Uống nước lã chưa đun sôi thì có nhiều vi khuẩn.",
+     "en": "We must know how to stay clean and healthy. Unripe fruit is hard to digest and can hurt your tummy. Water that hasn't been made safe can be full of germs."
+    },
+    {
+     "vi": "Áo mặc lâu không giặt thì sinh ngứa ngáy, ghẻ lở. Không rửa mặt thì người mệt mỏi, uể oải, khó tập trung.",
+     "en": "Clothes worn too long without washing cause itchy skin and rashes. Not washing your face makes you feel tired and sluggish."
+    },
+    {
+     "vi": "Mùa hè trời nóng, đồ ăn dễ hỏng, ruồi muỗi nhiều, nên càng phải giữ vệ sinh kỹ hơn.",
+     "en": "In hot summer weather food spoils quickly and there are more flies and mosquitoes, so we must be even more careful to stay clean."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "vệ sinh",
+     "nghia": "giữ cho cơ thể, đồ ăn, nhà cửa sạch sẽ để khỏi ốm",
+     "en": "hygiene – keeping clean to stay healthy"
+    },
+    {
+     "tu": "quả xanh",
+     "nghia": "quả chưa chín",
+     "en": "unripe fruit"
+    },
+    {
+     "tu": "nước lã",
+     "nghia": "nước chưa đun sôi, chưa được làm sạch. Ngày nay nước máy ở nhiều nơi (như Canada) đã sạch, uống được; nhưng nước ao, hồ, sông, suối thì không được uống",
+     "en": "untreated water. Tap water in many places, like Canada, is safe; water from lakes and rivers is not"
+    },
+    {
+     "tu": "sâu",
+     "nghia": "(từ xưa) vi khuẩn, giun sán nhỏ li ti",
+     "en": "(old word) germs and tiny worms"
+    },
+    {
+     "tu": "ghẻ lở",
+     "nghia": "bệnh ngoài da, ngứa, nổi mụn",
+     "en": "itchy skin rashes"
+    },
+    {
+     "tu": "u mê",
+     "nghia": "mệt mỏi, buồn ngủ, không tỉnh táo",
+     "en": "drowsy and dull"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Vì sao không nên ăn quả xanh?",
+     "chon": [
+      "Vì khó tiêu, dễ đau bụng",
+      "Vì quả xanh rất ngọt",
+      "Vì quả xanh không có màu"
+     ],
+     "dung": 0,
+     "giai": "“Ăn quả xanh, khó tiêu hoá.” Quả chưa chín dễ làm đau bụng."
+    },
+    {
+     "hoi": "Nước nào KHÔNG được uống?",
+     "chon": [
+      "Nước đun sôi để nguội",
+      "Nước ở ao, hồ, sông, suối",
+      "Nước sạch trong cốc của em"
+     ],
+     "dung": 1,
+     "giai": "Nước chưa được làm sạch có nhiều vi khuẩn (“sâu”). Nhớ: ăn chín, uống sôi."
+    },
+    {
+     "hoi": "Áo mặc lâu không thay sẽ thế nào?",
+     "chon": [
+      "Thơm tho hơn",
+      "Không sao cả",
+      "Ngứa ngáy, ghẻ lở"
+     ],
+     "dung": 2,
+     "giai": "“Áo mặc lâu, sinh ghẻ lở.” Nhớ thay quần áo sạch mỗi ngày."
+    },
+    {
+     "hoi": "Buổi sáng thức dậy, bạn nhỏ nên làm gì đầu tiên?",
+     "chon": [
+      "Đánh răng, rửa mặt",
+      "Xem ti vi ngay",
+      "Ngủ tiếp"
+     ],
+     "dung": 0,
+     "giai": "“Mặt không rửa, sinh u mê.” Rửa mặt xong thấy tỉnh táo, sảng khoái."
+    },
+    {
+     "hoi": "Vì sao mùa hè càng phải giữ vệ sinh?",
+     "chon": [
+      "Vì mùa hè được nghỉ học",
+      "Vì trời nóng, đồ ăn dễ hỏng, nhiều ruồi muỗi",
+      "Vì mùa hè trời mưa nhiều"
+     ],
+     "dung": 1,
+     "giai": "Mùa hè nóng, ra nhiều mồ hôi, đồ ăn dễ ôi thiu nên càng phải giữ."
+    }
+   ],
+   "vietMam": {
+    "cau": "Em giữ phép vệ [sinh]. Em không ăn quả [xanh]. Em chỉ uống nước [sạch]. Sáng dậy, em rửa [mặt] và đánh răng.",
+    "them": [
+     "kẹo",
+     "bẩn"
+    ]
+   },
+   "baiHoc": [
+    "Ăn chín, uống sôi; không ăn quả xanh.",
+    "Thay áo sạch, rửa mặt mỗi ngày.",
+    "Mùa hè càng phải giữ vệ sinh."
+   ],
+   "baiHocEn": "Eat cooked food and drink safe water; don't eat unripe fruit. Change into clean clothes and wash your face every day. Be extra careful in summer.",
+   "viecTot": "Tuần này, sáng nào em cũng tự đánh răng, rửa mặt, và rửa tay bằng xà phòng trước mỗi bữa ăn.",
+   "keBoMe": [
+    "Tại sao nhà thơ Tản Đà lại khuyên các con không nên “ăn quả xanh” và không được “uống nước lã” hằng ngày?",
+    "Hậu quả của việc để “áo mặc lâu” không thay giặt và “mặt không rửa” được tác giả nhắc đến trong bài thơ là gì?",
+    "Hai câu thơ cuối “Đang mùa hè, Càng phải giữ” nhắc nhở các con điều gì khi thời tiết nắng nóng?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-13",
+   "bo": "lensau",
+   "so": 13,
+   "tieuDe": "Khám phá thế giới các giống vật",
+   "tieuDeEn": "These verses introduce the animal world: deer in the forest, dogs that guard the house, cold-blooded turtles, winged pigeons – and caterpillars we must not touch.",
+   "chuDe": "Thế giới quanh em",
+   "cau": [
+    {
+     "chu": "Các giống vật,",
+     "bd": 0.12,
+     "kt": 0.98
+    },
+    {
+     "chu": "Thật là nhiều:",
+     "bd": 1.32,
+     "kt": 2.12
+    },
+    {
+     "chu": "Như con hươu,",
+     "bd": 2.61,
+     "kt": 3.48
+    },
+    {
+     "chu": "Ở rừng cỏ.",
+     "bd": 3.9,
+     "kt": 4.77
+    },
+    {
+     "chu": "Như con chó,",
+     "bd": 5.23,
+     "kt": 6.25
+    },
+    {
+     "chu": "Nuôi giữ nhà.",
+     "bd": 6.59,
+     "kt": 7.59
+    },
+    {
+     "chu": "Con ba ba,",
+     "bd": 8.56,
+     "kt": 9.36
+    },
+    {
+     "chu": "Loài máu lạnh.",
+     "bd": 9.61,
+     "kt": 10.58
+    },
+    {
+     "chu": "Loài có cánh,",
+     "bd": 11.22,
+     "kt": 12.08
+    },
+    {
+     "chu": "Như chim câu.",
+     "bd": 12.38,
+     "kt": 13.21
+    },
+    {
+     "chu": "Còn loài sâu,",
+     "bd": 14.18,
+     "kt": 15.11
+    },
+    {
+     "chu": "Như bọ róm.",
+     "bd": 15.59,
+     "kt": 16.49
+    }
+   ],
+   "soCauMoiKho": 6,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho13-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho13-giang.mp3",
+   "giangGiay": 189,
+   "dichXuoi": [
+    {
+     "vi": "Có rất nhiều loài vật. Con hươu sống ở rừng, ở đồng cỏ. Con chó được nuôi trong nhà để giữ nhà.",
+     "en": "There are so many kinds of animals. Deer live in forests and meadows. Dogs live with families and guard the house."
+    },
+    {
+     "vi": "Con ba ba là loài máu lạnh: thân nhiệt thay đổi theo nước và không khí xung quanh. Loài có cánh biết bay thì như chim bồ câu.",
+     "en": "The soft-shell turtle is cold-blooded: its body temperature changes with the water and air around it. Animals with wings, like pigeons, can fly."
+    },
+    {
+     "vi": "Còn có loài sâu, như con bọ róm (sâu róm) có lông độc. Không được chạm tay vào.",
+     "en": "There are also caterpillars, like the hairy caterpillar, whose hairs sting. Never touch it."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "giống vật",
+     "nghia": "các loài động vật",
+     "en": "animals"
+    },
+    {
+     "tu": "con hươu",
+     "nghia": "con vật bốn chân hiền lành, sống ở rừng, đồng cỏ",
+     "en": "deer"
+    },
+    {
+     "tu": "con ba ba",
+     "nghia": "con vật giống rùa, mai mềm, sống dưới nước",
+     "en": "soft-shell turtle"
+    },
+    {
+     "tu": "máu lạnh",
+     "nghia": "thân nhiệt thay đổi theo nhiệt độ bên ngoài, không tự giữ ấm được",
+     "en": "cold-blooded"
+    },
+    {
+     "tu": "chim câu",
+     "nghia": "chim bồ câu",
+     "en": "pigeon, dove"
+    },
+    {
+     "tu": "bọ róm",
+     "nghia": "sâu róm: con sâu nhiều lông, chạm vào bị ngứa rát",
+     "en": "hairy caterpillar (its hairs sting)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Theo bài thơ, con hươu sống ở đâu?",
+     "chon": [
+      "Trong nhà",
+      "Ở rừng, đồng cỏ",
+      "Dưới nước"
+     ],
+     "dung": 1,
+     "giai": "“Như con hươu, ở rừng cỏ.”"
+    },
+    {
+     "hoi": "Con vật nào được nuôi để giữ nhà?",
+     "chon": [
+      "Con chó",
+      "Con hươu",
+      "Con cá"
+     ],
+     "dung": 0,
+     "giai": "“Như con chó, nuôi giữ nhà”: chó trung thành, canh giữ nhà."
+    },
+    {
+     "hoi": "Con vật nào là “loài máu lạnh”?",
+     "chon": [
+      "Con mèo",
+      "Con bồ câu",
+      "Con ba ba"
+     ],
+     "dung": 2,
+     "giai": "“Con ba ba, loài máu lạnh”: thân nhiệt thay đổi theo môi trường."
+    },
+    {
+     "hoi": "Con vật nào thuộc “loài có cánh”?",
+     "chon": [
+      "Con chó",
+      "Chim bồ câu",
+      "Con ba ba"
+     ],
+     "dung": 1,
+     "giai": "“Loài có cánh, như chim câu”: chim có cánh, biết bay."
+    },
+    {
+     "hoi": "Thấy con bọ róm trên lá, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Không chạm vào, gọi người lớn",
+      "Cầm lên chơi",
+      "Bỏ vào túi áo"
+     ],
+     "dung": 0,
+     "giai": "Lông bọ róm có độc, chạm vào bị ngứa rát, sưng đỏ. Đừng chạm vào nhé!"
+    }
+   ],
+   "vietMam": {
+    "cau": "Các giống vật thật là [nhiều]. Con hươu ở rừng [cỏ]. Con chó nuôi giữ [nhà]. Chim câu là loài có [cánh].",
+    "them": [
+     "sách",
+     "bàn"
+    ]
+   },
+   "baiHoc": [
+    "Có rất nhiều loài vật, mỗi loài sống một nơi.",
+    "Có loài máu lạnh, có loài có cánh biết bay.",
+    "Thấy sâu róm thì đừng chạm vào."
+   ],
+   "baiHocEn": "There are many kinds of animals, each living in its own place. Some are cold-blooded, some have wings and fly. Never touch a hairy caterpillar.",
+   "viecTot": "Tuần này, em cùng bố mẹ quan sát một con vật quanh nhà (chim, mèo, chó, sóc…) và kể cho bố mẹ nghe nó trông thế nào, sống ở đâu.",
+   "keBoMe": [
+    "Trong các câu thơ đầu, nhà thơ Tản Đà đã nhắc đến hai loài vật bốn chân nào, và môi trường sống hoặc công việc của chúng là gì?",
+    "Con ba ba và chim bồ câu được nhà thơ miêu tả có đặc điểm cơ thể đặc trưng gì giúp chúng ta nhận biết?",
+    "Tại sao tác giả lại nhắc đến loài sâu như “bọ róm” ở cuối khổ thơ, và điều này nhắc nhở các con điều gì?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-14",
+   "bo": "lensau",
+   "so": 14,
+   "tieuDe": "Bài học quan sát về “cây và cỏ”",
+   "tieuDeEn": "These verses teach us to observe plants: trees like the jackfruit have many branches, while rice and grass have stems with joints – and inside, plants are different too.",
+   "chuDe": "Thế giới quanh em",
+   "cau": [
+    {
+     "chu": "Cây và cỏ,",
+     "bd": 0.12,
+     "kt": 0.98
+    },
+    {
+     "chu": "Có khác loài,",
+     "bd": 1.38,
+     "kt": 2.29
+    },
+    {
+     "chu": "Trông bề ngoài,",
+     "bd": 2.84,
+     "kt": 3.73
+    },
+    {
+     "chu": "Cũng dễ biết.",
+     "bd": 4.19,
+     "kt": 5.0
+    },
+    {
+     "chu": "Như cây mít,",
+     "bd": 5.97,
+     "kt": 6.74
+    },
+    {
+     "chu": "Có nhiều cành.",
+     "bd": 7.21,
+     "kt": 8.23
+    },
+    {
+     "chu": "Lúa, cỏ gianh,",
+     "bd": 8.73,
+     "kt": 10.1
+    },
+    {
+     "chu": "Có từng đốt,",
+     "bd": 10.62,
+     "kt": 11.47
+    },
+    {
+     "chu": "Còn trong ruột,",
+     "bd": 12.44,
+     "kt": 13.15
+    },
+    {
+     "chu": "Lại khác nhau.",
+     "bd": 13.69,
+     "kt": 14.7
+    },
+    {
+     "chu": "Vài năm sau,",
+     "bd": 15.16,
+     "kt": 16.15
+    },
+    {
+     "chu": "Con biết kỹ.",
+     "bd": 16.61,
+     "kt": 17.62
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho14-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho14-giang.mp3",
+   "giangGiay": 193,
+   "dichXuoi": [
+    {
+     "vi": "Cây và cỏ có nhiều loài khác nhau. Chỉ cần nhìn kỹ hình dáng bên ngoài là đã nhận ra được.",
+     "en": "Trees and grasses come in many different kinds. Just look carefully at their outside shape and you can tell them apart."
+    },
+    {
+     "vi": "Như cây mít là cây thân gỗ, có nhiều cành to. Còn cây lúa, cỏ gianh thì thân chia thành từng đốt.",
+     "en": "The jackfruit tree has a woody trunk and many big branches. Rice and cogon grass have stems divided into joints."
+    },
+    {
+     "vi": "Bên trong thân cây cũng khác nhau: có cây ruột đặc, có cây ruột rỗng. Lớn lên đi học, chúng mình sẽ biết kỹ hơn.",
+     "en": "Inside, plants are different too: some stems are solid, some are hollow. We'll learn more about it as we grow and keep studying."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "khác loài",
+     "nghia": "thuộc những nhóm cây khác nhau",
+     "en": "of different kinds"
+    },
+    {
+     "tu": "bề ngoài",
+     "nghia": "hình dáng nhìn thấy bên ngoài: thân, cành, lá",
+     "en": "the outside appearance"
+    },
+    {
+     "tu": "cây mít",
+     "nghia": "cây thân gỗ to, nhiều cành, quả mít to có gai",
+     "en": "jackfruit tree"
+    },
+    {
+     "tu": "cỏ gianh",
+     "nghia": "cỏ tranh, lá dài, ngày xưa dùng lợp mái nhà",
+     "en": "cogon grass, once used for roofs"
+    },
+    {
+     "tu": "đốt",
+     "nghia": "từng khúc trên thân cây, như thân tre, thân lúa",
+     "en": "a joint or section of a stem"
+    },
+    {
+     "tu": "ruột",
+     "nghia": "phần bên trong thân cây",
+     "en": "the inside of a stem"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Muốn phân biệt cây và cỏ, trước hết chúng mình làm gì?",
+     "chon": [
+      "Nhắm mắt lại",
+      "Nhìn kỹ hình dáng bên ngoài",
+      "Nếm thử lá cây"
+     ],
+     "dung": 1,
+     "giai": "“Trông bề ngoài, cũng dễ biết”: quan sát thân, cành, lá."
+    },
+    {
+     "hoi": "Cây mít có đặc điểm gì?",
+     "chon": [
+      "Có nhiều cành",
+      "Có từng đốt nhỏ",
+      "Sống dưới nước"
+     ],
+     "dung": 0,
+     "giai": "“Như cây mít, có nhiều cành.”"
+    },
+    {
+     "hoi": "Thân cây lúa, cỏ gianh có gì đặc biệt?",
+     "chon": [
+      "Có nhiều cành to",
+      "Có quả mít",
+      "Có từng đốt"
+     ],
+     "dung": 2,
+     "giai": "“Lúa, cỏ gianh, có từng đốt.”"
+    },
+    {
+     "hoi": "Cây nào cho ra hạt gạo nấu cơm chúng mình ăn?",
+     "chon": [
+      "Cây lúa",
+      "Cây mít",
+      "Cỏ gianh"
+     ],
+     "dung": 0,
+     "giai": "Cây lúa cho hạt thóc, xay ra gạo để nấu cơm."
+    },
+    {
+     "hoi": "“Vài năm sau, con biết kỹ” nghĩa là gì?",
+     "chon": [
+      "Không cần học nữa",
+      "Lớn lên, học tiếp sẽ hiểu sâu hơn",
+      "Phải hiểu hết ngay hôm nay"
+     ],
+     "dung": 1,
+     "giai": "Còn nhỏ thì học điều đơn giản trước; lớn lên sẽ được học kỹ hơn."
+    }
+   ],
+   "vietMam": {
+    "cau": "Cây và [cỏ] có khác loài. Trông bề [ngoài] cũng dễ biết. Cây mít có nhiều [cành]. Lúa, cỏ gianh có từng [đốt].",
+    "them": [
+     "cánh",
+     "nước"
+    ]
+   },
+   "baiHoc": [
+    "Quan sát kỹ thì nhận ra cây và cỏ khác nhau.",
+    "Cây mít nhiều cành; lúa, cỏ gianh có từng đốt.",
+    "Ham học hỏi, lớn lên sẽ hiểu kỹ hơn."
+   ],
+   "baiHocEn": "Look carefully and you'll see trees and grasses are different. The jackfruit tree has many branches; rice and grass have joints. Stay curious – you'll understand more as you grow.",
+   "viecTot": "Tuần này, em ra vườn hoặc công viên với bố mẹ, tìm một cây có nhiều cành và một loại cỏ có thân từng đốt.",
+   "keBoMe": [
+    "Theo lời răn dạy trong bài thơ, để phân biệt “cây và cỏ” có khác loài với nhau hay không, bước đầu tiên các con cần làm gì?",
+    "Nhà thơ Tản Đà đã chỉ ra đặc điểm hình dáng bên ngoài rất khác nhau giữa “cây mít” và “lúa, cỏ gianh” là gì?",
+    "Khi nói về cấu tạo “trong ruột” của thực vật, tại sao tác giả lại bảo “Vài năm sau, con biết kỹ”?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-15",
+   "bo": "lensau",
+   "so": 15,
+   "tieuDe": "Thế giới của các vật vô tri và khoáng vật",
+   "tieuDeEn": "These verses describe non-living things like river stones, pebbles, broken pottery and clay – which old books grouped as “loài kim”, the mineral world.",
+   "chuDe": "Thế giới quanh em",
+   "cau": [
+    {
+     "chu": "Đá bờ sông,",
+     "bd": 0.12,
+     "kt": 1.01
+    },
+    {
+     "chu": "Không sống chết,",
+     "bd": 1.54,
+     "kt": 2.38
+    },
+    {
+     "chu": "Không có biết,",
+     "bd": 3.17,
+     "kt": 3.8
+    },
+    {
+     "chu": "Không có ăn,",
+     "bd": 4.35,
+     "kt": 5.43
+    },
+    {
+     "chu": "Không người lăn,",
+     "bd": 5.72,
+     "kt": 6.61
+    },
+    {
+     "chu": "Cứ nằm đây.",
+     "bd": 7.17,
+     "kt": 7.96
+    },
+    {
+     "chu": "Như đá cuội,",
+     "bd": 8.93,
+     "kt": 9.91
+    },
+    {
+     "chu": "Như đá xanh,",
+     "bd": 10.23,
+     "kt": 11.14
+    },
+    {
+     "chu": "Như mảnh sành,",
+     "bd": 11.5,
+     "kt": 12.37
+    },
+    {
+     "chu": "Như đất thó,",
+     "bd": 13.52,
+     "kt": 14.63
+    },
+    {
+     "chu": "Các vật đó,",
+     "bd": 15.6,
+     "kt": 16.48
+    },
+    {
+     "chu": "Theo loài kim.",
+     "bd": 16.73,
+     "kt": 17.72
+    }
+   ],
+   "soCauMoiKho": 6,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho15-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho15-giang.mp3",
+   "giangGiay": 197,
+   "dichXuoi": [
+    {
+     "vi": "Hòn đá bên bờ sông không sống, không chết, không biết gì, không ăn uống. Nếu không ai lăn đi thì nó cứ nằm yên một chỗ.",
+     "en": "A stone by the river isn't alive and doesn't die; it feels nothing and doesn't eat. If nobody moves it, it just stays where it is."
+    },
+    {
+     "vi": "Những vật như vậy còn có đá cuội, đá xanh, mảnh sành (mảnh vỡ của đồ đất nung) và đất thó (đất sét dẻo).",
+     "en": "Other things like this are pebbles, hard blue stone, pieces of broken pottery and potter's clay."
+    },
+    {
+     "vi": "Người xưa xếp các vật ấy vào “loài kim”, tức là nhóm đất đá, khoáng vật.",
+     "en": "People long ago grouped these things as “loài kim” – the world of earth, stones and minerals."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "vô tri",
+     "nghia": "không có sự sống, không biết, không cảm thấy gì",
+     "en": "non-living, without feelings"
+    },
+    {
+     "tu": "đá cuội",
+     "nghia": "đá nhỏ, tròn, nhẵn vì bị nước chảy mài mòn",
+     "en": "pebble"
+    },
+    {
+     "tu": "đá xanh",
+     "nghia": "đá cứng, màu xám xanh, dùng xây nhà, lát đường",
+     "en": "hard blue-grey stone used for building"
+    },
+    {
+     "tu": "mảnh sành",
+     "nghia": "mảnh vỡ của chum, vại, nồi đất nung",
+     "en": "pieces of broken pottery"
+    },
+    {
+     "tu": "đất thó",
+     "nghia": "đất sét dẻo, mịn, dùng nặn đồ gốm",
+     "en": "potter's clay"
+    },
+    {
+     "tu": "loài kim",
+     "nghia": "(cách gọi xưa) nhóm đất đá, khoáng vật trong lòng đất; ngày nay gọi là khoáng vật",
+     "en": "(old term) the mineral world: earth, stones and metals"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Vật nào sau đây KHÔNG có sự sống?",
+     "chon": [
+      "Con chó",
+      "Cái cây",
+      "Hòn đá"
+     ],
+     "dung": 2,
+     "giai": "“Đá bờ sông, không sống chết, không có biết, không có ăn.”"
+    },
+    {
+     "hoi": "Nếu không ai lăn đi, hòn đá sẽ thế nào?",
+     "chon": [
+      "Tự chạy đi chơi",
+      "Cứ nằm yên một chỗ",
+      "Lớn lên như cây"
+     ],
+     "dung": 1,
+     "giai": "“Không người lăn, cứ nằm đây.”"
+    },
+    {
+     "hoi": "Đá cuội có hình dáng thế nào?",
+     "chon": [
+      "Tròn, nhẵn",
+      "Có nhiều cành",
+      "Có lông mềm"
+     ],
+     "dung": 0,
+     "giai": "Đá cuội tròn, nhẵn vì bị nước chảy mài mòn lâu ngày."
+    },
+    {
+     "hoi": "Đất thó dùng để làm gì?",
+     "chon": [
+      "Để ăn",
+      "Nặn chum, vại, nồi đất",
+      "Để uống"
+     ],
+     "dung": 1,
+     "giai": "Đất thó là đất sét dẻo, nặn thành chum, vại, nồi rồi đem nung."
+    },
+    {
+     "hoi": "Mảnh sành là gì?",
+     "chon": [
+      "Một loại quả",
+      "Một loài chim",
+      "Mảnh vỡ của đồ đất nung"
+     ],
+     "dung": 2,
+     "giai": "Chum, vại, nồi đất bị vỡ thì thành mảnh sành. Mảnh sành sắc, cẩn thận kẻo đứt tay!"
+    }
+   ],
+   "vietMam": {
+    "cau": "Hòn đá không [sống] chết. Đá không có [ăn]. Không người lăn, đá cứ nằm [đây]. Đá cuội, đá xanh, đất thó theo loài [kim].",
+    "them": [
+     "bay",
+     "chạy"
+    ]
+   },
+   "baiHoc": [
+    "Đá, đất là vật vô tri: không sống, không ăn, không biết.",
+    "Đá cuội, đá xanh, mảnh sành, đất thó đều từ đất đá mà ra.",
+    "Người xưa gọi nhóm đất đá ấy là “loài kim”."
+   ],
+   "baiHocEn": "Stones and earth are non-living: they don't eat, grow or feel. Pebbles, blue stone, pottery shards and clay all come from the earth. Long ago this group was called “loài kim”.",
+   "viecTot": "Tuần này, em cùng bố mẹ tìm và so sánh hai thứ: một vật có sự sống (cây, con vật) và một vật vô tri (hòn đá, cái cốc).",
+   "keBoMe": [
+    "Nhà thơ Tản Đà đã dùng những đặc điểm nào để chứng minh “đá bờ sông” là một vật vô tri, không có sự sống?",
+    "Trong khổ thơ, ngoài đá bờ sông, tác giả đã liệt kê thêm những vật chất tự nhiên và đồ vật quen thuộc nào khác?",
+    "Nhà thơ đã xếp tất cả các vật như đất, đá, sành vào một nhóm chung có tên gọi là gì?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-16",
+   "bo": "lensau",
+   "so": 16,
+   "tieuDe": "Bài học về kim loại và giá trị của lao động",
+   "tieuDeEn": "These verses are about metals from the ground – iron and copper for tools, gold and silver for money – and what it means to be rich.",
+   "chuDe": "Thế giới quanh em",
+   "cau": [
+    {
+     "chu": "Các loài kim,",
+     "bd": 0.12,
+     "kt": 1.03
+    },
+    {
+     "chu": "Tìm ở đất.",
+     "bd": 1.36,
+     "kt": 2.22
+    },
+    {
+     "chu": "Nhất là sắt,",
+     "bd": 2.72,
+     "kt": 3.59
+    },
+    {
+     "chu": "Nhì là đồng,",
+     "bd": 4.06,
+     "kt": 4.93
+    },
+    {
+     "chu": "Làm đồ dùng,",
+     "bd": 5.43,
+     "kt": 6.36
+    },
+    {
+     "chu": "Khắp trong nước.",
+     "bd": 6.75,
+     "kt": 7.61
+    },
+    {
+     "chu": "Như vàng bạc,",
+     "bd": 8.58,
+     "kt": 9.33
+    },
+    {
+     "chu": "Càng quý hơn,",
+     "bd": 9.43,
+     "kt": 10.13
+    },
+    {
+     "chu": "Đúc làm tiền,",
+     "bd": 10.54,
+     "kt": 11.49
+    },
+    {
+     "chu": "Để mua bán,",
+     "bd": 12.05,
+     "kt": 12.9
+    },
+    {
+     "chu": "Ai có vạn,",
+     "bd": 13.87,
+     "kt": 14.59
+    },
+    {
+     "chu": "Là người giàu.",
+     "bd": 15.0,
+     "kt": 15.85
+    }
+   ],
+   "soCauMoiKho": 6,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho16-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho16-giang.mp3",
+   "giangGiay": 216,
+   "dichXuoi": [
+    {
+     "vi": "Kim loại được tìm thấy trong lòng đất. Quan trọng nhất là sắt, thứ hai là đồng. Người ta dùng chúng làm đồ dùng khắp nơi trong nước.",
+     "en": "Metals are found in the ground. The most important is iron, then copper. People use them to make tools and things used all over the country."
+    },
+    {
+     "vi": "Vàng và bạc còn quý hơn nữa. Ngày xưa người ta đúc vàng bạc thành tiền để mua bán.",
+     "en": "Gold and silver are even more precious. Long ago, people made them into coins for buying and selling."
+    },
+    {
+     "vi": "Ai có nhiều tiền của thì là người giàu.",
+     "en": "Whoever has a great deal of money and wealth is rich."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "loài kim",
+     "nghia": "(cách gọi xưa) kim loại và khoáng vật trong lòng đất",
+     "en": "(old term) metals and minerals from the ground"
+    },
+    {
+     "tu": "sắt",
+     "nghia": "kim loại rất cứng, làm dao, cuốc, cày",
+     "en": "iron"
+    },
+    {
+     "tu": "đồng",
+     "nghia": "kim loại màu vàng đỏ, bền, làm nồi, mâm",
+     "en": "copper (bronze)"
+    },
+    {
+     "tu": "đúc",
+     "nghia": "nấu chảy kim loại rồi đổ vào khuôn",
+     "en": "to cast metal in a mould"
+    },
+    {
+     "tu": "vạn",
+     "nghia": "mười nghìn; ý nói rất nhiều",
+     "en": "ten thousand – a very large amount"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Các loài kim (kim loại) được tìm thấy ở đâu?",
+     "chon": [
+      "Trên cây",
+      "Trong lòng đất",
+      "Trên mây"
+     ],
+     "dung": 1,
+     "giai": "“Các loài kim, tìm ở đất.”"
+    },
+    {
+     "hoi": "Theo bài thơ, kim loại nào quan trọng nhất để làm đồ dùng?",
+     "chon": [
+      "Sắt",
+      "Nhựa",
+      "Gỗ"
+     ],
+     "dung": 0,
+     "giai": "“Nhất là sắt, nhì là đồng.”"
+    },
+    {
+     "hoi": "Đồ vật nào thường làm bằng đồng?",
+     "chon": [
+      "Quyển vở",
+      "Cái áo",
+      "Cái nồi đồng"
+     ],
+     "dung": 2,
+     "giai": "Đồng bền, dẻo, ngày xưa làm nồi, mâm, chiêng, trống."
+    },
+    {
+     "hoi": "Ngày xưa, vàng bạc được đúc làm gì?",
+     "chon": [
+      "Làm tiền để mua bán",
+      "Làm đồ chơi",
+      "Làm thức ăn"
+     ],
+     "dung": 0,
+     "giai": "“Như vàng bạc, càng quý hơn, đúc làm tiền, để mua bán.”"
+    },
+    {
+     "hoi": "Muốn sau này có cuộc sống đầy đủ, ngay từ bây giờ em nên làm gì?",
+     "chon": [
+      "Đòi bố mẹ cho thật nhiều tiền",
+      "Chăm học, chăm làm, biết tiết kiệm",
+      "Không làm gì cả"
+     ],
+     "dung": 1,
+     "giai": "Muốn ấm no, giàu có thì phải chăm học, chăm làm và biết tiết kiệm."
+    }
+   ],
+   "vietMam": {
+    "cau": "Các loài kim tìm ở [đất]. Nhất là sắt, nhì là [đồng]. Vàng bạc càng [quý] hơn. Người xưa đúc vàng bạc làm [tiền].",
+    "them": [
+     "mây",
+     "lá"
+    ]
+   },
+   "baiHoc": [
+    "Kim loại tìm thấy trong lòng đất.",
+    "Sắt, đồng làm đồ dùng; vàng bạc quý, xưa đúc làm tiền.",
+    "Muốn đủ đầy thì chăm học, chăm làm, biết tiết kiệm."
+   ],
+   "baiHocEn": "Metals come from the ground. Iron and copper make tools; precious gold and silver were once made into money. To live comfortably, study hard, work hard and save.",
+   "viecTot": "Tuần này, em có một ống tiết kiệm nhỏ và giữ gìn cẩn thận đồ dùng học tập của mình.",
+   "keBoMe": [
+    "Các loài kim loại như sắt và đồng có nguồn gốc từ đâu và chúng được con người dùng để làm gì?",
+    "Tại sao vàng và bạc lại được coi là “càng quý hơn” sắt, đồng, và vào thời xưa chúng thường được dùng vào việc gì?",
+    "Hai câu thơ cuối “Ai có vạn, Là người giàu” muốn giải thích cho các con khái niệm gì trong xã hội?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-17",
+   "bo": "lensau",
+   "so": 17,
+   "tieuDe": "Niềm tự hào non sông Việt Nam",
+   "tieuDeEn": "These verses teach about our roots and our country: descendants of “Hồng Lạc”, a land called Việt Nam with a long history, North and South as one, and our neighbours Laos and Cambodia.",
+   "chuDe": "Quê hương",
+   "cau": [
+    {
+     "chu": "Vốn xưa là,",
+     "bd": 0.12,
+     "kt": 1.2
+    },
+    {
+     "chu": "Nhà Hồng Lạc,",
+     "bd": 1.56,
+     "kt": 2.41
+    },
+    {
+     "chu": "Nay tên nước,",
+     "bd": 3.01,
+     "kt": 4.04
+    },
+    {
+     "chu": "Gọi Việt Nam.",
+     "bd": 4.49,
+     "kt": 5.44
+    },
+    {
+     "chu": "Bốn nghìn năm,",
+     "bd": 6.41,
+     "kt": 7.56
+    },
+    {
+     "chu": "Ngày mở rộng.",
+     "bd": 7.68,
+     "kt": 8.87
+    },
+    {
+     "chu": "Nam và Bắc,",
+     "bd": 9.47,
+     "kt": 10.65
+    },
+    {
+     "chu": "Ấy hai miền,",
+     "bd": 10.88,
+     "kt": 11.93
+    },
+    {
+     "chu": "Tuy khác tên,",
+     "bd": 12.41,
+     "kt": 13.62
+    },
+    {
+     "chu": "Đất vẫn một.",
+     "bd": 13.97,
+     "kt": 14.82
+    },
+    {
+     "chu": "Lào, Miên, Việt,",
+     "bd": 15.79,
+     "kt": 16.92
+    },
+    {
+     "chu": "Là Đông Dương.",
+     "bd": 17.38,
+     "kt": 18.23
+    }
+   ],
+   "soCauMoiKho": 4,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho17-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho17-giang.mp3",
+   "giangGiay": 217,
+   "dichXuoi": [
+    {
+     "vi": "Từ xa xưa, người Việt là con cháu nhà Hồng Lạc – theo truyền thuyết là con cháu Lạc Long Quân và Âu Cơ. Ngày nay, tên nước ta là Việt Nam.",
+     "en": "Long ago, the Vietnamese were the descendants of “Hồng Lạc” – in legend, the children of Lạc Long Quân and Âu Cơ. Today our country is called Việt Nam."
+    },
+    {
+     "vi": "Đất nước ta có lịch sử khoảng bốn nghìn năm, ngày càng mở rộng. Miền Bắc và miền Nam tuy có tên gọi khác nhau nhưng vẫn là một đất nước.",
+     "en": "Our country has a history of about four thousand years and grew larger over time. The North and the South have different names, but they are one country."
+    },
+    {
+     "vi": "Lào, Miên (Campuchia) và Việt Nam là ba nước láng giềng, ngày xưa được gọi chung là Đông Dương.",
+     "en": "Laos, Cambodia and Việt Nam are neighbours; long ago, together they were called “Đông Dương” (Indochina)."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "Hồng Lạc",
+     "nghia": "dòng dõi người Việt; theo truyền thuyết, con cháu Lạc Long Quân và Âu Cơ (“con Rồng cháu Tiên”)",
+     "en": "the ancestors of the Vietnamese people in legend"
+    },
+    {
+     "tu": "bốn nghìn năm",
+     "nghia": "cách nói về lịch sử rất lâu đời của đất nước",
+     "en": "four thousand years – a very long history"
+    },
+    {
+     "tu": "mở rộng",
+     "nghia": "làm cho rộng lớn hơn",
+     "en": "to grow larger"
+    },
+    {
+     "tu": "miền",
+     "nghia": "một vùng lớn của đất nước: miền Bắc, miền Trung, miền Nam",
+     "en": "a region (North, Centre, South)"
+    },
+    {
+     "tu": "Miên",
+     "nghia": "tên gọi ngày xưa của nước Campuchia",
+     "en": "an old name for Cambodia"
+    },
+    {
+     "tu": "Đông Dương",
+     "nghia": "tên gọi ngày xưa của vùng gồm ba nước Lào, Campuchia, Việt Nam",
+     "en": "Indochina – the old name for the region of Laos, Cambodia and Việt Nam"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Theo bài thơ, người Việt xưa là con cháu nhà nào?",
+     "chon": [
+      "Nhà trường",
+      "Nhà Hồng Lạc",
+      "Nhà hàng xóm"
+     ],
+     "dung": 1,
+     "giai": "“Vốn xưa là nhà Hồng Lạc” – con Rồng cháu Tiên."
+    },
+    {
+     "hoi": "Tên nước ta ngày nay là gì?",
+     "chon": [
+      "Đông Dương",
+      "Hồng Lạc",
+      "Việt Nam"
+     ],
+     "dung": 2,
+     "giai": "“Nay tên nước, gọi Việt Nam.”"
+    },
+    {
+     "hoi": "“Bốn nghìn năm” nói về điều gì?",
+     "chon": [
+      "Lịch sử rất lâu đời của đất nước",
+      "Tuổi của một cái cây",
+      "Số học sinh trong lớp"
+     ],
+     "dung": 0,
+     "giai": "Đất nước ta có lịch sử khoảng bốn nghìn năm, rất lâu đời."
+    },
+    {
+     "hoi": "“Tuy khác tên, đất vẫn một” nghĩa là gì?",
+     "chon": [
+      "Miền Bắc và miền Nam là hai nước",
+      "Bắc – Nam khác tên nhưng vẫn là một đất nước",
+      "Đất có nhiều màu"
+     ],
+     "dung": 1,
+     "giai": "Nam và Bắc tuy gọi khác tên nhưng vẫn là một đất nước Việt Nam."
+    },
+    {
+     "hoi": "Ba nước nào ngày xưa được gọi chung là Đông Dương?",
+     "chon": [
+      "Bắc, Trung, Nam",
+      "Việt Nam, Canada, Pháp",
+      "Lào, Miên (Campuchia), Việt Nam"
+     ],
+     "dung": 2,
+     "giai": "“Lào, Miên, Việt, là Đông Dương.” Miên là tên xưa của Campuchia."
+    }
+   ],
+   "vietMam": {
+    "cau": "Người Việt vốn là nhà Hồng [Lạc]. Tên nước ta là Việt [Nam]. Đất nước có bốn nghìn [năm]. Nam và Bắc, đất vẫn [một].",
+    "them": [
+     "hai",
+     "ngày"
+    ]
+   },
+   "baiHoc": [
+    "Người Việt chung một cội nguồn: nhà Hồng Lạc.",
+    "Việt Nam có lịch sử lâu đời; Nam – Bắc là một.",
+    "Lào, Campuchia là những nước láng giềng gần gũi."
+   ],
+   "baiHocEn": "Vietnamese people share the same roots: “Hồng Lạc”. Việt Nam has a long history, and North and South are one country. Laos and Cambodia are our close neighbours.",
+   "viecTot": "Tuần này, em cùng bố mẹ tìm Việt Nam trên bản đồ thế giới và hỏi bố mẹ: quê nội, quê ngoại của em ở miền nào?",
+   "keBoMe": [
+    "Theo lời thơ, người dân Việt Nam có cội nguồn thiêng liêng từ đâu và tên nước ngày nay được gọi là gì?",
+    "Ba câu thơ “Tuy khác tên, Đất vẫn một” muốn khẳng định điều gì về đất nước ta?",
+    "Ba đất nước nào được nhà thơ Tản Đà nhắc đến như những người bạn hàng xóm nằm trong khu vực “Đông Dương”?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  },
+  {
+   "ma": "lensau-18",
+   "bo": "lensau",
+   "so": 18,
+   "tieuDe": "Lý tưởng học tập “ích mình, lợi nước”",
+   "tieuDeEn": "The last verses of “Lên Sáu” sum up why we study: to open our minds, work hard, avoid idleness, become useful to ourselves and our country, and never give up.",
+   "chuDe": "Học tập",
+   "cau": [
+    {
+     "chu": "Chữ nước ta,",
+     "bd": 0.12,
+     "kt": 0.98
+    },
+    {
+     "chu": "Ta phải học,",
+     "bd": 1.41,
+     "kt": 2.06
+    },
+    {
+     "chu": "Cho trí óc,",
+     "bd": 2.63,
+     "kt": 3.49
+    },
+    {
+     "chu": "Ngày mở mang.",
+     "bd": 3.89,
+     "kt": 4.81
+    },
+    {
+     "chu": "Muốn vẻ vang,",
+     "bd": 5.33,
+     "kt": 6.31
+    },
+    {
+     "chu": "Phải làm lụng,",
+     "bd": 6.73,
+     "kt": 7.6
+    },
+    {
+     "chu": "Đừng lêu lổng,",
+     "bd": 8.57,
+     "kt": 9.5
+    },
+    {
+     "chu": "Mà hư thân.",
+     "bd": 9.67,
+     "kt": 10.57
+    },
+    {
+     "chu": "Nước đang cần,",
+     "bd": 10.94,
+     "kt": 11.86
+    },
+    {
+     "chu": "Người tài giỏi,",
+     "bd": 12.21,
+     "kt": 13.32
+    },
+    {
+     "chu": "Cố học hỏi,",
+     "bd": 14.29,
+     "kt": 15.21
+    },
+    {
+     "chu": "Để tiến nhanh,",
+     "bd": 15.53,
+     "kt": 16.41
+    },
+    {
+     "chu": "Vừa ích mình,",
+     "bd": 16.85,
+     "kt": 17.74
+    },
+    {
+     "chu": "Vừa lợi nước.",
+     "bd": 18.07,
+     "kt": 18.87
+    },
+    {
+     "chu": "Chớ lùi bước,",
+     "bd": 19.35,
+     "kt": 20.22
+    },
+    {
+     "chu": "Là kẻ hèn.",
+     "bd": 20.63,
+     "kt": 21.49
+    }
+   ],
+   "soCauMoiKho": 6,
+   "amTho": "https://cuocsong.cvcec.org/audio/lensau/kho18-tho.mp3",
+   "amGiang": "https://cuocsong.cvcec.org/audio/lensau/kho18-giang.mp3",
+   "giangGiay": 229,
+   "dichXuoi": [
+    {
+     "vi": "Chữ của nước mình, chúng mình phải học để trí óc ngày càng mở mang. Muốn được vẻ vang, phải chăm chỉ làm việc.",
+     "en": "We must learn our own language so our minds grow every day. To do well and make others proud, we must work hard."
+    },
+    {
+     "vi": "Đừng lười biếng, chơi bời lêu lổng mà thành người hư. Đất nước đang cần những người tài giỏi.",
+     "en": "Don't be lazy and idle, or you'll go astray. Our country needs talented, capable people."
+    },
+    {
+     "vi": "Hãy cố gắng học hỏi để tiến bộ nhanh, vừa có ích cho bản thân, vừa có ích cho đất nước. Gặp khó khăn mà lùi bước là hèn nhát.",
+     "en": "Try hard to learn and improve quickly – good for yourself and good for your country. Backing away from difficulties is giving up."
+    }
+   ],
+   "tuKho": [
+    {
+     "tu": "mở mang",
+     "nghia": "làm cho hiểu biết rộng ra, sáng ra",
+     "en": "to open up, to broaden the mind"
+    },
+    {
+     "tu": "vẻ vang",
+     "nghia": "được mọi người khen, làm gia đình tự hào",
+     "en": "honour, making others proud"
+    },
+    {
+     "tu": "làm lụng",
+     "nghia": "chăm chỉ làm việc",
+     "en": "to work hard"
+    },
+    {
+     "tu": "lêu lổng",
+     "nghia": "lười biếng, chơi bời, không chịu học, không chịu làm",
+     "en": "idle, wasting time"
+    },
+    {
+     "tu": "hư thân",
+     "nghia": "trở thành người hư, không tốt",
+     "en": "to go astray, to become a bad person"
+    },
+    {
+     "tu": "ích mình, lợi nước",
+     "nghia": "có ích cho mình và cho đất nước",
+     "en": "good for yourself and for your country"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": "Học chữ nước ta giúp trí óc chúng mình thế nào?",
+     "chon": [
+      "Ngày càng mở mang",
+      "Mệt mỏi, buồn ngủ",
+      "Không thay đổi gì"
+     ],
+     "dung": 0,
+     "giai": "“Chữ nước ta, ta phải học, cho trí óc, ngày mở mang.”"
+    },
+    {
+     "hoi": "“Muốn vẻ vang” thì phải làm gì?",
+     "chon": [
+      "Ngồi chơi cả ngày",
+      "Đòi người khác làm hộ",
+      "Chăm chỉ làm lụng"
+     ],
+     "dung": 2,
+     "giai": "“Muốn vẻ vang, phải làm lụng.” Không thành công nào tự nhiên mà có."
+    },
+    {
+     "hoi": "“Lêu lổng” là như thế nào?",
+     "chon": [
+      "Đọc sách chăm chỉ",
+      "Lười học, chơi bời suốt ngày",
+      "Giúp bố mẹ việc nhà"
+     ],
+     "dung": 1,
+     "giai": "Lêu lổng là lười biếng, trốn học đi chơi. “Đừng lêu lổng, mà hư thân.”"
+    },
+    {
+     "hoi": "Học giỏi thì có ích cho ai?",
+     "chon": [
+      "Cho mình và cho đất nước",
+      "Không có ích cho ai",
+      "Chỉ để khoe với bạn"
+     ],
+     "dung": 0,
+     "giai": "“Vừa ích mình, vừa lợi nước.”"
+    },
+    {
+     "hoi": "Gặp bài khó, bạn nhỏ nên làm gì?",
+     "chon": [
+      "Bỏ cuộc ngay",
+      "Không cố gắng, lùi bước",
+      "Cố gắng, không lùi bước"
+     ],
+     "dung": 2,
+     "giai": "“Chớ lùi bước, là kẻ hèn”: gặp khó khăn thì cố gắng, không bỏ cuộc."
+    }
+   ],
+   "vietMam": {
+    "cau": "Chữ nước ta, ta phải [học]. Muốn vẻ vang, phải làm [lụng]. Đừng lêu [lổng] mà hư thân. Em cố học hỏi, vừa ích mình, vừa lợi [nước].",
+    "them": [
+     "ngủ",
+     "chơi"
+    ]
+   },
+   "baiHoc": [
+    "Học chữ nước ta để trí óc mở mang.",
+    "Muốn vẻ vang phải chăm làm, đừng lêu lổng.",
+    "Học vừa ích mình, vừa lợi nước; chớ lùi bước."
+   ],
+   "baiHocEn": "Learn our language so your mind grows. To succeed, work hard and don't be idle. Learning is good for you and your country – never give up.",
+   "viecTot": "Tuần này, em viết ước mơ của mình ra một tờ giấy, dán ở góc học tập, và mỗi ngày làm một việc nhỏ hướng tới ước mơ ấy.",
+   "keBoMe": [
+    "Theo lời răn dạy của nhà thơ Tản Đà, việc học chữ Quốc ngữ hằng ngày đem lại lợi ích gì cho “trí óc” của các con?",
+    "Để đạt được cuộc sống “vẻ vang” và tránh bị “hư thân”, bài thơ khuyên các con nên làm gì và tuyệt đối tránh lối sống nào?",
+    "Cụm từ “Vừa ích mình, vừa lợi nước” và câu thơ cuối “Chớ lùi bước” muốn truyền cho các con ý chí như thế nào trong học tập?"
+   ],
+   "nguon": "Thơ: Tản Đà, bài “Lên Sáu” · Giảng và đọc thơ: cô Hà"
+  }
+ ],
+ "lentam": []
+}
