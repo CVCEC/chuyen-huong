@@ -1,0 +1,51 @@
+# Build app iOS trên máy chủ Expo (EAS) và tự gửi lên TestFlight.
+# Chạy tay: tab Actions › "Build iOS lên TestFlight" › Run workflow.
+# Cần một lần: secret EXPO_TOKEN trong Settings › Secrets and variables › Actions,
+# và khoá App Store Connect API tải lên expo.dev (Credentials) để EAS tự gửi TestFlight.
+name: Build iOS lên TestFlight
+
+on:
+  workflow_dispatch:
+    inputs:
+      ghi_chu:
+        description: Ghi chú cho bản build (không bắt buộc)
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lấy mã
+        uses: actions/checkout@v4
+
+      - name: Cài Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Cài EAS và đăng nhập Expo
+        uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Cài thư viện
+        run: npm ci
+
+      - name: Kiểm tra mã
+        run: |
+          npm run typecheck
+          npm test
+
+      - name: Gắn dự án Expo (chỉ cần khi app.json chưa có projectId)
+        run: |
+          if ! grep -q '"projectId"' app.json; then
+            eas init --non-interactive --force
+          fi
+
+      - name: Build iOS và gửi TestFlight
+        run: eas build --platform ios --profile production --non-interactive --no-wait --auto-submit

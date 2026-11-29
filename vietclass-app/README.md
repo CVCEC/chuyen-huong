@@ -59,6 +59,19 @@ Cần: tài khoản Apple Developer đứng tên CVCEC (tổ chức phi lợi nh
 4. Gửi lên TestFlight: `npx eas-cli@latest submit --platform ios --latest`
 5. Mời giáo viên thử qua TestFlight, sửa theo góp ý, rồi gửi duyệt.
 
+### Cách bấm nút trên GitHub (không cần máy tính có cài đặt gì)
+
+Kho có sẵn quy trình `.github/workflows/build-ios.yml`. Làm một lần:
+
+1. Trên expo.dev: Account settings › Access tokens › tạo token, chép lại.
+2. Trên GitHub: kho này › Settings › Secrets and variables › Actions › New repository secret, tên `EXPO_TOKEN`, dán token.
+3. Trong App Store Connect: Users and Access › Integrations › App Store Connect API › tạo khoá (quyền App Manager), tải tệp .p8.
+4. Trên expo.dev: dự án vietclass › Credentials › iOS › thêm App Store Connect API Key (tệp .p8, Key ID, Issuer ID).
+
+Sau đó mỗi lần cần bản mới: tab Actions › “Build iOS lên TestFlight” › Run workflow. Theo dõi tiến trình build trên expo.dev; khoảng 20–40 phút sau bản mới có trong TestFlight.
+
+Quy trình này chưa được chạy thử (cần tài khoản Expo và Apple của CVCEC). Lần chạy đầu có thể cần chỉnh nhỏ; nếu bước “Gắn dự án Expo” báo lỗi, chạy `npx eas-cli@latest init` một lần trên máy tính rồi commit `app.json`.
+
 Mã gói (bundle ID): `org.cvcec.vietclass`. Đổi trước lần build đầu nếu CVCEC muốn mã khác.
 
 ### Lưu ý khi gửi duyệt Apple
