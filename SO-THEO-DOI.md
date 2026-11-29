@@ -90,6 +90,13 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - ✅ U2 Ngữ pháp: nút EN thống nhất, biểu tượng nét đơn, trò xếp câu báo lỗi trật tự từ.
 - ⏳ U2 còn: Hát ca, Bài học cuộc sống (cần gắn kho baihoccuocsong), cổng.
 
+### 2k. Song ngữ và menu (29-11-2026)
+- ✅ Menu cổng trở lại đủ 9 tab như cũ; trên điện thoại dùng nút "Mục lục" mở lưới 9 ô.
+- ✅ Cổng báo ngôn ngữ cho góc học trong khung (bộ mẫu + cổng). Đã thử: nút "Đo giọng" đổi thành "Measure my voice" khi cổng báo EN.
+- ✅ Sửa gấp lỗi do Claude gây ra: Hát ca bai.html lỗi cú pháp từ commit ced7da0 (chú thích nuốt mất lệnh), đã sửa ở d6b9816 và kiểm trên trang thật.
+- ⏳ Song ngữ đầy đủ đợt 1 (đang làm trên nhánh): khobau, truyencotich, vuihoc, hatca, nguphap.
+- ⏳ Đợt 2: venhaem (thiếu ít), baihoc (chưa có EN), cuocsong, vietnam, trienlam (đã tốt), cổng (aria "Chọn cách luyện nói", nhãn Bậc ở trang chủ).
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
