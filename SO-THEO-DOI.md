@@ -111,6 +111,21 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - Chương trình chuyến đi về Việt Nam TẠM ẨN (9 section có hidden + data-tam-an="chuyen-di-ve-viet-nam", phần mở đầu cũ trong <template data-tam-an="hero-chuyen-di">). Mở lại: bỏ thuộc tính hidden.
 - Giữ id "venhaem" và tên miền để không mất kết quả học đã lưu.
 
+### 2n. Kết quả rà soát toàn hệ thống (29-11-2026) – chờ chị duyệt sửa
+Không lỗi nghiêm trọng: 42 trang × 3 cấu hình không lỗi JS, không tràn, 202 link nội bộ đều chạy, không vi phạm quy tắc 1, 2, 7, 10.
+- S1 Vui học: thẻ "?" trong trò "Ai đây?" chỉ 27–32px; nút chính 40px → nâng 44px.
+- S2 Triển lãm: nút 37–41px; "Nghe em đọc"/"Tạm dừng" chưa có tiếng Anh.
+- S3 /hoat-dong/ lấy dữ liệu từ máy chủ ngoài esl.trangphan.org → chép CSV về kho cổng.
+- S4 Chữ Việt sót ở EN: tên trò ở trang chủ Hát ca, dòng chìm Kho báu, Bảng theo dõi CVCEC, lời khen "Giỏi lắm!" khi 0 sao ở Ẩm thực.
+- S5 Vùng chạm nhỏ khác: nút ‹ Ngữ pháp, ô sao Cổ tích, trạm bản đồ Khám phá VN, ô đánh dấu, link nguồn.
+- S6 Thanh góc học trên điện thoại: chữ trượt dưới logo bị cắt.
+- S7 Nhãn "Nâng cao" ở Ngữ pháp, Cuộc sống (gần như nhãn bậc trong Làng).
+- S8 Phản hồi chưa thống nhất "Thử lại nhé" (Vui học, Kho báu, Ẩm thực).
+- S9 Ngữ pháp: âm thanh bài 3–37 chưa có (404 trong console).
+- S10 iPad: trang Học tập, góc học nằm dưới màn đầu.
+- S11 Miền cũ: đường dẫn con không giữ đích.
+- Đã quyết từ trước: nhận dạng giọng nói ở Luyện nói (Chính sách 2026-11-29, tắt dưới 13 tuổi) → cần sửa câu "Luyện nói chỉ chạy trên máy" trong CLAUDE.md cho khớp.
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
