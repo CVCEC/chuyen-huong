@@ -106,6 +106,11 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - ⚠️ Chưa thử được với tài khoản thật (máy Claude không kết nối Firebase): ô biệt danh trống, hướng dẫn 3 bước.
 - Còn mở: vùng chạm < 44px ở baihoc (câu chạm-để-nghe, ô tranh bí mật); chấm số trang sách lật ở truyencotich; test hatca kiem-du-lieu lệch dữ liệu (24 lỗi amThanh, có từ trước).
 
+### 2m. Ẩm thực Việt (29-11-2026) ✅
+- venhaem.cvcec.org thành góc "Ẩm thực Việt – Học tiếng Việt qua món ăn", thuộc Làng học tập Trâu Con; Lộ trình 15+ chỉ còn Vui học.
+- Chương trình chuyến đi về Việt Nam TẠM ẨN (9 section có hidden + data-tam-an="chuyen-di-ve-viet-nam", phần mở đầu cũ trong <template data-tam-an="hero-chuyen-di">). Mở lại: bỏ thuộc tính hidden.
+- Giữ id "venhaem" và tên miền để không mất kết quả học đã lưu.
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
