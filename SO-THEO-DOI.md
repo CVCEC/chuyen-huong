@@ -97,6 +97,15 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - ⏳ Song ngữ đầy đủ đợt 1 (đang làm trên nhánh): khobau, truyencotich, vuihoc, hatca, nguphap.
 - ⏳ Đợt 2: venhaem (thiếu ít), baihoc (chưa có EN), cuocsong, vietnam, trienlam (đã tốt), cổng (aria "Chọn cách luyện nói", nhãn Bậc ở trang chủ).
 
+### 2l. Ngày 29-11-2026 (tối): song ngữ xong và phản hồi người học
+- ✅ Cả 10 góc song ngữ đầy đủ (chế độ English: mọi hướng dẫn bằng tiếng Anh; chữ bài học giữ tiếng Việt): khobau, truyencotich, hatca (kèm U2), nguphap, vuihoc, baihoc/vanhoa, cuocsong, vietnam, venhaem; trienlam vốn đã có. Cổng: thêm nhãn còn sót.
+- ✅ N3: trang Học tập trên điện thoại thấy ngay 6 góc (lưới 2 cột, banner thấp, bỏ mô tả dài).
+- ✅ N4: trang chủ 5 góc gập sẵn các khối giới thiệu dài.
+- ✅ N5: lần đầu vào, máy không để tiếng Việt thì tự hiện tiếng Anh; hướng dẫn 3 bước bằng hình khi vào học lần đầu.
+- ✅ Đăng ký: biệt danh không bắt buộc (để trống thì tự đặt "Bạn Trâu 482"…).
+- ⚠️ Chưa thử được với tài khoản thật (máy Claude không kết nối Firebase): ô biệt danh trống, hướng dẫn 3 bước.
+- Còn mở: vùng chạm < 44px ở baihoc (câu chạm-để-nghe, ô tranh bí mật); chấm số trang sách lật ở truyencotich; test hatca kiem-du-lieu lệch dữ liệu (24 lỗi amThanh, có từ trước).
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
