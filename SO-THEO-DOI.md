@@ -83,6 +83,13 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - Còn mở: D5 (phản hồi theo loại lỗi trong từng góc), ôn theo từng câu (cần lưu chiTiet + sửa Firestore Rules), D6 thống kê thanh hay nhầm; vẽ lại 6 cảnh banner.
 - Lỗi có sẵn từ trước: test hatca báo bài ru-con, vi-dau có amThanh sai (chưa có tệp mà ghi true).
 
+### 2j. Ngày 29-11-2026 (tiếp)
+- ✅ Góc học tập: khung "Cách Trâu Con đánh giá" luôn hiện; mục cơ sở nghiên cứu mở sẵn khi chưa học bài nào.
+- ✅ Banner: 7 cảnh đều vẽ kiểu bé vẽ (phối cảnh trải phẳng, sáp màu, giữa trời để trống cho tiêu đề).
+- ✅ Bộ mẫu: thêm 8 biểu tượng; TTV.goiYLoi (phản hồi theo loại lỗi).
+- ✅ U2 Ngữ pháp: nút EN thống nhất, biểu tượng nét đơn, trò xếp câu báo lỗi trật tự từ.
+- ⏳ U2 còn: Hát ca, Bài học cuộc sống (cần gắn kho baihoccuocsong), cổng.
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
