@@ -68,7 +68,7 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - B: Bảng theo dõi CVCEC tại https://vietclass.cvcec.org/quan-tri/ (c60bc46). Chờ chị thêm UID vào `admins` và thử trên trang thật.
 - Việc tiếp theo: U2–U7 (áp hệ nút vào từng góc), D1–D6, D7b (tài liệu cơ sở đánh giá).
 
-### 2h. Ý kiến của chị Trang ngày 29-11-2026 (chờ duyệt kế hoạch)
+### 2h. Ý kiến của chị Trang ngày 29-11-2026: K1–K4 và K6 đã lên trang thật ✅; còn K5 (= D1–D7)
 - K1 Bảng âm (Luyện nói): mỗi âm chỉ giữ chữ, phiên âm IPA và một nút đọc mẫu (bờ, cờ, chờ…), bỏ các nút từ ví dụ.
 - K2 Âm cuối p, t, c, ch đã ghi là không bật hơi (p̚ t̚ k̚ c̚), đúng theo Kirby (2011). Thêm một dòng giải thích dễ hiểu.
 - K3 Vần "ec" chưa có loa vì chưa có giọng mẫu. Robot giọng AI mới đọc 600/784 câu, các lần chạy sau sẽ làm tiếp. Hiện thêm dòng "Đang thu âm".
