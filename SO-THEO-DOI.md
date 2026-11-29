@@ -76,6 +76,13 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - K5 Góc học tập: gắn cơ sở nghiên cứu (D1–D7) và thêm mục "Vì sao Trâu Con đánh giá như vậy?" có trích nguồn.
 - K6 Banner kiểu tranh trẻ vẽ: đã làm thử bằng bộ lọc sáp màu cho 7 cảnh, chờ chị chọn hướng.
 
+### 2i. K5 ngày 29-11-2026 ✅ (phần lớn)
+- Góc học tập: Ôn lại hôm nay (1–3–7–21 ngày), nhãn Thành thạo (≥ 80% lần gần nhất), ô "bài thành thạo", tiến độ 4 kỹ năng, tự đánh giá 3 mức (15+, chỉ lưu trên máy), mục "Vì sao Trâu Con đánh giá như vậy?" kèm 14 tài liệu đã tra lại.
+- docs/co-so-danh-gia.md (cổng): bảng nguyên tắc → cách làm → nguồn APA 7.
+- Bỏ nâng điểm: hatca (0 điểm → 0 sao), nguphap (không nâng số câu đúng lên 1).
+- Còn mở: D5 (phản hồi theo loại lỗi trong từng góc), ôn theo từng câu (cần lưu chiTiet + sửa Firestore Rules), D6 thống kê thanh hay nhầm; vẽ lại 6 cảnh banner.
+- Lỗi có sẵn từ trước: test hatca báo bài ru-con, vi-dau có amThanh sai (chưa có tệp mà ghi true).
+
 ### 2c. Cần thử trên iPad
 | # | Việc |
 |---|---|
