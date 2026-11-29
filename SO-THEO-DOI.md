@@ -141,7 +141,7 @@ Không lỗi nghiêm trọng: 42 trang × 3 cấu hình không lỗi JS, không 
 - Bảng duyệt "Thơ lễ nghĩa": https://claude.ai/artifact/XKi8GKNeF2TTzRD1JhKKXL
 - "Vui học 15+ · Mẫu Q1 Bài 1": https://claude.ai/artifact/EdhoRpmnq51ccafNXJMH9Z
 
-### 2o. Sửa S1, S2, S4, S5, S6, S8 + CLAUDE.md (29-11-2026) – đã xong trên nhánh, chờ chị nói "Gộp"
+### 2o. Sửa S1, S2, S4, S5, S6, S8 + CLAUDE.md (29-11-2026) – ĐÃ GỘP lên main (29-11-2026)
 - mau-chung `claude/sua-s6-thanh`: S6 thanh tab điện thoại; S5 link email chân trang, link Bỏ qua 44px.
 - cong-truong-tieng-viet `claude/sua-s4-s5-cong`: S4 Bảng theo dõi song ngữ; S5 link News, ô Hiện tiếng Anh.
 - vuihoctiengviet `claude/sua-s1-s8-vuihoc` · khobautiengviet `claude/sua-s4-s8-khobau` · venhaem `claude/sua-s4-s5-s8-venhaem`.
@@ -149,8 +149,16 @@ Không lỗi nghiêm trọng: 42 trang × 3 cấu hình không lỗi JS, không 
 - 12 kho `claude/cap-nhat-claude-md`: CLAUDE.md khớp bản chung (Ẩm thực trong Làng, Luyện nói theo Chính sách 2026-11-29, phản hồi thống nhất), giữ phần riêng.
 - Còn để ngỏ: khampha có ô "Tên của bé" trên bưu thiếp (quy tắc 9?) và link `target="_top"` về cổng (quy tắc 4?); chữ bấm được trong câu truyện cổ tích 37px.
 
-### 2p. Định hướng khung lại website (29-11-2026) – chờ chị duyệt
+### 2p. Định hướng khung lại website (29-11-2026) – CVCEC duyệt; Đợt 1 ĐÃ GỘP lên main
 Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, gamification ít chữ, tab Guide book, tuyến "Ngữ pháp vui" 36 bài B0–B5 + bài mẫu "Có … không?"). Hỏi: kho CVCEC/vietclass-app (Private) dùng để làm gì.
+
+### 2q. Đợt 1 + Tin tức + Bảo mật (29-11-2026) – đã lên main
+- Cổng: 3 cửa vào, nút Học tiếp (khoá mới cvcec-hoc-tiep), trang /van-hoa/ và /guide-book/, menu mới (Hoạt động, Triển lãm trên menu; Giới thiệu, Tin tức trên trang chủ và chân trang), thanh 4 nút điện thoại. cong.css?v=18, cong.js?v=15.
+- CLAUDE.md 12 kho: thêm Khung website, Gamification ít chữ, tuyến Ngữ pháp vui; vietclass-app tạm dừng.
+- Tin tức: 2 bài 23-11-2026 (TTXVN, VietnamPlus) về lớp PEI dùng Trường Tiếng Việt Của Em, Ngày Văn hoá Việt Nam.
+- Bảo mật VI/EN: micro Luyện từ/câu/Hội thoại tắt với hồ sơ dưới 13 tuổi (khớp mã).
+- Môi trường phiên: "Trường Tiếng Việt CVCEC" (thêm báo VN và các tên miền góc học cvcec.org).
+- Việc kế tiếp chờ chị: Đợt 2 (nút "?" trong bài → Guide book, vòng học 5 bước dùng chung), Đợt 3 (bài mẫu "Có … không?", cần chọn nơi đặt tuyến Ngữ pháp vui); tin trang chủ đang chép tay từ /tin-tuc/.
 
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
