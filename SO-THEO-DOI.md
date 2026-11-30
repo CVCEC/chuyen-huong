@@ -111,7 +111,7 @@ Tất cả đều đã nằm trong main hoặc đã bỏ, xoá an toàn.
 - Chương trình chuyến đi về Việt Nam TẠM ẨN (9 section có hidden + data-tam-an="chuyen-di-ve-viet-nam", phần mở đầu cũ trong <template data-tam-an="hero-chuyen-di">). Mở lại: bỏ thuộc tính hidden.
 - Giữ id "venhaem" và tên miền để không mất kết quả học đã lưu.
 
-### 2n. Kết quả rà soát toàn hệ thống (29-11-2026) – chờ chị duyệt sửa
+### 2n. Kết quả rà soát toàn hệ thống (29-11-2026) – S1, S2, S4, S5, S6, S8 ✅ (gộp 29-11); còn S3, S7, S9, S10, S11 chờ chị
 Không lỗi nghiêm trọng: 42 trang × 3 cấu hình không lỗi JS, không tràn, 202 link nội bộ đều chạy, không vi phạm quy tắc 1, 2, 7, 10.
 - S1 Vui học: thẻ "?" trong trò "Ai đây?" chỉ 27–32px; nút chính 40px → nâng 44px.
 - S2 Triển lãm: nút 37–41px; "Nghe em đọc"/"Tạm dừng" chưa có tiếng Anh.
@@ -124,7 +124,7 @@ Không lỗi nghiêm trọng: 42 trang × 3 cấu hình không lỗi JS, không 
 - S9 Ngữ pháp: âm thanh bài 3–37 chưa có (404 trong console).
 - S10 iPad: trang Học tập, góc học nằm dưới màn đầu.
 - S11 Miền cũ: đường dẫn con không giữ đích.
-- Đã quyết từ trước: nhận dạng giọng nói ở Luyện nói (Chính sách 2026-11-29, tắt dưới 13 tuổi) → cần sửa câu "Luyện nói chỉ chạy trên máy" trong CLAUDE.md cho khớp.
+- ✅ Câu Luyện nói trong CLAUDE.md đã sửa theo Chính sách 2026-11-29; Chính sách đã ghi rõ micro tắt dưới 13 tuổi (30-11). cho khớp.
 
 ### 2c. Cần thử trên iPad
 | # | Việc |
@@ -160,6 +160,12 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 - Môi trường phiên: "Trường Tiếng Việt CVCEC" (thêm báo VN và các tên miền góc học cvcec.org).
 - Việc kế tiếp chờ chị: Đợt 2 (nút "?" trong bài → Guide book, vòng học 5 bước dùng chung), Đợt 3 (bài mẫu "Có … không?", cần chọn nơi đặt tuyến Ngữ pháp vui); tin trang chủ đang chép tay từ /tin-tuc/.
 
+### 2r. Rà soát hằng tuần 30-11-2026
+- 12/12 trang trả về 200, 1024px và 390px: không lỗi JS, không tràn ngang, có dòng Copyright, không link cvcec.org mở tab mới. Bỏ qua: Firebase/gstatic bị chặn ở máy kiểm tra; miền cũ truongtiengvietcuaem.cvcec.org không nằm trong mạng được phép của máy kiểm tra (không kiểm được).
+- Mã: không gọi speechSynthesis trực tiếp (chỉ chú thích/kiểm tra hỗ trợ), không tệp ≥ 25 MB.
+- Nhánh chưa gộp: bao-cao-hoc-tap ở venhaem, baihoccuocsong, khampha-vietnam (26-11, ghi kết quả từng câu – cần xem còn cần không); vigilant-cannon (khobau, giữ theo ý chị); huy-giong-ai-dan-ca (hatca, chờ bản thu thật); gifted-keller (chuyen-huong, xoá thư mục vietclass-app cũ). Các nhánh đã gộp (song-ngu-*, sua-*, cap-nhat-claude-md, dot1-ba-cua, he-nut-chung…) có thể xoá.
+- Việc mới đang chờ chị: cấu trúc 3 con đường (Làng / Lộ trình 15+ / Văn hoá Việt), chuyển Ngữ pháp sang Lộ trình, gom hướng dẫn của các góc vào Sổ tay, Chương trình CVCEC Bậc 2–5 (Vui học Q1–2 chỉ Bậc 0–1).
+
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
 Trang: <mã trong mục 1, ví dụ KHOBAU>
@@ -181,3 +187,4 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 | Ngày | Tốt / Cần xem / Lỗi | Lỗi mới | Ghi chú |
 |---|---|---|---|
 | 28-11-2026 | 13 / 0 / 0 (trang chủ) | – | Mốc ban đầu |
+| 30-11-2026 | 12 / 0 / 0 (+1 không kiểm được: miền cũ) | – | Sau gộp Đợt 1, S1–S8; 6 nhánh chưa gộp cần chị quyết |
