@@ -166,6 +166,16 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 - Nhánh chưa gộp: bao-cao-hoc-tap ở venhaem, baihoccuocsong, khampha-vietnam (26-11, ghi kết quả từng câu – cần xem còn cần không); vigilant-cannon (khobau, giữ theo ý chị); huy-giong-ai-dan-ca (hatca, chờ bản thu thật); gifted-keller (chuyen-huong, xoá thư mục vietclass-app cũ). Các nhánh đã gộp (song-ngu-*, sua-*, cap-nhat-claude-md, dot1-ba-cua, he-nut-chung…) có thể xoá.
 - Việc mới đang chờ chị: cấu trúc 3 con đường (Làng / Lộ trình 15+ / Văn hoá Việt), chuyển Ngữ pháp sang Lộ trình, gom hướng dẫn của các góc vào Sổ tay, Chương trình CVCEC Bậc 2–5 (Vui học Q1–2 chỉ Bậc 0–1).
 
+### 2s. Ba con đường + Sổ tay + Chương trình CVCEC Bậc 2 (30-11-2026) – ĐÃ GỘP lên main
+- Ba con đường tách hẳn: Làng (dưới 15) · Lộ trình 15+ · Văn hoá Việt; chỉ Luyện nói chung cho Làng và Lộ trình. Ngữ pháp chuyển sang Lộ trình (tham khảo Bậc 2–4, có tính tiến độ). Triển lãm tab riêng.
+- Hướng dẫn của các góc gom về Sổ tay (#goc-<id>); trang góc chỉ còn tên, 1 câu phụ đề, nút "Sổ tay hướng dẫn".
+- Khung Chương trình CVCEC 40 chủ điểm được duyệt; Bậc 2 có 10 bài cv-b2-01…10 (CVCEC duyệt bài mẫu, đã gộp).
+
+### 2t. Bình duyệt chuyên môn (01-12-2026) – CVCEC duyệt "làm hết"
+- Bản bình duyệt: https://claude.ai/artifact/5eT7cg6MyXHXt7Qyv5aDwd
+- Quyết định: làm Đợt A–E; chuẩn dấu KIỂU MỚI (hoá, khoẻ, thuỷ); tạm dừng Bậc 3 đến khi Bậc 2 dày (Đợt C); Ngữ pháp vẫn tính tiến độ (chỉ Đọc, Viết); làm Bậc 0–1 cho người lớn, bài xếp bậc, tuyến gốc Việt (Đợt D); GIỮ NGUYÊN trạm Hoàng Sa, Trường Sa.
+- Đợt A–B đang làm trên nhánh claude/binh-duyet-ab (cổng, mau-chung, vuihoc, nguphap, khobau, truyencotich, trienlam, khampha, hatca, cuocsong). Chưa gộp.
+
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
 Trang: <mã trong mục 1, ví dụ KHOBAU>
