@@ -174,7 +174,9 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 ### 2t. Bình duyệt chuyên môn (01-12-2026) – CVCEC duyệt "làm hết"
 - Bản bình duyệt: https://claude.ai/artifact/5eT7cg6MyXHXt7Qyv5aDwd
 - Quyết định: làm Đợt A–E; chuẩn dấu KIỂU MỚI (hoá, khoẻ, thuỷ); tạm dừng Bậc 3 đến khi Bậc 2 dày (Đợt C); Ngữ pháp vẫn tính tiến độ (chỉ Đọc, Viết); làm Bậc 0–1 cho người lớn, bài xếp bậc, tuyến gốc Việt (Đợt D); GIỮ NGUYÊN trạm Hoàng Sa, Trường Sa.
-- Đợt A–B đang làm trên nhánh claude/binh-duyet-ab (cổng, mau-chung, vuihoc, nguphap, khobau, truyencotich, trienlam, khampha, hatca, cuocsong). Chưa gộp.
+- Đợt A–B ĐÃ GỘP lên main 01-12-2026 (cổng, mau-chung, vuihoc, nguphap, khobau, truyencotich, trienlam, khampha). CVCEC đã dán luật Firestore mới (không nhóm tuổi, dưới 13 không xếp hạng, tên gọi không bắt buộc) – luật chặn bản cổng cũ nên gộp ngay cùng ngày.
+- Đợt C (làm dày Bậc 2: 6–8 lượt/trò, đoạn nghe 60–90 giây, nhiệm vụ Nói/Viết, "Tôi làm được") đang làm trên nhánh claude/dot-c-bac-2 (vuihoc). Đợt D, E làm sau.
+- Việc còn treo: Luyện nói chưa gửi kết quả về cổng nên kỹ năng Nói luôn "chưa đo".
 
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
