@@ -178,6 +178,14 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 - Đợt C (làm dày Bậc 2: 6–8 lượt/trò, đoạn nghe 60–90 giây, nhiệm vụ Nói/Viết, "Tôi làm được") đang làm trên nhánh claude/dot-c-bac-2 (vuihoc). Đợt D, E làm sau.
 - Việc còn treo: Luyện nói chưa gửi kết quả về cổng nên kỹ năng Nói luôn "chưa đo".
 
+### 2u. Ontario, quyền riêng tư Canada, Bậc 0–2 người lớn, Đọc – viết (03-12-2026) – ĐÃ GỘP lên main
+- CVCEC duyệt và bảo "Gộp hết" 03-12-2026. Gộp 12 kho: mau-chung (claude/tich-hop-mau), cổng (claude/dot-f-dau-moi), vuihoc (claude/dot-f-vuihoc), truong-tieng-viet (claude/dot-f-tieng-viet-co-ban), hatca (claude/hatca-soat-loi), nguphap, baihoccuocsong (claude/dot-f-dau-moi), trienlam, khampha, khobau, truyencotich (claude/dot-f-phong-dau), venhaem (claude/cap-nhat-claude-md-3).
+- Nội dung: Tiếng Việt cơ bản 80 bài (thơ Lên Sáu tuỳ chọn, Bài 1–2 chia chặng, 4 trò chính Bài 3–70, Nghe – nói lại không micro, thẻ Em làm được, khung Ontario 6 mạch + 4 mức, ⭐ từ 85%, q đọc "quờ", "Chớ ngủ nhè" = ngủ dậy còn khóc, mè nheo); Chương trình CVCEC Bậc 0–1 người lớn (22 bài), Bậc 2 dày, Đọc – viết dv-01…10, bài xếp bậc, Ngữ pháp vui xếp lại, IPA cho tên chữ cái quốc tế khi đánh vần tên nước ngoài; Luyện nói (Nghe phân biệt, tự luyện không micro, chủ đề người lớn Bậc 0–2, gửi điểm); Chính sách bảo mật 2026-12-03 (14 mục, không thu họ tên, đồng ý theo nơi ở CA<14 / EU-UK<16 / khác<13, xoá sau 24 tháng); phông tự lưu (bỏ Google Fonts); dấu kiểu mới; Hát ca 13 bài "Đang soát lời", vè loài vật thay bằng "Con kiến mà leo cành đa"; Hoạt động đọc games.csv trong kho; CLAUDE.md 12 kho cập nhật.
+- Giữ tên "Hội đồng Văn hóa Giáo dục Canada Việt Nam" như đã đăng ký.
+- CVCEC cần: dán luật Firestore bản 4 (docs/firestore.rules của cổng) và Publish; điền người phụ trách quyền riêng tư và 16 việc ở docs/quyen-rieng-tu-ke-hoach.md; tạo secret FIREBASE_SERVICE_ACCOUNT để chạy công cụ chuyển dữ liệu và xoá tài khoản cũ.
+- Đang làm (Đợt G): Chương trình CVCEC Bậc 3–5 (cv-b3-02…cv-b5-10, CVCEC giao "làm hết luôn"); dịch tiếng Anh thẻ Em làm được.
+- Để sau cùng: âm thanh (chu-q.mp3 cần thu lại "quờ").
+
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
 Trang: <mã trong mục 1, ví dụ KHOBAU>
