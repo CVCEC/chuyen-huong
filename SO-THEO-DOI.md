@@ -186,6 +186,14 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 - Đang làm (Đợt G): Chương trình CVCEC Bậc 3–5 (cv-b3-02…cv-b5-10, CVCEC giao "làm hết luôn"); dịch tiếng Anh thẻ Em làm được.
 - Để sau cùng: âm thanh (chu-q.mp3 cần thu lại "quờ").
 
+### 2v. Chương trình CVCEC Bậc 3–5 đủ bài, dịch thẻ "Em làm được" (03-12-2026) – ĐÃ GỘP lên main
+- CVCEC duyệt 6 điểm Bậc 3 (lục bát "Thư gửi bà", "Bán anh em xa…", từ miền Nam, phép lịch sự, "uống nước nhớ nguồn", nghĩa thành ngữ), đã soát Bậc 4–5, bảo "Gộp lên trang thật" 03-12-2026.
+- vuihoc (claude/tich-hop-bac-3-5): cv-b3-02…10, cv-b4-01…10, cv-b5-01…10 (cv-b5-10 kết thúc lộ trình, về #cvcec); kiem-cv đoạn nghe theo bậc (B3 180–260, B4 220–320, B5 260–380), Bậc 3–5 không bắt buộc dịch từng lượt; câu hỏi nghe Bậc 5 có tiếng Anh; chế độ EN: nhãn nút loa tiếng Anh, mã thông tư ở chân trang gắn lang="vi"; cv.js ?v=8, muc-luc ?v=5.
+- truong-tieng-viet (claude/em-lam-duoc-en): 354 câu tiếng Anh cho thẻ "Em làm được" và trò thơ (chung/tho-le-nghia.json hoiEn/dungEn/saiEn).
+- mau-chung (claude/nunito-900): Nunito khai báo 400–1000 (tệp biến thiên sẵn trục 200–1000).
+- CLAUDE.md 12 kho (claude/claude-md-bac-3-5): Bậc 3–5 đủ bài, tiếng Anh giảm dần theo bậc.
+- Còn lại: âm thanh làm sau cùng (4.902 câu trong giong-ai/can-doc.tsv, chu-q.mp3 thu lại "quờ", vè hatca); 13 bài hatca chờ soát lời; việc của CVCEC: dán quy tắc Firestore bản 4, điền kế hoạch quyền riêng tư, tạo khoá FIREBASE_SERVICE_ACCOUNT.
+
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
 Trang: <mã trong mục 1, ví dụ KHOBAU>
