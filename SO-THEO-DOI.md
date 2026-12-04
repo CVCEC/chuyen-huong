@@ -192,7 +192,8 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 - truong-tieng-viet (claude/em-lam-duoc-en): 354 câu tiếng Anh cho thẻ "Em làm được" và trò thơ (chung/tho-le-nghia.json hoiEn/dungEn/saiEn).
 - mau-chung (claude/nunito-900): Nunito khai báo 400–1000 (tệp biến thiên sẵn trục 200–1000).
 - CLAUDE.md 12 kho (claude/claude-md-bac-3-5): Bậc 3–5 đủ bài, tiếng Anh giảm dần theo bậc.
-- Còn lại: âm thanh làm sau cùng (4.902 câu trong giong-ai/can-doc.tsv, chu-q.mp3 thu lại "quờ", vè hatca); 13 bài hatca chờ soát lời; việc của CVCEC: dán quy tắc Firestore bản 4, điền kế hoạch quyền riêng tư, tạo khoá FIREBASE_SERVICE_ACCOUNT.
+- Còn lại: âm thanh làm sau cùng (4.902 câu trong giong-ai/can-doc.tsv, chu-q.mp3 thu lại "quờ", vè hatca); 13 bài hatca chờ soát lời; việc của CVCEC: điền kế hoạch quyền riêng tư, tạo khoá FIREBASE_SERVICE_ACCOUNT.
+- 04-12-2026: CVCEC đã xuất bản quy tắc Firestore bản 4 (docs/firestore.rules của cổng, 18.626 ký tự) cho dự án truong-tieng-viet-cvcec; bản 3 còn trong lịch sử thẻ Rules.
 
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
