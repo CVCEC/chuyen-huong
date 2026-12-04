@@ -227,3 +227,5 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 - Câu mục tiêu: "Hôm nay mình học: …" (baihoc 238 câu, trường homNayHoc), "Hôm nay tôi học: …" (vuihoc 71 câu); câu Lộ trình "Học xong bậc này, bạn làm được…" giữ.
 - CLAUDE.md 12 kho cập nhật (câu mục tiêu, lưu ý sử dụng ở /bao-mat/#quyen-su-dung).
 - Đang làm: Đợt 2 Luyện nói (nhánh claude/dot-h-luyen-noi, từ dot-h-cong).
+- 04-12-2026: CVCEC xuất bản quy tắc Firestore bản 5 (thêm dongYMicro) và bảo "Gộp Đợt 2". Đã gộp cổng claude/dot-h-luyen-noi: Luyện thanh (bảng ghép t + a = ta có loa, bước 3 có 6 thanh đọc mẫu, bỏ giới thiệu và nút quay vòng; giữ 2 nút Luyện thanh dẫn sang bài), Luyện từ/câu Mức 1–4 + nói theo chấm 1–3 sao, Hội thoại ghi âm nghe lại trên máy; micro cho trẻ khi cha mẹ đồng ý (ô ở đăng ký, công tắc ở Hồ sơ); Chính sách bảo mật 2026-12-04 (mọi tài khoản đồng ý lại); mục 15 thêm Khám phá Việt Nam / nghiên cứu.
+- Đang làm: Đợt 3 hành trình 80 trạm + làng văn hoá (truong-tieng-viet, nhánh claude/dot-h-hanh-trinh).
