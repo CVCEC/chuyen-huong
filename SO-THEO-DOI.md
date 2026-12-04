@@ -217,3 +217,13 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 |---|---|---|---|
 | 28-11-2026 | 13 / 0 / 0 (trang chủ) | – | Mốc ban đầu |
 | 30-11-2026 | 12 / 0 / 0 (+1 không kiểm được: miền cũ) | – | Sau gộp Đợt 1, S1–S8; 6 nhánh chưa gộp cần chị quyết |
+
+### 2w. Rà soát CVCEC 04-12-2026 – Đợt 1 ĐÃ GỘP lên main (kế hoạch 6 đợt đã duyệt)
+- Đăng ký: lỗi do trang /dang-nhap/ mới (03-12) chạy với luật bản 3; CVCEC xuất bản bản 4 sáng 04-12 nên hết. Thêm: email đã có thì tự đăng nhập, lời báo lỗi rõ. Nhờ CVCEC xem Authentication → Settings → User actions "Enable create (sign-up)".
+- Cổng: banner hiện trọn ảnh, bỏ "Học tiếp" (giữ khoá), báo chí 2 dòng chạy (12 tin tức, 6 phóng sự), giới thiệu hiện hết; /hoat-dong/ "Dành cho giáo viên"; /bao-mat/ mục 15 Quyền sử dụng tài liệu; Sổ tay khối "Lưu ý sử dụng", thẻ #goc-khobau có Bảy trò chơi.
+- Kho báu: bảng phân biệt ca dao – tục ngữ – thành ngữ có minh hoạ; 3 phần; bỏ Câu hay hôm nay; giữ trang Trò chơi riêng; tn12, tn13 giữ ở Thành ngữ.
+- Triển lãm: một ngôn ngữ mỗi lúc, khung mục đích; Ẩm thực: bỏ "Tám món"; gỡ lưu ý ở chân trang (cả Bản đồ, Kho báu; nút trong Cài đặt Bản đồ cũng gỡ).
+- Bản đồ: giọng máy EN ưu tiên giọng nữ (bộ mẫu timGiongAnh), 427 câu EN vào can-doc.tsv cho robot (giọng Kore, UU_TIEN=en nếu cần); hình câu hỏi đặt sát câu hỏi; sửa cổng/nhũ đá/sao biển.
+- Câu mục tiêu: "Hôm nay mình học: …" (baihoc 238 câu, trường homNayHoc), "Hôm nay tôi học: …" (vuihoc 71 câu); câu Lộ trình "Học xong bậc này, bạn làm được…" giữ.
+- CLAUDE.md 12 kho cập nhật (câu mục tiêu, lưu ý sử dụng ở /bao-mat/#quyen-su-dung).
+- Đang làm: Đợt 2 Luyện nói (nhánh claude/dot-h-luyen-noi, từ dot-h-cong).
