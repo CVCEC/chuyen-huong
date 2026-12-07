@@ -2,7 +2,7 @@
 
 > Nguồn duy nhất về **việc gì đang dở, ai đang chờ ai**. Phiên "🏫 TRUNG TÂM ĐIỀU PHỐI" đọc tệp này trước mỗi lệnh và cập nhật nó sau mỗi việc.
 > Quy tắc làm trang vẫn nằm ở `CLAUDE.md` của kho CVCEC/mau-chung (không chép lại ở đây).
-> Cập nhật lần cuối: 28-11-2026 (tối). 14 phiên cũ đã được lưu trữ.
+> Cập nhật lần cuối: 07-12-2026 (rà soát hằng tuần). 14 phiên cũ đã được lưu trữ.
 
 ## 1. Bản đồ hệ thống
 
@@ -195,6 +195,14 @@ Tài liệu: https://claude.ai/artifact/4E1LA652NwPT47mvC4XRHn (3 cửa vào, ga
 - Còn lại: âm thanh làm sau cùng (4.902 câu trong giong-ai/can-doc.tsv, chu-q.mp3 thu lại "quờ", vè hatca); 13 bài hatca chờ soát lời; việc của CVCEC: điền kế hoạch quyền riêng tư, tạo khoá FIREBASE_SERVICE_ACCOUNT.
 - 04-12-2026: CVCEC đã xuất bản quy tắc Firestore bản 4 (docs/firestore.rules của cổng, 18.626 ký tự) cho dự án truong-tieng-viet-cvcec; bản 3 còn trong lịch sử thẻ Rules.
 
+### 2x. Rà soát hằng tuần 07-12-2026
+- ✅ Đã kiểm trong git, đều nằm trên main: cổng b121146 (link biểu đồ phát triển cùng tab, bỏ tên giáo trình ở /chung-tay/), a9d3fdd (video hoạt động HD); truyencotich 4759924 + 490309b (30 video cổ tích; robot còn 152/442 câu chưa có giọng); baihoccuocsong fe244b7 (robot Kore cho video giới thiệu, 0/14 câu có giọng); khampha-vietnam 6a94862 (bỏ bản đồ chữ S trên banner).
+- ✅ IPA Ẩm thực (claude/dot-h-ipa) đã gộp 04-12 (venhaem ace90be, cổng 2aef8ef). Mục "Chờ CVCEC: IPA" ở 2w coi như xong.
+- 🟡 Robot giọng AI: từ 06-12 Gemini trả 402 "prepayment credits are depleted" (đã thấy trong nhật ký chạy của nguphap, truyencotich, cổng). Lượt chạy vẫn báo "success" nên không có cảnh báo đỏ. Còn thiếu: cổng 719/943, vuihoc 1824/4902, baihoc 1547/12722, khampha 996/1682, nguphap 151/941, cổ tích 290/442, cuocsong 0/14 (venhaem 253/253, hatca 187/187 đủ). Cần chị nạp tiền AI Studio.
+- 🟡 Ảnh AI món ăn (venhaem): nhánh claude/anh-ai-mon CHƯA có trên GitHub (ls-remote không thấy) – nếu đã làm thì chưa được đẩy lên.
+- 🟡 Phụ đề EN: truyencotich có 30 tệp *.en.vtt, cuocsong có gioi-thieu.en.vtt trên main (đã chạy trên trang thật); git không ghi việc duyệt – chờ chị duyệt bản dịch.
+- Nhánh chưa gộp (không đổi so với 30-11): bao-cao-hoc-tap ở venhaem, baihoccuocsong, khampha-vietnam; vigilant-cannon (khobau); huy-giong-ai-dan-ca (hatca); gifted-keller (chuyen-huong). Mọi nhánh claude/* tạo từ 30-11 đều đã gộp; khoảng 170 nhánh đã gộp có thể xoá.
+
 ## Mẫu giao lệnh (dán vào phiên điều phối)
 ```
 Trang: <mã trong mục 1, ví dụ KHOBAU>
@@ -217,6 +225,7 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 |---|---|---|---|
 | 28-11-2026 | 13 / 0 / 0 (trang chủ) | – | Mốc ban đầu |
 | 30-11-2026 | 12 / 0 / 0 (+1 không kiểm được: miền cũ) | – | Sau gộp Đợt 1, S1–S8; 6 nhánh chưa gộp cần chị quyết |
+| 07-12-2026 | 12 / 1 / 0 (Cần xem: miền cũ, máy kiểm tra không vào được) | Robot giọng AI hết tín dụng (402) từ 06-12 | 24 trang × 2 cỡ: không lỗi JS, không tràn, đủ Copyright, 47 link nội bộ đều chạy; 610 commit/7 ngày; 7 nhánh chưa gộp như tuần trước; nhánh claude/anh-ai-mon chưa có trên GitHub |
 
 ### 2w. Rà soát CVCEC 04-12-2026 – Đợt 1 ĐÃ GỘP lên main (kế hoạch 6 đợt đã duyệt)
 - Đăng ký: lỗi do trang /dang-nhap/ mới (03-12) chạy với luật bản 3; CVCEC xuất bản bản 4 sáng 04-12 nên hết. Thêm: email đã có thì tự đăng nhập, lời báo lỗi rõ. Nhờ CVCEC xem Authentication → Settings → User actions "Enable create (sign-up)".
