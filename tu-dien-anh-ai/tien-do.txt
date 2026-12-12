@@ -1,0 +1,1 @@
+12-12-2026 lượt 2: chưa tạo được ảnh nào. Lần gọi generate-image cho mục 7 (cà) bị lỗi 'output schema: thiếu jobId' (có thể do giới hạn tần suất của Canva). Mục tiếp theo cần bắt đầu: 7 (cà). Chưa bỏ qua từ nào.
