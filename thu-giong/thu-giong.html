@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thử giọng VieNeu-TTS</title>
+<style>
+  :root { --nen: #fbf7ee; --the: #ffffff; --chu: #2a2a2a; --mo: #6b6b6b; --vien: #e4dccb; --nut: #1f3a5f; --nut-chu: #ffffff; --dang: #b8322a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; background: var(--nen); color: var(--chu); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  p.phu { color: var(--mo); margin: 0 0 16px; }
+  .khung { background: var(--the); border: 1px solid var(--vien); border-radius: 16px; padding: 12px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--vien); }
+  th { font-size: .9rem; color: var(--mo); font-weight: 600; }
+  td.cau { font-weight: 600; }
+  td.cau small { display: block; font-weight: 400; color: var(--mo); font-size: .8rem; margin-top: 2px; }
+  button { min-height: 44px; min-width: 44px; padding: 8px 14px; border: 0; border-radius: 999px; background: var(--nut); color: var(--nut-chu); font: inherit; font-weight: 600; cursor: pointer; }
+  button.dang { background: var(--dang); }
+  .tg { display: block; color: var(--mo); font-size: .75rem; margin-top: 4px; }
+  .ghi { margin-top: 16px; color: var(--mo); font-size: .9rem; }
+  footer { margin-top: 24px; color: var(--mo); font-size: .75rem; opacity: .8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thử giọng VieNeu-TTS v3 Turbo</h1>
+  <p class="phu">Bản thử để CVCEC nghe so sánh với giọng AI Kore hiện tại (13-12-2026). Chưa dùng trên trang nào.</p>
+  <div class="khung">
+    <table>
+      <thead><tr><th>#</th><th>Câu</th><th>Kore (hiện tại)</th><th id="h0"></th><th id="h1"></th><th id="h2"></th></tr></thead>
+      <tbody id="bang"></tbody>
+    </table>
+  </div>
+  <p class="ghi" id="ghi"></p>
+  <footer>Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</footer>
+</main>
+<script>
+var GIONG = [
+  { ma: "hai-dang", ten: "Hải Đăng", mo: "nam · mặc định" },
+  { ma: "ngoc-huyen", ten: "Ngọc Huyền", mo: "nữ" },
+  { ma: "truc-ly", ten: "Trúc Ly", mo: "nữ" }
+];
+/* so, chu, nguon, kore (một hoặc nhiều tệp phát nối nhau) */
+var CAU = [
+  ["01", "Chào các bạn! Mình là Trâu Con.", "Luyện nói – lời Trâu Con (chủ đề Chào hỏi)", ["09f3f5b4.mp3"]],
+  ["02", "ma", "Bảng âm – thanh ngang", ["642e245b.mp3"]],
+  ["03", "mà", "Bảng âm – thanh huyền", ["e32eec48.mp3"]],
+  ["04", "má", "Bảng âm – thanh sắc", ["e42eeddb.mp3"]],
+  ["05", "mả", "Bảng âm – thanh hỏi", ["26327bc1.mp3"]],
+  ["06", "mã", "Bảng âm – thanh ngã", ["e62ef101.mp3"]],
+  ["07", "mạ", "Bảng âm – thanh nặng", ["2432789b.mp3"]],
+  ["08", "Ước mơ của em là trở thành bác sĩ để giúp đỡ mọi người.", "Luyện nói – câu đủ 6 thanh", ["7980af06.mp3"]],
+  ["09", "Ô tô màu vàng đẹp hơn ô tô màu đỏ. Nhưng ô tô màu đỏ rẻ hơn ô tô màu vàng.", "Vui học tiếng Việt Q1 · Bài 19 – câu dài 21 tiếng", ["62bce3a338d7.mp3"]],
+  ["10", "bờ – a – ba – huyền – bà", "Bảng âm – đánh vần theo âm (Kore: 5 tệp rời phát nối nhau)", ["f034a128.mp3", "e40c292c.mp3", "3c2ba6cc.mp3", "d9d48e9e.mp3", "bd2adedf.mp3"]]
+];
+/* thời gian tạo trên GitHub Actions (CPU, giây) – "so|giong": [giây tạo, giây âm] */
+var TG = {"01|hai-dang": ["1.11", "1.68"], "01|ngoc-huyen": ["1.22", "2.08"], "01|truc-ly": ["0.91", "1.60"], "02|hai-dang": ["0.37", "0.56"], "02|ngoc-huyen": ["0.41", "0.64"], "02|truc-ly": ["0.95", "0.48"], "03|hai-dang": ["0.37", "0.56"], "03|ngoc-huyen": ["0.43", "0.64"], "03|truc-ly": ["0.33", "0.48"], "04|hai-dang": ["0.43", "0.64"], "04|ngoc-huyen": ["0.42", "0.64"], "04|truc-ly": ["0.38", "0.56"], "05|hai-dang": ["0.42", "0.64"], "05|ngoc-huyen": ["0.38", "0.56"], "05|truc-ly": ["0.36", "0.48"], "06|hai-dang": ["0.38", "0.56"], "06|ngoc-huyen": ["0.42", "0.64"], "06|truc-ly": ["0.35", "0.48"], "07|hai-dang": ["0.47", "0.72"], "07|ngoc-huyen": ["0.39", "0.56"], "07|truc-ly": ["0.33", "0.48"], "08|hai-dang": ["1.63", "2.80"], "08|ngoc-huyen": ["1.68", "3.04"], "08|truc-ly": ["1.58", "2.88"], "09|hai-dang": ["2.33", "4.08"], "09|ngoc-huyen": ["2.47", "4.32"], "09|truc-ly": ["2.23", "3.92"], "10|hai-dang": ["0.99", "1.68"], "10|ngoc-huyen": ["1.04", "1.76"], "10|truc-ly": ["0.73", "1.20"]};
+var GHI = "VieNeu-TTS v3 Turbo (gói vieneu 3.8.7, Apache-2.0), chạy CPU/ONNX fp32 trên GitHub Actions (ubuntu-latest), 48 kHz → mp3 128 kb/s; nạp mô hình 12,4 giây, mỗi câu tạo 0,3–2,5 giây. Mô hình tải từ Hugging Face: pnnbao-ump/VieNeu-TTS-v3-Turbo và OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX. Kore: giọng AI hiện tại của trường (Luyện nói của cổng, Vui học tiếng Việt). Câu 10 với VieNeu được đưa vào dạng “bờ, a, ba, huyền, bà.”.";
+
+var am = new Audio(), nutDang = null, hang = [];
+function dung() {
+  am.pause(); hang = [];
+  if (nutDang) { nutDang.classList.remove("dang"); nutDang.textContent = nutDang.dataset.chu; nutDang = null; }
+}
+function phat(nut, tep) {
+  var lai = nutDang === nut; dung(); if (lai) return;
+  nutDang = nut; nut.classList.add("dang"); nut.textContent = "■ Dừng";
+  hang = tep.slice();
+  tiep();
+}
+function tiep() {
+  if (!hang.length) { dung(); return; }
+  am.src = hang.shift();
+  am.play().catch(function () { dung(); });
+}
+am.addEventListener("ended", function () { if (hang.length) setTimeout(tiep, 250); else dung(); });
+
+function nut(chu, tep) {
+  var b = document.createElement("button"); b.type = "button"; b.textContent = chu; b.dataset.chu = chu;
+  b.addEventListener("click", function () { phat(b, tep); });
+  return b;
+}
+GIONG.forEach(function (g, i) { document.getElementById("h" + i).textContent = "VieNeu – " + g.ten + " (" + g.mo + ")"; });
+var tb = document.getElementById("bang");
+CAU.forEach(function (c) {
+  var tr = document.createElement("tr");
+  var td0 = document.createElement("td"); td0.textContent = c[0]; tr.appendChild(td0);
+  var td1 = document.createElement("td"); td1.className = "cau"; td1.lang = "vi"; td1.textContent = c[1];
+  var s = document.createElement("small"); s.textContent = c[2]; td1.appendChild(s); tr.appendChild(td1);
+  var td2 = document.createElement("td"); td2.appendChild(nut("▶ Kore", c[3].map(function (f) { return "kore/" + f; }))); tr.appendChild(td2);
+  GIONG.forEach(function (g) {
+    var td = document.createElement("td");
+    td.appendChild(nut("▶ " + g.ten, ["vieneu/" + c[0] + "-" + g.ma + ".mp3"]));
+    var t = TG[c[0] + "|" + g.ma];
+    if (t) { var sp = document.createElement("span"); sp.className = "tg"; sp.textContent = "tạo " + t[0] + " giây · dài " + t[1] + " giây"; td.appendChild(sp); }
+    tr.appendChild(td);
+  });
+  tb.appendChild(tr);
+});
+document.getElementById("ghi").textContent = GHI;
+</script>
+</body>
+</html>
