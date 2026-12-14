@@ -226,6 +226,7 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 | 28-11-2026 | 13 / 0 / 0 (trang chủ) | – | Mốc ban đầu |
 | 30-11-2026 | 12 / 0 / 0 (+1 không kiểm được: miền cũ) | – | Sau gộp Đợt 1, S1–S8; 6 nhánh chưa gộp cần chị quyết |
 | 07-12-2026 | 12 / 1 / 0 (Cần xem: miền cũ, máy kiểm tra không vào được) | Robot giọng AI hết tín dụng (402) từ 06-12 | 24 trang × 2 cỡ: không lỗi JS, không tràn, đủ Copyright, 47 link nội bộ đều chạy; 610 commit/7 ngày; 7 nhánh chưa gộp như tuần trước; nhánh claude/anh-ai-mon chưa có trên GitHub |
+| 14-12-2026 | 12 / 0 / 0 sau khi sửa (Hát ca có 1 lỗi đã sửa ngay; miền cũ bỏ, không kiểm) | Hát ca: bản nén gzip của data/bai-hat.js trên GitHub Pages bị rỗng sau lần đăng 13-12 → trang chủ và bài không có dữ liệu; đã đăng lại, ?v=6 (hatca ab606c0), kiểm 390/1024 không lỗi | 24 trang × 2 cỡ; bỏ qua lỗi do máy kiểm tra không vào được gstatic.com (Firebase); không gọi speechSynthesis trực tiếp, không target=_blank cho cvcec.org, không tệp ≥ 25 MB; 322 commit/7 ngày; nhánh chưa gộp: mau-chung thu-vieneu, cổng tu-dien-anh-ai-3 (đang tạo ảnh), 3 nhánh bao-cao-hoc-tap (26-11), khobau vigilant-cannon (17-11), hatca huy-giong-ai-dan-ca (25-11) |
 
 ### 2w. Rà soát CVCEC 04-12-2026 – Đợt 1 ĐÃ GỘP lên main (kế hoạch 6 đợt đã duyệt)
 - Đăng ký: lỗi do trang /dang-nhap/ mới (03-12) chạy với luật bản 3; CVCEC xuất bản bản 4 sáng 04-12 nên hết. Thêm: email đã có thì tự đăng nhập, lời báo lỗi rõ. Nhờ CVCEC xem Authentication → Settings → User actions "Enable create (sign-up)".
