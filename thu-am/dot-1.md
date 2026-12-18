@@ -1,0 +1,308 @@
+# Danh sách thu âm – Đợt 1 – Ưu tiên cao: tên thanh, vần, tiếng mẫu ở Bảng âm và Tiếng Việt cơ bản
+
+Những tiếng đứng riêng còn lại của Bảng âm (tiếng ví dụ, các bước đánh vần như "hoc", tên thanh) và các vần có chữ "vần" của Tiếng Việt cơ bản.
+
+Tổng: **286 tiếng**, chia 3 tệp.
+
+## Cách thu (giống lần trước)
+
+1. Mở **Ghi âm (Voice Memos)** trên Mac, ngồi chỗ yên tĩnh.
+2. Mỗi **tệp** (dưới đây chia sẵn, khoảng 100 tiếng) thu thành **một bản ghi**, đặt tên đúng như tên tệp (ví dụ "Đợt 1 – Tệp 2").
+3. Đọc lần lượt từ trái sang phải, trên xuống dưới; **mỗi tiếng một lần, nghỉ khoảng 2 giây** giữa các tiếng.
+4. Đọc nhầm thì **đọc lại ngay tiếng đó** rồi đọc tiếp (lần này em đã có máy nhận dạng để dò, không cần thu lại cả tệp). Nếu nhầm nhiều thì thu lại cả tệp.
+5. Gửi em từng tệp hoặc vài tệp một lần, kéo thả vào khung chat.
+
+## Đợt 1 – Tệp 1 (100 tiếng)
+
+- thanh ngang
+- thanh huyền
+- huyền
+- thanh sắc
+- sắc
+- thanh hỏi
+- hỏi
+- thanh ngã
+- ngã
+- thanh nặng
+- nặng
+- vần ia
+- vần ua
+- vần ưa
+- vần an
+- vần ăn
+- vần ân
+- vần on
+- vần ôn
+- vần ơn
+- vần en
+- vần ên
+- vần in
+- vần un
+- vần am
+- vần ăm
+- vần âm
+- vần om
+- vần ôm
+- vần ơm
+- vần em
+- vần êm
+- vần im
+- vần um
+- vần ai
+- vần ay
+- vần ây
+- vần oi
+- vần ôi
+- vần ơi
+- vần ui
+- vần ưi
+- vần eo
+- vần ao
+- vần au
+- vần âu
+- vần êu
+- vần iu
+- vần ưu
+- vần ac
+- vần ăc
+- vần âc
+- vần oc
+- vần ôc
+- vần uc
+- vần ưc
+- vần at
+- vần ăt
+- vần ât
+- vần ot
+- vần ôt
+- vần ơt
+- vần et
+- vần êt
+- vần it
+- vần ut
+- vần ưt
+- vần ap
+- vần ăp
+- vần âp
+- vần op
+- vần ôp
+- vần ơp
+- vần ep
+- vần êp
+- vần ip
+- vần up
+- vần anh
+- vần ênh
+- vần inh
+- vần ach
+- vần êch
+- vần ich
+- vần ang
+- vần ăng
+- vần âng
+- vần ong
+- vần ông
+- vần ung
+- vần ưng
+- vần iên
+- vần iêc
+- vần iêp
+- vần iêng
+- vần iêm
+- vần yên
+- vần iêu
+- vần yêu
+- vần iêt
+- vần uôi
+
+## Đợt 1 – Tệp 2 (100 tiếng)
+
+- vần uôm
+- vần uôc
+- vần uôt
+- vần uôn
+- vần uông
+- vần ươi
+- vần ươu
+- vần ươc
+- vần ươt
+- vần ươm
+- vần ươp
+- vần ươn
+- vần ương
+- vần oa
+- vần oe
+- vần oan
+- vần oăn
+- vần oat
+- vần oăt
+- vần oai
+- vần uê
+- vần uy
+- vần uân
+- vần uât
+- vần uyên
+- vần uyêt
+- vần uây
+- vần oang
+- vần uyt
+- vần oăng
+- vần oac
+- vần oach
+- vần uya
+- vần uyp
+- vần uynh
+- vần uych
+- vần uyu
+- vần oong
+- vần yêm
+- vần oay
+- vần eng
+- vần oanh
+- vần yêt
+- vần yêng
+- vần oen
+- vần oao
+- vần oet
+- vần uênh
+- vần ooc
+- ca
+- gờ kép
+- i dài
+- ngờ kép
+- pờ
+- ba
+- bà
+- bá
+- bả
+- bã
+- bạ
+- ban
+- bàn
+- be
+- bè
+- bé
+- bẻ
+- bẽ
+- bẹ
+- bi
+- bo
+- bò
+- bô
+- bồ
+- bố
+- bổ
+- bỗ
+- bộ
+- cá
+- cao
+- cho
+- chó
+- chuông
+- cua
+- cân
+- cô
+- cồ
+- cố
+- cổ
+- cỗ
+- cộ
+- dê
+- ga
+- gà
+- gá
+- gả
+- gã
+- gạ
+- ghê
+- ghế
+- gio
+
+## Đợt 1 – Tệp 3 (86 tiếng)
+
+- giỏ
+- hoa
+- hoc
+- hóc
+- học
+- keo
+- kẹo
+- khê
+- khế
+- la
+- là
+- lá
+- lả
+- lã
+- lạ
+- ma
+- mà
+- má
+- mả
+- mã
+- mạ
+- me
+- mè
+- mé
+- mẻ
+- mẽ
+- mẹ
+- mia
+- mía
+- măt
+- mặt
+- mưa
+- nghe
+- nghé
+- ngưa
+- ngựa
+- nha
+- nhà
+- nhá
+- nhả
+- nhã
+- nhạ
+- nơ
+- phơ
+- phở
+- qua
+- quà
+- rau
+- rô
+- rổ
+- sach
+- sách
+- sạch
+- se
+- sẻ
+- ta
+- tà
+- tá
+- tả
+- tã
+- tạ
+- tai
+- tay
+- tho
+- thỏ
+- thu
+- thuy
+- thuỷ
+- thư
+- tiên
+- tre
+- tô
+- vang
+- vàng
+- voi
+- vươn
+- vườn
+- xanh
+- xe
+- y
+- ý
+- ăn
+- đep
+- đẹp
+- đo
+- đỏ
