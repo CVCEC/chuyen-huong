@@ -301,3 +301,4 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 - Theo góp ý CVCEC (hình vẽ tay chưa đẹp): 18 tranh do Canva AI vẽ cùng một nét (cà rốt, hành khô, mộc nhĩ ở 3 trạng thái nguyên/thái/cắt nhỏ; thịt, miến, trứng, chanh, bánh đa, bát nhân, nem sống, nem rán, nước chấm), cắt nền trong suốt, nén 600 px (tổng 756 KB) ở vao-bep/nau/assets/.
 - Hình động: thái thì củ hụt dần và lát hiện ra; cắt nhỏ thì lát chuyển dần thành hạt lựu; cuốn nem gấp mép dưới, gấp hai bên, cuộn lên; rán thì nem rung trong dầu, vàng dần, nảy lên khi lật, quá lửa thì sẫm lại.
 - Còn thiếu tranh Canva cho dụng cụ (thớt, dao, chảo, bát, đĩa) và nền bếp: Canva báo hết lượt vẽ AI; tạm vẽ lại bằng mã cho cùng nét viền. Đã thêm export-download.canva.com vào môi trường (chị duyệt).
+- Gợi ý rõ khi rán (195f5cd, CVCEC 23-12-2026): bong bóng "Chờ nem vàng…" rồi "Chạm vào chảo để LẬT / VỚT RA" (song ngữ), tay chỉ nhấp nháy, vòng sáng trên chảo, mũi tên đỏ chỉ vùng vàng.
