@@ -296,3 +296,8 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 ## 22-12-2026 – Ẩm thực Việt: song ngữ thật + trò nấu ăn Canvas (venhaem)
 - Song ngữ (7594c54): trang chủ và Vào Bếp luôn hiện cả tiếng Việt và tiếng Anh (không còn tự chuyển hết sang tiếng Anh theo máy); thêm lời giới thiệu, ý nghĩa tiếng Việt cho 18 món. Chờ CVCEC xem câu dịch: bò lá lốt ghi "pan-fried" (thường nướng than), chuyện phở gà 1930 là truyền miệng, nhân mì Quảng chưa đủ.
 - Trò "Nấu cùng Trâu Con" làm lại bằng Canvas theo ảnh mẫu của CVCEC (31f8a20): vao-bep/nau/ (nau-canvas.js, manifest.json, HUONG-DAN.md, trang chạy thử index.html). 6 chặng Nguyên liệu → Thái & cắt nhỏ → Trộn → Cuốn → Rán (thanh chín vàng, lật, cháy) → Thành phẩm. Ảnh thay được qua manifest.json, thiếu ảnh thì tự vẽ. Âm hiệu ứng Web Audio có nút tắt. Dùng Trâu Con thay nhân vật trong ảnh mẫu. Khoá sao giữ nguyên vaobep-stars-v1 (cook). Đã thử trọn bài ở 390 và 1024, không lỗi; md5 trang thật khớp.
+
+## 23-12-2026 – Nấu cùng Trâu Con: tranh hoạt hình Canva (venhaem ad8a68a)
+- Theo góp ý CVCEC (hình vẽ tay chưa đẹp): 18 tranh do Canva AI vẽ cùng một nét (cà rốt, hành khô, mộc nhĩ ở 3 trạng thái nguyên/thái/cắt nhỏ; thịt, miến, trứng, chanh, bánh đa, bát nhân, nem sống, nem rán, nước chấm), cắt nền trong suốt, nén 600 px (tổng 756 KB) ở vao-bep/nau/assets/.
+- Hình động: thái thì củ hụt dần và lát hiện ra; cắt nhỏ thì lát chuyển dần thành hạt lựu; cuốn nem gấp mép dưới, gấp hai bên, cuộn lên; rán thì nem rung trong dầu, vàng dần, nảy lên khi lật, quá lửa thì sẫm lại.
+- Còn thiếu tranh Canva cho dụng cụ (thớt, dao, chảo, bát, đĩa) và nền bếp: Canva báo hết lượt vẽ AI; tạm vẽ lại bằng mã cho cùng nét viền. Đã thêm export-download.canva.com vào môi trường (chị duyệt).
