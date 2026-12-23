@@ -303,3 +303,10 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 - Còn thiếu tranh Canva cho dụng cụ (thớt, dao, chảo, bát, đĩa) và nền bếp: Canva báo hết lượt vẽ AI; tạm vẽ lại bằng mã cho cùng nét viền. Đã thêm export-download.canva.com vào môi trường (chị duyệt).
 - Gợi ý rõ khi rán (195f5cd, CVCEC 23-12-2026): bong bóng "Chờ nem vàng…" rồi "Chạm vào chảo để LẬT / VỚT RA" (song ngữ), tay chỉ nhấp nháy, vòng sáng trên chảo, mũi tên đỏ chỉ vùng vàng.
 - Câu lệnh theo bài (a5dca25, CVCEC 23-12-2026): 6 chặng Ngâm → Thái → Trộn → Cuốn → Rán → Ăn; tiêu đề và lời đọc mỗi chặng là đúng câu "Cách làm" của bài (đọc một lần, có tệp giọng); mỗi từ khoá chỉ đọc một lần trong cả trò (trước đây "mộc nhĩ" đọc 4 lần). Thêm chặng Ngâm (thả miến, mộc nhĩ vào bát nước) và chặng Ăn (bày bún, rau sống, nước chấm; chanh là bẫy). Tranh bún tạm vẽ bằng mã.
+
+## 23-12-2026 – Kiểm tra độc lập toàn trang trước khi gửi trường
+- Một agent kiểm tra riêng (chỉ đọc) rà cổng + 11 góc, ~220 lượt mở trang ở 390/1024, VI/EN: 0 lỗi nghiêm trọng, 4 nên sửa, 7 nhỏ, 5 cần xác minh. Không lỗi JS, không trang trắng, không tràn ngang; 204 link cvcec.org đều 200.
+- Đã sửa: trò nấu nem hết 10 lỗi 404 (chỉ nạp ảnh đã có), nhãn to hơn trên điện thoại (venhaem bcb109a); Kho báu "Có chí thì nên" thay lá cờ đuôi nheo bằng ngôi sao (khobautiengviet ec14141).
+- Không phải lỗi: 428 câu Khám phá VN chưa có tệp là câu tiếng Anh (cố ý đọc giọng máy); 697 câu baihoc nằm trong bo.txt (thơ cô Hà, câu chờ thu âm người thật).
+- Chờ CVCEC quyết: câu "ăn rượu nếp" (baihoc bài 86, Tết Đoan Ngọ); dây cờ trang trí (bunting) ở trò nấu nem và banner Triển lãm; tên "Khai Minh Đức" ở /gioi-thieu/ và /dieu-khoan/ (ghi nguồn giáo trình).
+- Đã khởi động trò nấu ăn cho 17 món còn lại: PROMPT-ANH.md (17 tờ tranh, 237 hình); tờ dụng cụ bếp chung đã vẽ (Canva MAHejLqnzy8), chờ lượt Canva để xuất bản lớn.
