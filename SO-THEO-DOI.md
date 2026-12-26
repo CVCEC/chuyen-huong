@@ -317,3 +317,4 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 - 25-12-2026 · Nấu cùng Trâu Con: Cơm tấm lên trang (venhaem 90bd66a). Gỏi cuốn đã vẽ (Canva MAHewFRQk8Q), công thức ở nhánh claude/nau-goi-cuon, chờ lượt Canva để xuất.
 - 25-12-2026 · Gỏi cuốn lên trang (venhaem 58af310). Bánh mì đã vẽ (Canva MAHewootCNI), công thức ở nhánh claude/nau-banh-mi, chờ lượt Canva. Công cụ: scratchpad/sprite/gan.sh <món> (cắt, nén, manifest, mở món, chơi thử).
 - 25/26-12-2026 · Bánh mì lên trang (venhaem 435b141). Phở gà đã vẽ (Canva MAHe08CSkrs), công thức ở nhánh claude/nau-pho-ga, chờ lượt Canva. Đã có 6 món: Nem rán, Bún chả, Phở bò, Cơm tấm, Gỏi cuốn, Bánh mì.
+- 26/27-12-2026 · Phở gà (venhaem d0bdceb, kèm bỏ vệt thừa trên tranh nồi, chảo, bát nước) và Bún bò Huế lên trang. Đã có 8 món.
