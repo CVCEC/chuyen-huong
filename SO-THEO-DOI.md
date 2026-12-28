@@ -2,7 +2,7 @@
 
 > Nguồn duy nhất về **việc gì đang dở, ai đang chờ ai**. Phiên "🏫 TRUNG TÂM ĐIỀU PHỐI" đọc tệp này trước mỗi lệnh và cập nhật nó sau mỗi việc.
 > Quy tắc làm trang vẫn nằm ở `CLAUDE.md` của kho CVCEC/mau-chung (không chép lại ở đây).
-> Cập nhật lần cuối: 07-12-2026 (rà soát hằng tuần). 14 phiên cũ đã được lưu trữ.
+> Cập nhật lần cuối: 27-12-2026 (rà soát hằng tuần). 14 phiên cũ đã được lưu trữ.
 
 ## 1. Bản đồ hệ thống
 
@@ -228,6 +228,7 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 | 07-12-2026 | 12 / 1 / 0 (Cần xem: miền cũ, máy kiểm tra không vào được) | Robot giọng AI hết tín dụng (402) từ 06-12 | 24 trang × 2 cỡ: không lỗi JS, không tràn, đủ Copyright, 47 link nội bộ đều chạy; 610 commit/7 ngày; 7 nhánh chưa gộp như tuần trước; nhánh claude/anh-ai-mon chưa có trên GitHub |
 | 14-12-2026 | 12 / 0 / 0 sau khi sửa (Hát ca có 1 lỗi đã sửa ngay; miền cũ bỏ, không kiểm) | Hát ca: bản nén gzip của data/bai-hat.js trên GitHub Pages bị rỗng sau lần đăng 13-12 → trang chủ và bài không có dữ liệu; đã đăng lại, ?v=6 (hatca ab606c0), kiểm 390/1024 không lỗi | 24 trang × 2 cỡ; bỏ qua lỗi do máy kiểm tra không vào được gstatic.com (Firebase); không gọi speechSynthesis trực tiếp, không target=_blank cho cvcec.org, không tệp ≥ 25 MB; 322 commit/7 ngày; nhánh chưa gộp: mau-chung thu-vieneu, cổng tu-dien-anh-ai-3 (đang tạo ảnh), 3 nhánh bao-cao-hoc-tap (26-11), khobau vigilant-cannon (17-11), hatca huy-giong-ai-dan-ca (25-11) |
 | 20-12-2026 | 12 / 1 / 0 (Cần xem: cổng, nút "Về trang chủ CVCEC" mở tab mới; miền cũ không kiểm) | – (không lỗi mới) | 24 trang × 2 cỡ: 200, không lỗi JS, không tràn ngang, đủ Copyright; link tới cvcec.org (trang chủ tổ chức) ở chung/cong.js:114 và js/tai-khoan.js:407 mở tab mới (có từ 04-12, bf4a994; các tuần trước chỉ soát *.cvcec.org) – chờ chị quyết; bỏ qua gstatic.com (Firebase) và r2.dev bị chặn ở máy kiểm tra; không gọi speechSynthesis trực tiếp, không tệp ≥ 25 MB; 302 commit/7 ngày; nhánh chưa gộp: cổng khao-sat-phu-huynh (tạm dừng), nhan-dang-thu-am (có bản thu gốc của chị – cần xoá), thu-am-mau (mẫu thử giọng 17-12, xoá được); chuyen-huong gifted-keller; các nhánh cũ bao-cao-hoc-tap, vigilant-cannon, huy-giong-ai-dan-ca đã xoá |
+| 27-12-2026 | 12 / 1 / 0 (Cần xem: cổng, bộ đếm lượt xem bị Firestore từ chối 403; miền cũ không kiểm) | Bộ đếm lượt xem ẩn danh (cdffa69, 22-12) chưa ghi được vì luật Firestore bản 7 chưa xuất bản – trang vẫn chạy bình thường, chỉ chưa có số liệu | 25 trang × 2 cỡ: 200, không lỗi JS, không tràn ngang, đủ Copyright, không link cvcec.org mở tab mới (nút "Về trang chủ CVCEC" đã cùng tab, 72228be); bỏ qua gstatic.com (Firebase) và r2.dev bị chặn ở máy kiểm tra; cuocsong video/gioi-thieu.mp4 trả 200 (máy kiểm tra chỉ ngắt tải video); không gọi speechSynthesis trực tiếp (chỉ ghi chú), không tệp ≥ 25 MB; 102 commit/7 ngày (venhaem 57: 9 món Nấu cùng Trâu Con); nhánh chưa gộp: cổng khao-sat-phu-huynh (tạm dừng), nhan-dang-thu-am (bản thu gốc – nên xoá), thu-am-mau; chuyen-huong gifted-keller |
 
 ### 2w. Rà soát CVCEC 04-12-2026 – Đợt 1 ĐÃ GỘP lên main (kế hoạch 6 đợt đã duyệt)
 - Đăng ký: lỗi do trang /dang-nhap/ mới (03-12) chạy với luật bản 3; CVCEC xuất bản bản 4 sáng 04-12 nên hết. Thêm: email đã có thì tự đăng nhập, lời báo lỗi rõ. Nhờ CVCEC xem Authentication → Settings → User actions "Enable create (sign-up)".
@@ -321,3 +322,8 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 - 27-12-2026 · Mì Quảng lên trang. Đã có 9 món.
 - 27-12-2026 · Canh chua lên trang. Đã có 10 món.
 - 27-12-2026 · Xôi gấc lên trang. Đã có 11 món.
+
+### 2y. Rà soát hằng tuần 27-12-2026
+- ✅ Xong từ tuần trước: nút "Về trang chủ CVCEC" mở cùng tab (cổng 72228be); 11/18 món Nấu cùng Trâu Con chơi được; giọng người thu Đợt 3 và thu bổ sung đã lên trang.
+- 🟡 Mới: bộ đếm lượt xem (cổng cdffa69) bị Firestore trả 403 ở mọi trang cổng → cần chị xuất bản luật Firestore bản 7 (docs/firestore.rules của cổng). Không ảnh hưởng người học.
+- 🟡 Còn chờ chị: xoá nhánh cổng claude/nhan-dang-thu-am (có bản thu gốc) và claude/thu-am-mau; quyết "ăn rượu nếp" (baihoc bài 86), dây cờ trang trí, tên "Khai Minh Đức" ở /gioi-thieu/ và /dieu-khoan/.
