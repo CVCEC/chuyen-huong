@@ -343,3 +343,5 @@ Trả lời nhanh: "Gộp G1, G2" · "Q2: giữ cờ" · "Xoá nhánh cũ" · "R
 - 28-12-2026: Chính sách bảo mật cổng bản 2026-12-28 (chị Trang đồng ý): thêm dòng YouTube ở mục 6 (VI/EN) cho nút bản hát mẫu hatca, ghi thay đổi ở mục 14; Guide book đổi số bản. PHIEN_BAN_DIEU_KHOAN giữ 2026-12-07 (không đề nghị đồng ý lại).
 - 28-12-2026: hatca Trống cơm – bản chị Trang thu thay audio/trong-com/ca-bai.mp3 (lọc ồn, 33,6 giây), thêm vào giong-ai/bo.txt (20 dòng) – hatca 38ccfe7, md5 trang thật khớp. Nút YouTube bản hát mẫu vẫn giữ.
 - 28-12-2026: hatca Ru em (Huế, ly-cay-bong) – bản chị Trang thu thay audio/ly-cay-bong/ca-bai.mp3 (lọc ồn, 12,6 giây), thêm vào bo.txt (21 dòng) – hatca 6edd22f, md5 trang thật khớp.
+- 28-12-2026: hatca Cái ngủ (ly-con-sao) – bản chị Trang thu (12,6 giây) – hatca 009dba8, md5 khớp.
+- 28-12-2026: hatca Ví dầu – bản chị Trang thu (13,8 giây), bo.txt 23 dòng; Cái ngủ đổi bản hát mẫu YouTube sang RLZXOTOwqX0 (SOHATV); sửa tên kênh Ru em (Kết Nối Huế Thương), Trống cơm (NS Văn Hanh DCQHBN) – hatca 2564057, md5 khớp. Cả 5 bài hát ru/dân ca đã có bản chị thu.
